@@ -1,0 +1,43 @@
+name: Sugerir un enlace
+description: Propón un nuevo recurso para el feed de Team Link Technology
+title: "[Sugerencia] "
+labels: ["pendiente"]
+body:
+  - type: input
+    id: url
+    attributes:
+      label: URL del recurso
+      description: Enlace completo al recurso (ej. https://ejemplo.com/artículo)
+      placeholder: https://ejemplo.com/artículo
+    validations:
+      required: true
+  - type: input
+    id: titulo
+    attributes:
+      label: Título del enlace
+      description: Título claro y directo del recurso
+      placeholder: Título del recurso
+    validations:
+      required: true
+  - type: dropdown
+    id: categoria
+    attributes:
+      label: Categoría
+      description: Selecciona la categoría temática
+      options:
+        - Programación
+        - IA
+        - Ciberseguridad
+        - Trabajo
+        - Cursos nuevos
+        - Tips
+    validations:
+      required: true
+  - type: textarea
+    id: resumen
+    attributes:
+      label: Resumen breve (máximo 200 caracteres)
+      description: Descripción concisa de máxima 200 caracteres
+      placeholder: Resumen del recurso...
+    validations:
+      required: true

@@ -1,0 +1,133 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Team Link Technology — Curaduría tecnológica</title>
+  <meta name="description" content="Enlaces curados de programación, IA, ciberseguridad, trabajo, cursos y tips. Actualización autónoma periódica y gestión manual de enlaces." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="./src/css/styles.css" />
+</head>
+<body>
+  <a class="skip-link" href="#contenido">Saltar al contenido</a>
+
+  <nav class="navbar" aria-label="Navegación principal">
+    <div class="navbar-inner">
+      <a href="#" class="navbar-brand" aria-label="Team Link Technology">
+        <span class="brand-dot" aria-hidden="true"></span>
+        <span class="brand-text">Team<span class="brand-accent">Link</span>Technology</span>
+      </a>
+
+      <div class="navbar-search" aria-label="Buscador">
+        <label class="search-label" for="buscador">Buscar enlaces</label>
+        <input type="search" id="buscador" placeholder="Buscar por título o descripción" aria-label="Buscar enlaces" />
+        <span class="search-hint" id="resultados-contador" aria-live="polite"></span>
+      </div>
+
+      <div class="navbar-actions">
+        <button class="btn btn-primary" id="abrir-modal">+ Agregar Link</button>
+      </div>
+    </div>
+  </nav>
+
+  <header class="hero">
+    <div class="hero-inner">
+      <h1>Team Link Technology</h1>
+      <p>Curaduría tecnológica autónoma: programación, IA, ciberseguridad, trabajo, cursos y tips.</p>
+    </div>
+  </header>
+
+  <nav class="filtros" aria-label="Filtrar por categoría">
+    <div class="filtros-inner">
+      <button class="pill active" data-categoria="Todos">Todos <span class="contador">0</span></button>
+      <button class="pill" data-categoria="Programación">Programación <span class="contador">0</span></button>
+      <button class="pill" data-categoria="IA">IA <span class="contador">0</span></button>
+      <button class="pill" data-categoria="Ciberseguridad">Ciberseguridad <span class="contador">0</span></button>
+      <button class="pill" data-categoria="Trabajo">Trabajo <span class="contador">0</span></button>
+      <button class="pill" data-categoria="Cursos nuevos">Cursos nuevos <span class="contador">0</span></button>
+      <button class="pill" data-categoria="Tips">Tips <span class="contador">0</span></button>
+    </div>
+  </nav>
+
+  <main class="contenedor" id="contenido">
+    <div class="grid" id="grid" role="list" aria-label="Enlaces curados"></div>
+    <p class="vacio" id="vacio" hidden>No se encontraron enlaces que coincidan con tu búsqueda.</p>
+  </main>
+
+  <footer class="pie">
+    <div class="pie-inner">
+      <p>Team Link Technology &mdash; Enlaces <strong class="origen-autonomo">autónomos (Bot)</strong> y <strong class="origen-manual">curados manualmente (Equipo)</strong>.</p>
+      <p class="pie-pequeno">Código abierto &middot; Frontend estático (HTML/CSS/JS) &middot; Backend FastAPI local &middot; Bot con GitHub Actions cada 12 horas.</p>
+    </div>
+  </footer>
+
+  <div class="overlay" id="overlay" aria-hidden="true"></div>
+
+  <div class="modal" id="modal" role="dialog" aria-modal="true" aria-labelledby="modal-titulo" aria-hidden="true">
+    <button class="modal-cerrar" id="cerrar-modal" aria-label="Cerrar modal">&times;</button>
+    <div class="modal-contenido">
+      <h2 id="modal-titulo">+ Agregar Link</h2>
+      <p class="modal-subtitulo">Curaduría manual &mdash; se requiere contraseña de administrador.</p>
+      <form id="form-link" novalidate>
+        <div class="campo">
+          <label for="campo-url">URL del recurso <span class="requerido" aria-hidden="true">*</span></label>
+          <input type="url" id="campo-url" name="url" placeholder="https://ejemplo.com/artículo" required autocomplete="url" />
+          <button type="button" class="btn btn-secundario btn-pequeno" id="btn-metadatos">Obtener metadatos</button>
+          <p class="ayuda" id="ayuda-url">En modo producción se guarda mediante commit a <code>data/feed.json</code> por la API de GitHub.</p>
+        </div>
+        <div class="campo">
+          <label for="campo-titulo">Título (opcional)</label>
+          <input type="text" id="campo-titulo" name="titulo" placeholder="Si lo dejas vacío, se usa el título de la página" />
+        </div>
+        <div class="campo">
+          <label for="campo-resumen">Resumen breve <span class="requerido" aria-hidden="true">*</span></label>
+          <textarea id="campo-resumen" name="resumen" required maxlength="200"></textarea>
+          <span class="contador" id="contador-resumen">0 / 200</span>
+        </div>
+        <div class="campo">
+          <label for="campo-categoria">Categoría</label>
+          <select id="campo-categoria" name="categoria" required>
+            <option value="Programación">Programación</option>
+            <option value="IA">IA</option>
+            <option value="Ciberseguridad">Ciberseguridad</option>
+            <option value="Trabajo">Trabajo</option>
+            <option value="Cursos nuevos">Cursos nuevos</option>
+            <option value="Tips">Tips</option>
+          </select>
+        </div>
+        <div class="campo" id="campo-password-contenedor">
+          <label for="campo-password">Contraseña de administrador <span class="requerido" aria-hidden="true">*</span></label>
+          <input type="password" id="campo-password" name="password" required autocomplete="current-password" />
+        </div>
+
+        <div class="modo-conexion">
+          <span class="modo-punto" aria-hidden="true"></span>
+          <span class="modo-texto" id="modo-texto">Conectando a backend local&hellip;</span>
+        </div>
+
+        <div id="campo-github-token" class="campo hidden">
+          <label for="campo-github-token-input">Token de GitHub (producción) <span class="requerido" aria-hidden="true">*</span></label>
+          <input type="password" id="campo-github-token-input" name="github_token" placeholder="ghp_..." autocomplete="off" />
+          <p class="ayuda">Personal Access Token con alcance <code>repo</code>. Se guarda solo en esta sesión (sessionStorage).</p>
+        </div>
+
+        <div id="alerta" class="alerta hidden" role="alert"></div>
+
+        <p class="enlace-issue">
+          <a id="btn-sugerir-issue" href="#" target="_blank" rel="noopener noreferrer">¿Eres visitante? Sugiere un link aquí</a>
+        </p>
+
+        <div class="acciones-modal">
+          <button type="button" class="btn btn-ghost" id="btn-cancelar">Cancelar</button>
+          <button type="submit" class="btn btn-primary" id="btn-guardar">Guardar enlace</button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <script src="./src/js/app.js"></script>
+  <script src="./src/js/modal.js"></script>
+</body>
+</html>

@@ -1,0 +1,46 @@
+name: Actualizar feed autónomo
+
+on:
+  schedule:
+    - cron: "0 */12 * * *"  # cada 12 horas
+  workflow_dispatch:        # ejecución manual desde GitHub Actions
+
+jobs:
+  actualizar:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout del repositorio
+        uses: actions/checkout@v4
+        with:
+          token: ${{ secrets.GITHUB_TOKEN }}
+          fetch-depth: 0
+
+      - name: Configurar Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Instalar dependencias del bot
+        run: |
+          python -m pip install --upgrade pip
+          pip install -r scripts/requirements.txt
+
+      - name: Ejecutar scraper autónomo
+        env:
+          LLM_API_KEY: ${{ secrets.LLM_API_KEY }}
+        run: python scripts/scraper.py
+
+      - name: Commit y push si hubo cambios
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          git config user.name "Team Link Technology Bot"
+          git config user.email "noreply@team-link.tech"
+          if git diff --quiet -- data/feed.json; then
+            echo "No hay cambios en data/feed.json. Nada que commitear."
+          else
+            git add data/feed.json
+            git commit -m "docs(feed): actualización autónoma del feed vía bot scraper"
+
+            git push origin HEAD:${{ github.ref }}
+          fi

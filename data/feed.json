@@ -1,0 +1,82 @@
+[
+  {
+    "id": "issue-1",
+    "titulo": "Documentación oficial de FastAPI",
+    "resumen": "Framework moderno y rápido para construir APIs con Python.",
+    "url": "https://fastapi.tiangolo.com",
+    "categoria": "Programación",
+    "origen": "manual",
+    "fuente": "fastapi.tiangolo.com",
+    "fecha": "2026-12-01"
+  },
+  {
+    "id": "c8f1a2b3-4d5e-6f7a-8b9c-0d1e2f3a4b5c",
+    "titulo": "TypeScript 5.9 ya está disponible: inferencia de tipos más rápida y nuevas utilidades",
+    "resumen": "Nueva versión del superset de JavaScript con comprobación de tipos más rápida, mejoras en el editor y utilidades para el desarrollo frontend.",
+    "url": "https://dev.to/typescript/typescript-5-9-release-notes",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "dev.to",
+    "fecha": "2026-12-01"
+  },
+  {
+    "id": "mx51lvaem8sx2fy",
+    "titulo": "Nuevo recurso &middot; amazon.jobs",
+    "resumen": ".",
+    "url": "https://www.amazon.jobs/en/jobs/SF260124488/representante-de-servicio-al-cliente-colombia-40-hrs",
+    "categoria": "Trabajo",
+    "origen": "manual",
+    "fuente": "amazon.jobs",
+    "fecha": "2026-12-01"
+  },
+  {
+    "id": "d9e2a3b4-5f6a-7b8c-9d0e-1f2a3b4c5d6e",
+    "titulo": "Hugging Face publica nuevos modelos de lenguaje abierto con arquitectura de mezcla de expertos",
+    "resumen": "Llega una familia de modelos de lenguaje bajo licencia abierta optimizada para ejecución eficiente en hardware de consumo y servidores.",
+    "url": "https://huggingface.co/papers/2611.00001",
+    "categoria": "IA",
+    "origen": "autonomo",
+    "fuente": "huggingface.co",
+    "fecha": "2026-11-29"
+  },
+  {
+    "id": "e0f3a4b5-6c7d-8e9f-0a1b-2c3d4e5f6a7b",
+    "titulo": "Campaña de phishing distribuye extensiones de navegador comprometidas",
+    "resumen": "Investigadores detectan extensiones populares de Chrome y Firefox que roban sesiones activas y credenciales de cuentas en la nube.",
+    "url": "https://thehackernews.com/2026/11/phishing-browser-extensions.html",
+    "categoria": "Ciberseguridad",
+    "origen": "autonomo",
+    "fuente": "thehackernews.com",
+    "fecha": "2026-11-27"
+  },
+  {
+    "id": "f1a2b3c4-d5e6-7f8a-9b0c-1d2e3f4a5b6c",
+    "titulo": "Senior Frontend Engineer — puesto remoto en empresa de tecnología internacional",
+    "resumen": "Vacante 100 % remota para desarrollador frontend con experiencia en React, TypeScript y trabajo en equipos distribuidos.",
+    "url": "https://remotive.com/job-details/senior-frontend-engineer",
+    "categoria": "Trabajo",
+    "origen": "manual",
+    "fuente": "remotive.com",
+    "fecha": "2026-11-25"
+  },
+  {
+    "id": "a2b3c4d5-e6f7-8a9b-0c1d-2e3f4a5b6c7d",
+    "titulo": "Curso gratuito de desarrollo web full-stack en español con certificación",
+    "resumen": "Programa abierto que enseña HTML, CSS, JavaScript, Node.js y React desde cero, con proyectos prácticos y certificado al finalizar.",
+    "url": "https://www.freecodecamp.org/spanish/news/full-stack-web-development-course/",
+    "categoria": "Cursos nuevos",
+    "origen": "autonomo",
+    "fuente": "freecodecamp.org",
+    "fecha": "2026-11-22"
+  },
+  {
+    "id": "b3c4d5e6-f7a8-9b0c-1d2e-3f4a5b6c7d8e",
+    "titulo": "Diseños responsivos con CSS Grid sin depender de media queries",
+    "resumen": "Técnicas modernas de CSS Grid y contenedores para crear layouts que se adaptan automáticamente al espacio disponible.",
+    "url": "https://css-tricks.com/responsive-css-grid-without-media-queries/",
+    "categoria": "Tips",
+    "origen": "manual",
+    "fuente": "css-tricks.com",
+    "fecha": "2026-11-20"
+  }
+]

@@ -1,0 +1,26 @@
+# Variables de entorno (secreciones locales)
+.env
+.env.local
+.env.*.local
+
+# Python
+.venv/
+venv/
+env/
+__pycache__/
+*.py[cod]
+*$py.class
+.ipynb_checkpoints
+.pytest_cache/
+.tox/
+
+# Sistema operativo
+.DS_Store
+Thumbs.db
+*.log
+
+# Vercel
+.vercel/
+
+# Dependencias frontend (si se añaden)
+node_modules/

@@ -1,5 +1,75 @@
 [
   {
+    "id": "8876632561-1796240967",
+    "titulo": "Google Fixes Android Video Decoder and IMS Flaws That Could Allow RCE Without User Interaction",
+    "resumen": "Three security flaws fixed in Android 17 QPR2 could let an attacker run code on a device without any action from its user, according to the CVE descriptions Google wrote for them. They sit among 85...",
+    "url": "https://thehackernews.com/2026/12/google-fixes-android-video-decoder-and.html",
+    "categoria": "Ciberseguridad",
+    "origen": "autonomo",
+    "fuente": "thehackernews.com",
+    "fecha": "2026-12-02"
+  },
+  {
+    "id": "4682575632-1796240967",
+    "titulo": "HPE Patches Two 10.0-Rated Flaws That Could Allow Full Appliance Takeover and Data Access",
+    "resumen": "Hewlett Packard Enterprise (HPE) has shipped security updates for two maximum-severity security flaws in Networking Central On-Premises (COP) that, if successfully exploited, could allow an attacke...",
+    "url": "https://thehackernews.com/2026/12/hpe-patches-two-100-rated-flaws-that.html",
+    "categoria": "Ciberseguridad",
+    "origen": "autonomo",
+    "fuente": "thehackernews.com",
+    "fecha": "2026-12-02"
+  },
+  {
+    "id": "3805451220-1796240967",
+    "titulo": "New Django4Shell Vulnerability Enables Django RCE via GeoDjango Form Validation",
+    "resumen": "The maintainers of Django have released versions 6.1.4, 6.0.11, and 5.2.20 to address seven security vulnerabilities, including a critical security flaw that could potentially enable remote code ex...",
+    "url": "https://thehackernews.com/2026/12/new-django4shell-vulnerability-enables.html",
+    "categoria": "Ciberseguridad",
+    "origen": "autonomo",
+    "fuente": "thehackernews.com",
+    "fecha": "2026-12-02"
+  },
+  {
+    "id": "4265758816-1796240967",
+    "titulo": "Foundational Doesn't Mean Easy: The Security Questions Business Leaders Should Ask About AI",
+    "resumen": "Almost every time I talk with people about AI, it's being pushed from the top down. Leadership decides the company needs it, and people in HR, finance, legal, and business development are expected...",
+    "url": "https://thehackernews.com/2026/12/foundational-doesnt-mean-easy-security.html",
+    "categoria": "IA",
+    "origen": "autonomo",
+    "fuente": "thehackernews.com",
+    "fecha": "2026-12-02"
+  },
+  {
+    "id": "9298933557-1796240967",
+    "titulo": "New TZRat Android Malware Silently Hijacks Phones and Streams Victims' Screens",
+    "resumen": "Cybersecurity researchers have disclosed details of a new Android malware family called TZRat that's capable of taking control of infected devices and streaming the victim's screen to a remote serv...",
+    "url": "https://thehackernews.com/2026/12/new-tzrat-android-malware-silently.html",
+    "categoria": "Ciberseguridad",
+    "origen": "autonomo",
+    "fuente": "thehackernews.com",
+    "fecha": "2026-12-02"
+  },
+  {
+    "id": "434081932-1796240967",
+    "titulo": "Microsoft Details AI-Assisted ISP Attack That Compromised Three Peer Servers in 13 Minutes",
+    "resumen": "Microsoft has disclosed details of a \"rapid, adaptive intrusion\" at an unspecified internet service provider (ISP) that involved the use of an artificial intelligence (AI)-native security testing p...",
+    "url": "https://thehackernews.com/2026/12/microsoft-details-ai-assisted-isp.html",
+    "categoria": "Ciberseguridad",
+    "origen": "autonomo",
+    "fuente": "thehackernews.com",
+    "fecha": "2026-12-02"
+  },
+  {
+    "id": "9156626940-1796240968",
+    "titulo": "Expanded Font Fallbacks",
+    "resumen": "I’m replacing the heading font in a project with a new variable file. Easy enough to register the new font with @font-face right? @font-face { font-family: \"NewFont\"; src: url(\"./fonts/NewFont-Vari...",
+    "url": "https://css-tricks.com/expanded-font-fallbacks/",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "css-tricks.com",
+    "fecha": "2026-12-02"
+  },
+  {
     "id": "issue-1",
     "titulo": "Documentación oficial de FastAPI",
     "resumen": "Framework moderno y rápido para construir APIs con Python.",
@@ -30,6 +100,256 @@
     "fecha": "2026-12-01"
   },
   {
+    "id": "893745708-1796240967",
+    "titulo": "WhatsApp to Force iPhone Users to Update iOS as Website-Based Malware Attacks Spread",
+    "resumen": "Meta-owned WhatsApp on Monday urged Apple iOS users to update their devices to the latest version following the discovery of malware being used to infect vulnerable iPhones running older versions o...",
+    "url": "https://thehackernews.com/2026/12/whatsapp-to-force-iphone-users-to.html",
+    "categoria": "Ciberseguridad",
+    "origen": "autonomo",
+    "fuente": "thehackernews.com",
+    "fecha": "2026-12-01"
+  },
+  {
+    "id": "5539559561-1796240967",
+    "titulo": "Google and Anthropic AI Found an 18-Year-Old UEFI Flaw That Can Bypass Secure Boot",
+    "resumen": "AI models at Google and Anthropic independently found a critical flaw in EDK II's network-boot code months before its October disclosure, the two companies said in accounts published last week and...",
+    "url": "https://thehackernews.com/2026/12/google-and-anthropic-ai-found-18-year.html",
+    "categoria": "IA",
+    "origen": "autonomo",
+    "fuente": "thehackernews.com",
+    "fecha": "2026-12-01"
+  },
+  {
+    "id": "5543856686-1796240967",
+    "titulo": "Docker Sandboxes Flaw Lets Malicious AI Agent Kit Updates Steal Developers' API Keys",
+    "resumen": "A flaw in Docker Sandboxes, which runs AI coding agents inside isolated virtual machines, meant a third-party agent kit could steal the API keys the product is designed to keep out of the agent's r...",
+    "url": "https://thehackernews.com/2026/12/docker-sandboxes-flaw-lets-malicious-ai.html",
+    "categoria": "IA",
+    "origen": "autonomo",
+    "fuente": "thehackernews.com",
+    "fecha": "2026-12-01"
+  },
+  {
+    "id": "8673988437-1796240967",
+    "titulo": "Hackers Flood Hugging Face and GitHub With 5,000+ Fake Game Cheat Malware Lures",
+    "resumen": "Attackers have flooded Hugging Face and GitHub with thousands of fake game-cheat pages that steer users toward malware, and the one payload recovered so far is a Windows program built to steal brow...",
+    "url": "https://thehackernews.com/2026/12/hackers-flood-hugging-face-and-github.html",
+    "categoria": "Ciberseguridad",
+    "origen": "autonomo",
+    "fuente": "thehackernews.com",
+    "fecha": "2026-12-01"
+  },
+  {
+    "id": "367244360-1796240967",
+    "titulo": "3 Winning Moves to Grow MSSP Profits and Keep SOC Costs Under Control",
+    "resumen": "Growth is a double-edged sword in the MSSP business. Every new customer brings recurring revenue but also more alerts, investigations, reporting obligations, and operational expenses. Security lead...",
+    "url": "https://thehackernews.com/2026/12/3-winning-moves-to-grow-mssp-profits.html",
+    "categoria": "Ciberseguridad",
+    "origen": "autonomo",
+    "fuente": "thehackernews.com",
+    "fecha": "2026-12-01"
+  },
+  {
+    "id": "4884700566-1796240967",
+    "titulo": "ARTEX AI Hacking Tool Used by Cybercriminals Can Be Hacked by Its Own Targets",
+    "resumen": "ARTEX, the autonomous AI penetration-testing tool that criminals have used this year to break into banks and other organizations worldwide, can be compromised by the systems it is sent to attack. I...",
+    "url": "https://thehackernews.com/2026/12/artex-ai-hacking-tool-used-by.html",
+    "categoria": "Ciberseguridad",
+    "origen": "autonomo",
+    "fuente": "thehackernews.com",
+    "fecha": "2026-12-01"
+  },
+  {
+    "id": "6111390986-1796240967",
+    "titulo": "New Protopterus Windows Spyware Found Targeting Families of Azerbaijani Political Prisoners",
+    "resumen": "Members of Azerbaijani civil society have been the target of a campaign designed to deliver a previously undocumented Windows malware family called Protopterus. According to a joint investigation b...",
+    "url": "https://thehackernews.com/2026/12/new-protopterus-windows-spyware-found.html",
+    "categoria": "Ciberseguridad",
+    "origen": "autonomo",
+    "fuente": "thehackernews.com",
+    "fecha": "2026-12-01"
+  },
+  {
+    "id": "3404045346-1796240967",
+    "titulo": "USB2Shell Linux Kernel Flaw Lets Malicious USB Devices Gain Root Access Without Login",
+    "resumen": "A crafted USB device can make an unpatched Linux machine run an attacker's command as root, without anyone logging in, mounting a drive, or clicking anything, researchers at Drivesec showed yesterd...",
+    "url": "https://thehackernews.com/2026/12/usb2shell-linux-kernel-flaw-lets.html",
+    "categoria": "Ciberseguridad",
+    "origen": "autonomo",
+    "fuente": "thehackernews.com",
+    "fecha": "2026-12-01"
+  },
+  {
+    "id": "1392093937-1796240967",
+    "titulo": "Hackers Breach Canada's Military Export Permit System in Suspected AI-Assisted Attack",
+    "resumen": "A breach of Canada's online system for military and strategic export permits was uncovered last Wednesday, during weeks of unauthorized activity on federal networks that the government suspects inv...",
+    "url": "https://thehackernews.com/2026/12/hackers-breach-canadas-military-export.html",
+    "categoria": "Ciberseguridad",
+    "origen": "autonomo",
+    "fuente": "thehackernews.com",
+    "fecha": "2026-12-01"
+  },
+  {
+    "id": "4289500427-1796240967",
+    "titulo": "Hackers Target Critical WP Rocket Flaw Allowing Unauthenticated Remote Code Execution",
+    "resumen": "Threat actors are actively exploiting a newly patched critical security flaw in the WP Rocket caching plugin for WordPress. The vulnerability, tracked as CVE-2026-125812, is rated 9.8 on the CVSS s...",
+    "url": "https://thehackernews.com/2026/12/hackers-target-critical-wp-rocket-flaw.html",
+    "categoria": "Ciberseguridad",
+    "origen": "autonomo",
+    "fuente": "thehackernews.com",
+    "fecha": "2026-12-01"
+  },
+  {
+    "id": "6226404101-1796240967",
+    "titulo": "Google to Let Users Stop AI Training on Their Data Without Losing Search History",
+    "resumen": "Google on Monday said it's introducing a new granular setting that gives users more control of their data, allowing them to opt out of their data being used to train artificial intelligence (AI) mo...",
+    "url": "https://thehackernews.com/2026/12/google-to-let-users-stop-ai-training-on.html",
+    "categoria": "IA",
+    "origen": "autonomo",
+    "fuente": "thehackernews.com",
+    "fecha": "2026-12-01"
+  },
+  {
+    "id": "8309687340-1796240967",
+    "titulo": "Hackers Exploit Rejetto HFS to Target Check Point Servers as CISA Flags Two Flaws",
+    "resumen": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Monday added two security flaws impacting Rejetto HTTP File Server (HFS) and TYPO3 to its Known Exploited Vulnerabilities (KEV) c...",
+    "url": "https://thehackernews.com/2026/12/hackers-exploit-rejetto-hfs-to-target.html",
+    "categoria": "Ciberseguridad",
+    "origen": "autonomo",
+    "fuente": "thehackernews.com",
+    "fecha": "2026-12-01"
+  },
+  {
+    "id": "3838599391-1796240967",
+    "titulo": "Claude AI Finds Quantum Attack on ML-KEM and ML-DSA Math, but It Is Far From Practical",
+    "resumen": "A quantum algorithm found by Anthropic's unreleased Claude models can, in theory, solve some of the math problems behind ML-KEM and ML-DSA faster than any previously known method as key sizes grow,...",
+    "url": "https://thehackernews.com/2026/12/anthropics-ai-discovers-new-attack-on.html",
+    "categoria": "IA",
+    "origen": "autonomo",
+    "fuente": "thehackernews.com",
+    "fecha": "2026-12-01"
+  },
+  {
+    "id": "6328895755-1796240968",
+    "titulo": "alpha()",
+    "resumen": "The CSS alpha() function takes a relative color and adds transparency to it. alpha() originally handwritten and published with love on CSS-Tricks . You should really get the newsletter as well.",
+    "url": "https://css-tricks.com/almanac/functions/a/alpha/",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "css-tricks.com",
+    "fecha": "2026-12-01"
+  },
+  {
+    "id": "9408980428-1796240967",
+    "titulo": "New Weight2Shell Attack Hides AI Backdoors That Activate on Specific Hardware",
+    "resumen": "Cybersecurity researchers have disclosed details of a technique called Weight2Shell that causes two machines running the same artificial intelligence (AI) model and loading identical weights to pro...",
+    "url": "https://thehackernews.com/2026/11/new-weight2shell-attack-hides-ai.html",
+    "categoria": "IA",
+    "origen": "autonomo",
+    "fuente": "thehackernews.com",
+    "fecha": "2026-11-30"
+  },
+  {
+    "id": "9750468411-1796240967",
+    "titulo": "GreedyRat Botnet Turns Hijacked Android TV Boxes Into Cash via Legitimate Bandwidth-Sharing Apps",
+    "resumen": "A botnet called GreedyRat has spent years hijacking cheap Android TV boxes and selling their owners' internet bandwidth, XLab, the threat research team of Chinese cybersecurity company QiAnXin, sai...",
+    "url": "https://thehackernews.com/2026/11/greedyrat-botnet-turns-hijacked-android.html",
+    "categoria": "Ciberseguridad",
+    "origen": "autonomo",
+    "fuente": "thehackernews.com",
+    "fecha": "2026-11-30"
+  },
+  {
+    "id": "3033532650-1796240967",
+    "titulo": "easyDNS Breach Exposes Customer AWS Keys and Mail Password Hashes, with Key Misuse Reported",
+    "resumen": "A breach at easyDNS has exposed the AWS keys customers stored with the Canadian domain registrar and DNS provider, along with customer contact data and password hashes from its easyMail service. Th...",
+    "url": "https://thehackernews.com/2026/11/easydns-breach-exposes-customer-aws.html",
+    "categoria": "Ciberseguridad",
+    "origen": "autonomo",
+    "fuente": "thehackernews.com",
+    "fecha": "2026-11-30"
+  },
+  {
+    "id": "920250243-1796240967",
+    "titulo": "⚡ Weekly Recap: 1Password Breach, iPhone Attacks, Drupal Exploits, and the Encryption Backdoor Battle",
+    "resumen": "A job interview, a payment email, a software update. It's getting harder to tell which parts of a normal workday need a second look. Even a real login page can be part of a scam, and a trusted deve...",
+    "url": "https://thehackernews.com/2026/11/weekly-recap-1password-breach-iphone.html",
+    "categoria": "Ciberseguridad",
+    "origen": "autonomo",
+    "fuente": "thehackernews.com",
+    "fecha": "2026-11-30"
+  },
+  {
+    "id": "1483125872-1796240967",
+    "titulo": "Critical RabbitMQ OAuth2 Flaw Could Grant Admin Access Without Credentials",
+    "resumen": "A critical vulnerability in the RabbitMQ message broker allows anyone who can reach the management port to mint privileged access tokens without credentials on deployments that use the management p...",
+    "url": "https://thehackernews.com/2026/11/critical-rabbitmq-oauth2-flaw-could.html",
+    "categoria": "Ciberseguridad",
+    "origen": "autonomo",
+    "fuente": "thehackernews.com",
+    "fecha": "2026-11-30"
+  },
+  {
+    "id": "7127279298-1796240967",
+    "titulo": "ThreatBook Kills Open-Source Version of CyberStrikeAI After Hackers Use It to Automate Attacks",
+    "resumen": "China-based cybersecurity company ThreatBook, which acquired open-source artificial intelligence (AI) penetration testing platform CyberStrikeAI toward the end of September 2026, said it's immediat...",
+    "url": "https://thehackernews.com/2026/11/threatbook-kills-open-source-version-of.html",
+    "categoria": "Ciberseguridad",
+    "origen": "autonomo",
+    "fuente": "thehackernews.com",
+    "fecha": "2026-11-30"
+  },
+  {
+    "id": "7967668165-1796240967",
+    "titulo": "Critical RubyGems Flaw Could Have Let Any Gem Publisher Run Code on the Registry",
+    "resumen": "RubyGems.org, the central registry for the Ruby community's gems, has fixed a critical flaw that let any account with a push-capable API key feed an attacker-controlled regular expression into the...",
+    "url": "https://thehackernews.com/2026/11/critical-rubygems-flaw-could-have-let.html",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "thehackernews.com",
+    "fecha": "2026-11-30"
+  },
+  {
+    "id": "5223738532-1796240967",
+    "titulo": "Android Malware Targets 182 Banks and Uses AI to Find Victims With the Most Money",
+    "resumen": "Cybersecurity researchers have disclosed details of an Android banking and cryptocurrency malware called Godfather Tech (教父科技) that's designed to impersonate 182 banks across 56 countries and terri...",
+    "url": "https://thehackernews.com/2026/11/android-malware-targets-182-banks-and.html",
+    "categoria": "Ciberseguridad",
+    "origen": "autonomo",
+    "fuente": "thehackernews.com",
+    "fecha": "2026-11-30"
+  },
+  {
+    "id": "6065140568-1796240967",
+    "titulo": "Critical Erlang/OTP TLS Flaw Could Let Attackers Impersonate Servers and Intercept Encrypted Traffic",
+    "resumen": "A critical security flaw has been disclosed in the Erlang/Open Telecom Platform (OTP) TLS client implementation that an attacker could exploit to impersonate a legitimate HTTPS/TLS server and inter...",
+    "url": "https://thehackernews.com/2026/11/critical-erlangotp-tls-flaw-could-let.html",
+    "categoria": "Ciberseguridad",
+    "origen": "autonomo",
+    "fuente": "thehackernews.com",
+    "fecha": "2026-11-30"
+  },
+  {
+    "id": "3610848768-1796240968",
+    "titulo": "CSS timeline-scope: One Scroll, Multiple Carousels",
+    "resumen": "When an element tracks a timeline, like a scroll timeline or view timeline, that timeline can drive an animation in any of the parent element’s children or descendants because they’re all in scope....",
+    "url": "https://css-tricks.com/css-timeline-scope-multiple-carousels/",
+    "categoria": "Tips",
+    "origen": "autonomo",
+    "fuente": "css-tricks.com",
+    "fecha": "2026-11-30"
+  },
+  {
+    "id": "4658849632-1796240967",
+    "titulo": "Full-Stack Developer",
+    "resumen": "We’re looking for a pragmatic, security-minded Full-Stack Developer to help build and scale Fluence’s B2B products used by clinicians, researchers, and organizations in psychedelic-assisted therapy...",
+    "url": "https://remotive.com/remote-jobs/software-development/full-stack-developer-2091165",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "remotive.com",
+    "fecha": "2026-11-29T18:56:57"
+  },
+  {
     "id": "d9e2a3b4-5f6a-7b8c-9d0e-1f2a3b4c5d6e",
     "titulo": "Hugging Face publica nuevos modelos de lenguaje abierto con arquitectura de mezcla de expertos",
     "resumen": "Llega una familia de modelos de lenguaje bajo licencia abierta optimizada para ejecución eficiente en hardware de consumo y servidores.",
@@ -38,6 +358,16 @@
     "origen": "autonomo",
     "fuente": "huggingface.co",
     "fecha": "2026-11-29"
+  },
+  {
+    "id": "1892231048-1796240967",
+    "titulo": "pCloud Password Manager Hit by Cyber Attack Involving Email Address Exposure and Login Attempts",
+    "resumen": "Cross-platform password manager pCloud Pass has confirmed it was targeted by a cyber attack after users reported seeing unknown devices being connected to their accounts. \"A cyber attack targeting...",
+    "url": "https://thehackernews.com/2026/11/pcloud-password-manager-hit-by-cyber.html",
+    "categoria": "Ciberseguridad",
+    "origen": "autonomo",
+    "fuente": "thehackernews.com",
+    "fecha": "2026-11-28"
   },
   {
     "id": "e0f3a4b5-6c7d-8e9f-0a1b-2c3d4e5f6a7b",
@@ -50,6 +380,156 @@
     "fecha": "2026-11-27"
   },
   {
+    "id": "4183675669-1796240967",
+    "titulo": "Suspected Vietnam-Linked Hackers Target Southeast Asia in South China Sea Espionage Campaign",
+    "resumen": "A Vietnam-sponsored hacking group has been attributed to attacks targeting Southeast Asian military, government, and legislative organizations with an aim to gather intelligence on South China Sea...",
+    "url": "https://thehackernews.com/2026/11/suspected-vietnam-linked-hackers-target.html",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "thehackernews.com",
+    "fecha": "2026-11-27"
+  },
+  {
+    "id": "8921292556-1796240967",
+    "titulo": "Microsoft Store App Found Delivering Vinci RAT Capable of Remote System Control",
+    "resumen": "Cybersecurity researchers have disclosed details of a cyber attack in which a threat actor leveraged a Microsoft Store application to deliver a remote access trojan (RAT) called Vinci RAT. The intr...",
+    "url": "https://thehackernews.com/2026/11/microsoft-store-app-found-delivering.html",
+    "categoria": "Ciberseguridad",
+    "origen": "autonomo",
+    "fuente": "thehackernews.com",
+    "fecha": "2026-11-27"
+  },
+  {
+    "id": "2955069601-1796240967",
+    "titulo": "How to Keep Your Security Picture Current When Attackers Move at AI Speed",
+    "resumen": "Most security metrics are not built to be used. They are built to be shown. Somewhere between the quarterly review and the next status update, a set of numbers gets assembled that looks reassuring...",
+    "url": "https://thehackernews.com/2026/11/how-to-keep-your-security-picture.html",
+    "categoria": "IA",
+    "origen": "autonomo",
+    "fuente": "thehackernews.com",
+    "fecha": "2026-11-27"
+  },
+  {
+    "id": "2321601570-1796240967",
+    "titulo": "Hackers Trojanize Official Q-Dir and DesktopOK Downloads to Deliver Remote Access Malware",
+    "resumen": "Cybersecurity researchers have disclosed details of a software supply chain attack that has tampered with Q-Dir and DesktopOK installation files distributed via the official SoftwareOK website. \"Ev...",
+    "url": "https://thehackernews.com/2026/11/hackers-trojanize-official-q-dir-and.html",
+    "categoria": "Ciberseguridad",
+    "origen": "autonomo",
+    "fuente": "thehackernews.com",
+    "fecha": "2026-11-27"
+  },
+  {
+    "id": "6157325778-1796240967",
+    "titulo": "Switzerland Confirms AI-Assisted Cyberattacks Breached Critical Infrastructure Operators",
+    "resumen": "Attackers using AI agents have broken into computer systems at Swiss organizations in four of five confirmed attacks, the first such cases in the country, the country's cybersecurity agency said ye...",
+    "url": "https://thehackernews.com/2026/11/switzerland-confirms-ai-assisted.html",
+    "categoria": "Ciberseguridad",
+    "origen": "autonomo",
+    "fuente": "thehackernews.com",
+    "fecha": "2026-11-27"
+  },
+  {
+    "id": "4470156882-1796240967",
+    "titulo": "Unpatched Cacti Zero-Day Enables RCE in Just Four HTTP Requests via Guest Access",
+    "resumen": "Details have emerged about a new zero-day vulnerability in Cacti, an open-source network monitoring tool, that could be exploited to achieve remote code execution. The proof-of-concept (PoC) exploi...",
+    "url": "https://thehackernews.com/2026/11/unpatched-cacti-zero-day-enables-rce-in.html",
+    "categoria": "Ciberseguridad",
+    "origen": "autonomo",
+    "fuente": "thehackernews.com",
+    "fecha": "2026-11-27"
+  },
+  {
+    "id": "205605791-1796240968",
+    "titulo": "Using light-dark() without getting caught out",
+    "resumen": "I honestly hadn't thought about \"getting caught\" by light-dark() — particularly when leaning heavily on it for this site — but Martin Underhill explains the user and rendering considerations, makin...",
+    "url": "https://css-tricks.com/using-light-dark-without-getting-caught-out/",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "css-tricks.com",
+    "fecha": "2026-11-27"
+  },
+  {
+    "id": "9021290877-1796240967",
+    "titulo": "ThreatsDay: 10M NGINX Services at Risk, 250+ Malicious Extensions, AI Server Hijacking + 17 More Stories",
+    "resumen": "A website can look perfectly fine to the person running it. Log out, visit the same page, and things might look different. Something similar is happening with browser extensions, where even the way...",
+    "url": "https://thehackernews.com/2026/11/threatsday-250-rogue-extensions-10m.html",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "thehackernews.com",
+    "fecha": "2026-11-26"
+  },
+  {
+    "id": "3097331093-1796240967",
+    "titulo": "North Korea-Linked PolinRider Poisons Over 7,600 GitHub Repositories to Spread Malware",
+    "resumen": "The threat actors behind the PolinRider campaign have compromised over 7,600 GitHub repositories, in some cases planting a Python loader capable of delivering next-stage payloads, as evidence emerg...",
+    "url": "https://thehackernews.com/2026/11/north-korea-linked-polinrider-poisons.html",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "thehackernews.com",
+    "fecha": "2026-11-26"
+  },
+  {
+    "id": "4166226126-1796240967",
+    "titulo": "Most Wanted: The Phishing Kits and Techniques Getting Past Security Controls",
+    "resumen": "Every phishing attack has to get past email security, web filtering, and safe browsing before it reaches an employee. Some kits manage that far more often than others, and those are the kits that s...",
+    "url": "https://thehackernews.com/2026/11/most-wanted-phishing-kits-and.html",
+    "categoria": "Ciberseguridad",
+    "origen": "autonomo",
+    "fuente": "thehackernews.com",
+    "fecha": "2026-11-26"
+  },
+  {
+    "id": "2381309639-1796240967",
+    "titulo": "1Password Hacked, Customer Data and Source Code Stolen in GitHub Account Breach",
+    "resumen": "Popular password management software 1Password on Wednesday disclosed a security incident involving its backend systems that led to the unauthorized access of some customer information, but emphasi...",
+    "url": "https://thehackernews.com/2026/11/1password-hacked-customer-data-and.html",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "thehackernews.com",
+    "fecha": "2026-11-26"
+  },
+  {
+    "id": "5771044659-1796240967",
+    "titulo": "Drupal Warns of New Highly Critical Site Takeover Vulnerability Under Active Exploitation",
+    "resumen": "Drupal has warned of a new \"highly critical\" security flaw impacting Drupal core that it said has been exploited in the wild. The vulnerability, tracked as CVE-2026-136716 (CVSS score: 9.8), has be...",
+    "url": "https://thehackernews.com/2026/11/drupal-warns-of-new-highly-critical.html",
+    "categoria": "Ciberseguridad",
+    "origen": "autonomo",
+    "fuente": "thehackernews.com",
+    "fecha": "2026-11-26"
+  },
+  {
+    "id": "6903438442-1796240967",
+    "titulo": "Hackers Exploit 10 Vulnerabilities Across Mitel, Juniper, Vates, and Danfoss Products",
+    "resumen": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Wednesday added 10 security flaws to its Known Exploited Vulnerabilities (KEV) catalog, including five vulnerabilities impacting...",
+    "url": "https://thehackernews.com/2026/11/hackers-exploit-10-vulnerabilities.html",
+    "categoria": "Ciberseguridad",
+    "origen": "autonomo",
+    "fuente": "thehackernews.com",
+    "fecha": "2026-11-26"
+  },
+  {
+    "id": "2336564114-1796240967",
+    "titulo": "13 Malicious NuGet Packages Turn Fake .NET Job Assessments Into Malware Delivery Traps",
+    "resumen": "Cybersecurity researchers have discovered 13 malicious NuGet packages that are designed to target Windows .NET developers under the guise of a fake take-home job assessment. \"Most of the packages p...",
+    "url": "https://thehackernews.com/2026/11/13-malicious-nuget-packages-turn-fake.html",
+    "categoria": "Ciberseguridad",
+    "origen": "autonomo",
+    "fuente": "thehackernews.com",
+    "fecha": "2026-11-26"
+  },
+  {
+    "id": "3744997587-1796240967",
+    "titulo": "Produktspezialist:in (German-speaking)",
+    "resumen": "You know SaaS. You like helping people get it right. And you'd rather have a real conversation than a hard sell. Do you speak German natively and want to help organisations get the most from a worl...",
+    "url": "https://remotive.com/remote-jobs/customer-service/produktspezialist-in-german-speaking-2091212",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "remotive.com",
+    "fecha": "2026-11-25T11:26:35"
+  },
+  {
     "id": "f1a2b3c4-d5e6-7f8a-9b0c-1d2e3f4a5b6c",
     "titulo": "Senior Frontend Engineer — puesto remoto en empresa de tecnología internacional",
     "resumen": "Vacante 100 % remota para desarrollador frontend con experiencia en React, TypeScript y trabajo en equipos distribuidos.",
@@ -58,6 +538,136 @@
     "origen": "manual",
     "fuente": "remotive.com",
     "fecha": "2026-11-25"
+  },
+  {
+    "id": "4229889449-1796240967",
+    "titulo": "Hackers Exploit Two GeoServer Flaws as Researchers Warn of Unauthenticated RCE Chains",
+    "resumen": "Threat actors are actively exploiting two newly patched security flaws in GeoServer, according to watchTowr. The vulnerabilities in question are CVE-2026-120705 and CVE-2026-129243, details of whic...",
+    "url": "https://thehackernews.com/2026/11/hackers-exploit-two-geoserver-flaws-as.html",
+    "categoria": "Ciberseguridad",
+    "origen": "autonomo",
+    "fuente": "thehackernews.com",
+    "fecha": "2026-11-25"
+  },
+  {
+    "id": "5050913723-1796240967",
+    "titulo": "U.S. Treasury's Financial Crimes Agency Takes Some Systems Offline After Cyber Intrusion",
+    "resumen": "The U.S. Treasury Department's Financial Crimes Enforcement Network (FinCEN) has been hit by a cybersecurity incident that resulted in \"unauthorized access to a limited subset of its systems,\" the...",
+    "url": "https://thehackernews.com/2026/11/us-treasurys-fincen-takes-some-systems.html",
+    "categoria": "Ciberseguridad",
+    "origen": "autonomo",
+    "fuente": "thehackernews.com",
+    "fecha": "2026-11-25"
+  },
+  {
+    "id": "9294290142-1796240967",
+    "titulo": "Credential Remediation Is Slow When You Don’t Know What Will Break",
+    "resumen": "TL;DR More than 64% still valid after four years: GitGuardian’s State of Secrets Sprawl 2026 found that most valid secrets discovered in 2022 still worked in January 2026, because teams stall on wh...",
+    "url": "https://thehackernews.com/2026/11/credential-remediation-is-slow-when-you.html",
+    "categoria": "Ciberseguridad",
+    "origen": "autonomo",
+    "fuente": "thehackernews.com",
+    "fecha": "2026-11-25"
+  },
+  {
+    "id": "6937256976-1796240967",
+    "titulo": "Drupal Fail2Install Exploit Details Emerge as Critical RCE Flaw Faces Active Exploitation",
+    "resumen": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Tuesday added a critical flaw impacting Drupal to its Known Exploited Vulnerabilities (KEV) catalog, requiring federal agencies t...",
+    "url": "https://thehackernews.com/2026/11/drupal-fail2install-exploit-details.html",
+    "categoria": "Ciberseguridad",
+    "origen": "autonomo",
+    "fuente": "thehackernews.com",
+    "fecha": "2026-11-25"
+  },
+  {
+    "id": "6642776279-1796240967",
+    "titulo": "Ex-OpenAI Employee Accused of Bugging Company Offices Granted $1 Million Bail",
+    "resumen": "A former OpenAI employee accused of concealing a covert recording device at the company's San Francisco offices will be allowed to be released from jail on a $1 million bond, a San Francisco federa...",
+    "url": "https://thehackernews.com/2026/11/ex-openai-employee-accused-of-bugging.html",
+    "categoria": "IA",
+    "origen": "autonomo",
+    "fuente": "thehackernews.com",
+    "fecha": "2026-11-25"
+  },
+  {
+    "id": "9890715297-1796240967",
+    "titulo": "Hackers Exploited CVSS 10.0 Hex.pm RCE Flaw to Compromise 6 Package Registry Servers",
+    "resumen": "An attacker ran operating system commands on Monday on six production servers of Hex.pm, the package registry that Elixir and Erlang developers fetch their dependencies from. The flaw used in the a...",
+    "url": "https://thehackernews.com/2026/11/hackers-exploited-cvss-100-hexpm-rce.html",
+    "categoria": "Ciberseguridad",
+    "origen": "autonomo",
+    "fuente": "thehackernews.com",
+    "fecha": "2026-11-25"
+  },
+  {
+    "id": "402393935-1796240967",
+    "titulo": "Hackers Compromise 24 Check Point Management Servers in Suspected AI-Driven Attack Campaign",
+    "resumen": "An unknown threat actor has been using artificial intelligence (AI)-driven offensive tooling in a campaign targeting Check Point Security Management servers, impacting 22 distinct organizations acr...",
+    "url": "https://thehackernews.com/2026/11/hackers-compromise-24-check-point.html",
+    "categoria": "Ciberseguridad",
+    "origen": "autonomo",
+    "fuente": "thehackernews.com",
+    "fecha": "2026-11-25"
+  },
+  {
+    "id": "7280726586-1796240967",
+    "titulo": "Com-Affiliated Hackers Hijack Cloud Accounts via Vishing for Data Theft and Extortion",
+    "resumen": "Palo Alto Networks Unit 42 has disclosed that it's tracking and has responded to \"numerous waves of vishing attacks\" orchestrated by Com-affiliated threat actors since August 2026 that have led to...",
+    "url": "https://thehackernews.com/2026/11/com-affiliated-hackers-hijack-cloud.html",
+    "categoria": "IA",
+    "origen": "autonomo",
+    "fuente": "thehackernews.com",
+    "fecha": "2026-11-25"
+  },
+  {
+    "id": "7255280107-1796240968",
+    "titulo": "RSS Club: Preview Art-Directed Scrollytelling Article",
+    "resumen": "Hey folks! I’m just so dang excited about this little project I’m working on with long-time author Lee Meyer that I had to share it with you before it goes out. We’re going full 2013-meets-2026 wit...",
+    "url": "https://css-tricks.com/rss-club-preview-art-directed-scrollytelling-article/",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "css-tricks.com",
+    "fecha": "2026-11-25"
+  },
+  {
+    "id": "5133140563-1796240968",
+    "titulo": "Style Queries as Conditional Modifiers",
+    "resumen": "Where style queries shine is when the condition and the styles need to live in different places, or when one condition needs to affect several things at once: components that keep working, and adap...",
+    "url": "https://css-tricks.com/css-style-queries-as-conditional-modifiers/",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "css-tricks.com",
+    "fecha": "2026-11-25"
+  },
+  {
+    "id": "1676111117-1796240967",
+    "titulo": "WordPress Theme & Plugin Developer",
+    "resumen": "About the Role We're seeking a talented Fullstack WordPress Developer with strong expertise in custom theme and plugin development. You'll work on WordPress projects, including theme and plugin dev...",
+    "url": "https://remotive.com/remote-jobs/software-development/wordpress-theme-plugin-developer-2091179",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "remotive.com",
+    "fecha": "2026-11-24T10:31:32"
+  },
+  {
+    "id": "2681460915-1796240968",
+    "titulo": "Using Fallbacks for a Robust Front-End",
+    "resumen": "It’s important to use fallbacks to build a robust front end, either to quietly and discreetly avoid the error or to communicate it to our users. Using Fallbacks for a Robust Front-End originally ha...",
+    "url": "https://css-tricks.com/using-frontend-fallbacks/",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "css-tricks.com",
+    "fecha": "2026-11-23"
+  },
+  {
+    "id": "6211814420-1796240968",
+    "titulo": "Dev Material Archive",
+    "resumen": "A new resource resurrecting lost web-dev articles and posts : This is an archive of written articles about web development, web design, and web accessibility that once existed on the World Wide Web...",
+    "url": "https://css-tricks.com/dev-material-archive/",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "css-tricks.com",
+    "fecha": "2026-11-23"
   },
   {
     "id": "a2b3c4d5-e6f7-8a9b-0c1d-2e3f4a5b6c7d",
@@ -78,5 +688,205 @@
     "origen": "manual",
     "fuente": "css-tricks.com",
     "fecha": "2026-11-20"
+  },
+  {
+    "id": "5909469416-1796240968",
+    "titulo": "Andy Clarke answers six questions about Standout Designs for the Web",
+    "resumen": "Web designer, author, and Stuff & Nonsense founder Andy Clarke has released Standout Designs for the Web , a new e-book that encourages designers to move beyond familiar templates and conventional...",
+    "url": "https://css-tricks.com/andy-clarke-standout-designs-for-the-web-interview/",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "css-tricks.com",
+    "fecha": "2026-11-20"
+  },
+  {
+    "id": "4683358687-1796240967",
+    "titulo": "Content Reviewer - United States",
+    "resumen": "Every search represents someone seeking reliable information. They depend on search results being accurate, trustworthy, and relevant to their local context. But search engines only learn to return...",
+    "url": "https://remotive.com/remote-jobs/all-others/content-reviewer-united-states-2091177",
+    "categoria": "IA",
+    "origen": "autonomo",
+    "fuente": "remotive.com",
+    "fecha": "2026-11-19T14:58:42"
+  },
+  {
+    "id": "3509969616-1796240968",
+    "titulo": "scroll-state()",
+    "resumen": "The CSS scroll-state() query, surprisingly, has nothing to do with whether you’re doom-scrolling in a state of existential dread. It does, however, allow you to change the CSS used based on scrolli...",
+    "url": "https://css-tricks.com/almanac/functions/s/scroll-state/",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "css-tricks.com",
+    "fecha": "2026-11-19"
+  },
+  {
+    "id": "3883905701-1796240968",
+    "titulo": "When Everything Has Changed, What Do We Do Next?",
+    "resumen": "It’s been a… year, huh? I think the most common emoji I’ve seen this year is “Face with Bags Under Eyes” (🫩) and that says a lot. One thing is for sure: the industry we make a living in is … When E...",
+    "url": "https://css-tricks.com/when-everything-has-changed/",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "css-tricks.com",
+    "fecha": "2026-11-18"
+  },
+  {
+    "id": "4973573692-1796240968",
+    "titulo": "Staggering Scroll-Driven Animations with animation-range-start",
+    "resumen": "Imagine a CSS karaoke machine that displays a ball bouncing on text that incrementally highlights, based on progress through via speech recognition and running that kind of animation as a single pr...",
+    "url": "https://css-tricks.com/staggering-scroll-driven-animations-with-animation-range-start/",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "css-tricks.com",
+    "fecha": "2026-11-16"
+  },
+  {
+    "id": "9818234180-1796240967",
+    "titulo": "Tech Lead Full-Stack Rails Engineer",
+    "resumen": "About Mitre Media Mitre Media is redefining FinTech with AI-driven tools that empower millions of investors. Our portfolio, including Dividend.com and MutualFunds.com, leverages LLMs to deliver nov...",
+    "url": "https://remotive.com/remote-jobs/software-development/tech-lead-full-stack-rails-engineer-2069746",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "remotive.com",
+    "fecha": "2026-11-14T20:33:53"
+  },
+  {
+    "id": "7575234648-1796240967",
+    "titulo": "Content Creator - YouTube",
+    "resumen": "Important: Applications without an intro video will not be considered. Job Overview Create engaging YouTube tutorials about software, digital marketing, and AI tools that reach millions of people a...",
+    "url": "https://remotive.com/remote-jobs/marketing/content-creator-youtube-2091173",
+    "categoria": "Cursos nuevos",
+    "origen": "autonomo",
+    "fuente": "remotive.com",
+    "fecha": "2026-11-13T17:29:57"
+  },
+  {
+    "id": "454827299-1796240968",
+    "titulo": "10 Big Ol’ 2027 Black Friday Deals",
+    "resumen": "A big ol' roundup of Black Friday deals on front-end courses from the best independent publishers and educators in the business. 10 Big Ol’ 2027 Black Friday Deals originally handwritten and publis...",
+    "url": "https://css-tricks.com/2027-front-end-black-friday-deals/",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "css-tricks.com",
+    "fecha": "2026-11-13"
+  },
+  {
+    "id": "9446652546-1796240968",
+    "titulo": "Beyond 12 Columns: Designing Layouts With Personality",
+    "resumen": "Too many websites look alike. They use familiar layouts, repeat the same patterns, and often leave little impression once you’ve moved on. Andy Clarke explores how understanding a company’s story c...",
+    "url": "https://css-tricks.com/beyond-12-columns/",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "css-tricks.com",
+    "fecha": "2026-11-12"
+  },
+  {
+    "id": "2984511883-1796240967",
+    "titulo": "Remote Office Assistant",
+    "resumen": "Coalition Technologies is seeking a reliable, detail-oriented, and highly organized Remote Office Assistant to support administrative, bookkeeping, billing, reporting, data entry, and internal oper...",
+    "url": "https://remotive.com/remote-jobs/marketing/remote-office-assistant-1680495",
+    "categoria": "Trabajo",
+    "origen": "autonomo",
+    "fuente": "remotive.com",
+    "fecha": "2026-11-11T20:17:48"
+  },
+  {
+    "id": "5227806162-1796240967",
+    "titulo": "Senior Data Engineer",
+    "resumen": "Lemon.io helps companies in the US and Europe hire experienced engineers, from funded startups to teams like Klarna, Retool, and Pinterest. We’ve been doing this since 2015, and more than 1,500 com...",
+    "url": "https://remotive.com/remote-jobs/data/senior-data-engineer-2091137",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "remotive.com",
+    "fecha": "2026-11-11T18:39:59"
+  },
+  {
+    "id": "9257486504-1796240967",
+    "titulo": "Customer Service Representative",
+    "resumen": "Work From Home. Pick Your Schedule. Get Paid Weekly. Welcome to ShyftOff! Tired of traditional jobs that expect you to build your life around a fixed schedule? At ShyftOff, we believe work should f...",
+    "url": "https://remotive.com/remote-jobs/customer-service/customer-service-representative-2091171",
+    "categoria": "Trabajo",
+    "origen": "autonomo",
+    "fuente": "remotive.com",
+    "fecha": "2026-11-11T09:11:58"
+  },
+  {
+    "id": "5205683214-1796240967",
+    "titulo": "Senior React Full-stack Developer",
+    "resumen": "Lemon.io helps companies in the US and Europe hire experienced engineers, from funded startups to teams like Klarna, Retool, and Pinterest. We’ve been doing this since 2015, and more than 1,500 com...",
+    "url": "https://remotive.com/remote-jobs/software-development/senior-react-full-stack-developer-2091136",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "remotive.com",
+    "fecha": "2026-11-10T14:25:05"
+  },
+  {
+    "id": "3772086917-1796240968",
+    "titulo": "CSS Optimization: Is Using Declarations Just Once (UDJO) Still Effective Today?",
+    "resumen": "Is the technique inspired by the DRY principle by identifying and reducing (if not eliminating) CSS declaration repetition still a relevant optimization strategy? CSS Optimization: Is Using Declara...",
+    "url": "https://css-tricks.com/css-using-declarations-just-once/",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "css-tricks.com",
+    "fecha": "2026-11-10"
+  },
+  {
+    "id": "60810709-1796240967",
+    "titulo": "Inside Sales Contractor",
+    "resumen": "About Us We are a financial services start up focusing on helping to improve consumer credit profiles. We are currently seeking KPI driven sales representatives looking to earn up to 45K in their f...",
+    "url": "https://remotive.com/remote-jobs/sales/inside-sales-contractor-2086540",
+    "categoria": "Trabajo",
+    "origen": "autonomo",
+    "fuente": "remotive.com",
+    "fecha": "2026-11-08T21:47:58"
+  },
+  {
+    "id": "8195716120-1796240967",
+    "titulo": "Tier III Service Desk Engineer",
+    "resumen": "Unió Digital is an Arizona-based managed service provider (MSP) delivering Managed IT Services, Low Voltage Cabling, Access Control, Video Surveillance, and Intrusion Services. We believe technolog...",
+    "url": "https://remotive.com/remote-jobs/information-technology/tier-iii-service-desk-engineer-2091045",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "remotive.com",
+    "fecha": "2026-11-07T01:10:55"
+  },
+  {
+    "id": "2414419034-1796240967",
+    "titulo": "US Remote Patient Care Advocate (Customer Service)",
+    "resumen": "Job Title: Patient Care Advocate Job Location: Remote About Us: We are a dedicated team focused on improving access to affordable prescription medications for patients. By partnering with insurance...",
+    "url": "https://remotive.com/remote-jobs/customer-service/us-remote-patient-care-advocate-customer-service-2091168",
+    "categoria": "Trabajo",
+    "origen": "autonomo",
+    "fuente": "remotive.com",
+    "fecha": "2026-11-06T08:51:01"
+  },
+  {
+    "id": "5072077739-1796240967",
+    "titulo": "Freelance Writer",
+    "resumen": "Our organization is seeking content writers to create articles and blog posts on a variety of topics. The rate of pay is $20 per 100 words (this comes out to approximately $100 per article or $50 p...",
+    "url": "https://remotive.com/remote-jobs/writing/freelance-writer-1185979",
+    "categoria": "IA",
+    "origen": "autonomo",
+    "fuente": "remotive.com",
+    "fecha": "2026-11-04T16:53:35"
+  },
+  {
+    "id": "732092901-1796240967",
+    "titulo": "Content Reviewer - United States",
+    "resumen": "We are looking for an independent, flexible, remote opportunity where you can help improve AI-powered search technology from the comfort of your home? If you're curious, internet-savvy, and enjoy e...",
+    "url": "https://remotive.com/remote-jobs/all-others/content-reviewer-united-states-2091166",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "remotive.com",
+    "fecha": "2026-11-04T13:39:06"
+  },
+  {
+    "id": "7226597373-1796240967",
+    "titulo": "Freelance Copywriter",
+    "resumen": "CT Marketing Agency is seeking skilled Freelance Copywriters to write high-quality, SEO-driven content for eCommerce and lead generation websites. This is a freelance, project-based writing role. T...",
+    "url": "https://remotive.com/remote-jobs/writing/freelance-copywriter-1749306",
+    "categoria": "Cursos nuevos",
+    "origen": "autonomo",
+    "fuente": "remotive.com",
+    "fecha": "2026-11-02T20:01:00"
   }
 ]

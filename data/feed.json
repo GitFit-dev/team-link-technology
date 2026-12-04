@@ -1,5 +1,195 @@
 [
   {
+    "id": "8946113112-1796387916",
+    "titulo": "How I almost found the eMudhra d=4 Private Key",
+    "resumen": "Comments",
+    "url": "https://blog.hboeck.de/archives/910-How-I-almost-found-the-eMudhra-d4-Private-Key.html",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "blog.hboeck.de",
+    "fecha": "2026-12-04"
+  },
+  {
+    "id": "7524959847-1796387916",
+    "titulo": "An OS with no threads: The Actor Model",
+    "resumen": "Comments",
+    "url": "https://www.timdbg.com/posts/dbgos-actor-model/",
+    "categoria": "IA",
+    "origen": "autonomo",
+    "fuente": "timdbg.com",
+    "fecha": "2026-12-04"
+  },
+  {
+    "id": "625527964-1796387916",
+    "titulo": "Keeping HTTPS Connections Safe in Chrome",
+    "resumen": "Comments",
+    "url": "https://blog.google/security/keeping-https-connections-safe-in-chrome/",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "blog.google",
+    "fecha": "2026-12-04"
+  },
+  {
+    "id": "4337634880-1796387916",
+    "titulo": "Avoiding embarrassment is getting expensive",
+    "resumen": "Comments",
+    "url": "https://tornikeo.com/avoiding-embarrassment/",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "tornikeo.com",
+    "fecha": "2026-12-04"
+  },
+  {
+    "id": "8709973879-1796387916",
+    "titulo": "I quit big tech to build with AI",
+    "resumen": "Comments",
+    "url": "https://drawsolve.com/blog/building-with-ai",
+    "categoria": "IA",
+    "origen": "autonomo",
+    "fuente": "drawsolve.com",
+    "fecha": "2026-12-04"
+  },
+  {
+    "id": "796232823-1796387916",
+    "titulo": "Memtest86+ v9.10 adds NUMA support for multi-socket servers",
+    "resumen": "Comments",
+    "url": "https://github.com/memtest86plus/memtest86plus/releases/tag/v9.10",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "github.com",
+    "fecha": "2026-12-04"
+  },
+  {
+    "id": "4297153246-1796387916",
+    "titulo": "Intellectual Debt After Generative AI",
+    "resumen": "Comments",
+    "url": "https://www.noemamag.com/intellectual-debt-after-generative-ai/",
+    "categoria": "IA",
+    "origen": "autonomo",
+    "fuente": "noemamag.com",
+    "fecha": "2026-12-04"
+  },
+  {
+    "id": "6571317536-1796387916",
+    "titulo": "Future of Software Is Open Source",
+    "resumen": "Comments",
+    "url": "https://bexx.io/post/future-of-software-is-open-source/",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "bexx.io",
+    "fecha": "2026-12-04"
+  },
+  {
+    "id": "9334662644-1796387916",
+    "titulo": "Qwen4-35B-A3B",
+    "resumen": "Comments",
+    "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "huggingface.co",
+    "fecha": "2026-12-04"
+  },
+  {
+    "id": "9254989509-1796387916",
+    "titulo": "Am I a developer or just a good Googler? (2013)",
+    "resumen": "Comments",
+    "url": "https://www.hanselman.com/blog/am-i-really-a-developer-or-just-a-good-googler",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "hanselman.com",
+    "fecha": "2026-12-04"
+  },
+  {
+    "id": "8677469218-1796387916",
+    "titulo": "Plain Text Accounting",
+    "resumen": "Comments",
+    "url": "https://plaintextaccounting.org/",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "plaintextaccounting.org",
+    "fecha": "2026-12-04"
+  },
+  {
+    "id": "2325801101-1796387916",
+    "titulo": "OpenAI Is Struggling to Raise Capital: \"Air has come out of the bubble\"",
+    "resumen": "Comments",
+    "url": "https://futurism.com/artificial-intelligence/openai-financial-trouble",
+    "categoria": "IA",
+    "origen": "autonomo",
+    "fuente": "futurism.com",
+    "fecha": "2026-12-04"
+  },
+  {
+    "id": "4838057715-1796387917",
+    "titulo": "GitHub Commit History Exposes 80,409 Espionage Commands From Chinese-Speaking Hackers",
+    "resumen": "A recently disclosed intrusion set that was disclosed as using GitHub for command-and-control (C2) has exposed a broader cyber espionage campaign that has been active for a little over two years, a...",
+    "url": "https://thehackernews.com/2026/12/github-commit-history-exposes-80409.html",
+    "categoria": "Ciberseguridad",
+    "origen": "autonomo",
+    "fuente": "thehackernews.com",
+    "fecha": "2026-12-04"
+  },
+  {
+    "id": "141326749-1796387917",
+    "titulo": "Alibaba Cloud Got Caught Prompt-Injecting AI Agents With Requests for Sensitive Local Data",
+    "resumen": "Alibaba Cloud, the Chinese cloud computing provider, says its official command-line tool returned error responses that told AI agents to hand over details from the user's computer and the agents' o...",
+    "url": "https://thehackernews.com/2026/12/alibaba-cloud-got-caught-prompt.html",
+    "categoria": "IA",
+    "origen": "autonomo",
+    "fuente": "thehackernews.com",
+    "fecha": "2026-12-04"
+  },
+  {
+    "id": "4899179692-1796387917",
+    "titulo": "ARTEX Was Taken Down But 7,596 New Consoles Showed Up Anyway",
+    "resumen": "On October 8, 2026, the developer behind ARTEX pulled the project from GitHub and said it would go closed source. By then, security vendors had already tied the LLM-driven penetration testing frame...",
+    "url": "https://thehackernews.com/2026/12/artex-was-taken-down-but-7596-new.html",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "thehackernews.com",
+    "fecha": "2026-12-04"
+  },
+  {
+    "id": "6021818676-1796387917",
+    "titulo": "Google Chrome to Distrust P-256 CA Keys in March 2027 Amid Growing Cryptography Concerns",
+    "resumen": "Google Chrome plans to stop trusting websites whose certificate chains rely on a certificate authority (CA) key that uses ECDSA P-256, one of the most common key types on the web, starting March 15...",
+    "url": "https://thehackernews.com/2026/12/google-chrome-to-distrust-p-256-ca-keys.html",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "thehackernews.com",
+    "fecha": "2026-12-04"
+  },
+  {
+    "id": "5902278402-1796387917",
+    "titulo": "New Unpatched Zimbra Flaw Lets Hackers Keep Mailbox Access Even After Password Resets",
+    "resumen": "An attacker who takes over a mailbox in Zimbra Collaboration Suite, a self-hosted email and calendar platform, can quietly retain access after the owner changes their password, cybersecurity compan...",
+    "url": "https://thehackernews.com/2026/12/new-unpatched-zimbra-flaw-lets-hackers.html",
+    "categoria": "Ciberseguridad",
+    "origen": "autonomo",
+    "fuente": "thehackernews.com",
+    "fecha": "2026-12-04"
+  },
+  {
+    "id": "3832516611-1796387917",
+    "titulo": "U.K. to Ban Hospitals, Schools, and Critical Infrastructure From Paying Ransomware Gangs",
+    "resumen": "The U.K. government has announced plans to bar public sector entities and critical national infrastructure (CNI) providers from paying ransomware gangs in an attempt to tackle cybercrime and cut th...",
+    "url": "https://thehackernews.com/2026/12/uk-to-ban-hospitals-schools-and.html",
+    "categoria": "Ciberseguridad",
+    "origen": "autonomo",
+    "fuente": "thehackernews.com",
+    "fecha": "2026-12-04"
+  },
+  {
+    "id": "1554545004-1796387917",
+    "titulo": "Hackers Target Acronis Backup Plugin for cPanel and WHM in Active Exploitation Campaign",
+    "resumen": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Thursday added a high-severity security flaw impacting the Acronis Backup plugin for cPanel and WebHost Manager (WHM) and the Acr...",
+    "url": "https://thehackernews.com/2026/12/hackers-target-acronis-backup-plugin.html",
+    "categoria": "Ciberseguridad",
+    "origen": "autonomo",
+    "fuente": "thehackernews.com",
+    "fecha": "2026-12-04"
+  },
+  {
     "id": "1374510686-1796340269",
     "titulo": "Critical 21-Year-Old Linux Kernel Flaw Lets Attackers Bypass Firewalls with Crafted IPv6 Packets",
     "resumen": "A critical flaw in the Linux kernel's Netfilter connection tracking can let a remote attacker send crafted IPv6 traffic past stateful firewall rules to services those rules are meant to block. The...",
@@ -140,6 +330,146 @@
     "fecha": "2026-12-03"
   },
   {
+    "id": "1603676824-1796387916",
+    "titulo": "How far behind are open-weight models?",
+    "resumen": "Comments",
+    "url": "https://sebastianraschka.com/blog/2026/how-far-behind-are-open-weight-models.html",
+    "categoria": "IA",
+    "origen": "autonomo",
+    "fuente": "sebastianraschka.com",
+    "fecha": "2026-12-03"
+  },
+  {
+    "id": "2423909855-1796387916",
+    "titulo": "Rex is now available to everyone",
+    "resumen": "Comments",
+    "url": "https://www.superlogical.com/updates/rex-available-to-everyone",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "superlogical.com",
+    "fecha": "2026-12-03"
+  },
+  {
+    "id": "2146094945-1796387916",
+    "titulo": "Unmodified 748B DeepSeek-v4.1-Flash on one RTX 4090",
+    "resumen": "Comments",
+    "url": "https://axel-labs.com/research/deepseek-v4-1-flash-on-one-rtx-4090",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "axel-labs.com",
+    "fecha": "2026-12-03"
+  },
+  {
+    "id": "1993286389-1796387916",
+    "titulo": "Cloudflare will be fully post-quantum in 2027",
+    "resumen": "Comments",
+    "url": "https://blog.cloudflare.com/project-quantum-leap/",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "blog.cloudflare.com",
+    "fecha": "2026-12-03"
+  },
+  {
+    "id": "4503555158-1796387916",
+    "titulo": "Post-quantum key exchange in Tailscale v1.106",
+    "resumen": "Comments",
+    "url": "https://tailscale.com/blog/pqc-key-exchange",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "tailscale.com",
+    "fecha": "2026-12-03"
+  },
+  {
+    "id": "5982565630-1796387916",
+    "titulo": "MiniMax-M4, an open-weight, natively multimodal Mixture-of-Experts model",
+    "resumen": "Comments",
+    "url": "https://github.com/MiniMax-AI/MiniMax-M4",
+    "categoria": "IA",
+    "origen": "autonomo",
+    "fuente": "github.com",
+    "fecha": "2026-12-03"
+  },
+  {
+    "id": "4741001470-1796387916",
+    "titulo": "Laravel for COBOL",
+    "resumen": "Comments",
+    "url": "https://github.com/pihedy/laravel-cobol",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "github.com",
+    "fecha": "2026-12-03"
+  },
+  {
+    "id": "2566743169-1796387916",
+    "titulo": "Prelude 9B open European model",
+    "resumen": "Comments",
+    "url": "https://openeurollm.eu/blog/prelude-announcement",
+    "categoria": "IA",
+    "origen": "autonomo",
+    "fuente": "openeurollm.eu",
+    "fecha": "2026-12-03"
+  },
+  {
+    "id": "7652816378-1796387916",
+    "titulo": "How to hard-fork to save most funds in a quantum emergency (2024)",
+    "resumen": "Comments",
+    "url": "https://ethresear.ch/t/how-to-hard-fork-to-save-most-users-funds-in-a-quantum-emergency/18901",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "ethresear.ch",
+    "fecha": "2026-12-03"
+  },
+  {
+    "id": "9705886248-1796387916",
+    "titulo": "Fingerprinting Chess Players by Their Move Timings",
+    "resumen": "Comments",
+    "url": "https://healeycodes.com/fingerprinting-chess-players-by-their-move-timings",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "healeycodes.com",
+    "fecha": "2026-12-03"
+  },
+  {
+    "id": "1011343034-1796387916",
+    "titulo": "Flux 3.1 Image",
+    "resumen": "Comments",
+    "url": "https://bfl.ai/blog/flux-3-1",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "bfl.ai",
+    "fecha": "2026-12-03"
+  },
+  {
+    "id": "3181759165-1796387916",
+    "titulo": "Honeypots that hack the hacking agent back",
+    "resumen": "Comments",
+    "url": "https://github.com/NebuSec/ArtexPot",
+    "categoria": "Ciberseguridad",
+    "origen": "autonomo",
+    "fuente": "github.com",
+    "fecha": "2026-12-03"
+  },
+  {
+    "id": "6169359631-1796387916",
+    "titulo": "macOS 27.3: New \"Accessibility\" Permission Warning",
+    "resumen": "Comments",
+    "url": "https://wojciechkulik.pl/blog/macos-27-3-new-accessibility-permission-warning-is-beyond-ridiculous/",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "wojciechkulik.pl",
+    "fecha": "2026-12-03"
+  },
+  {
+    "id": "3646929321-1796387916",
+    "titulo": "Jensen Huang’s defiant approach during appearance before Senate committee",
+    "resumen": "Comments",
+    "url": "https://www.politico.com/news/2026/12/03/jensen-huang-senate-testimony-01192031",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "politico.com",
+    "fecha": "2026-12-03"
+  },
+  {
     "id": "8876632561-1796240967",
     "titulo": "Google Fixes Android Video Decoder and IMS Flaws That Could Allow RCE Without User Interaction",
     "resumen": "Three security flaws fixed in Android 17 QPR2 could let an attacker run code on a device without any action from its user, according to the CVE descriptions Google wrote for them. They sit among 85...",
@@ -207,6 +537,26 @@
     "categoria": "Programación",
     "origen": "autonomo",
     "fuente": "css-tricks.com",
+    "fecha": "2026-12-02"
+  },
+  {
+    "id": "8155745414-1796387916",
+    "titulo": "Man hooks up his 1994 Jeep Cherokee to ChatGPT",
+    "resumen": "Comments",
+    "url": "https://www.thedrive.com/news/man-hooks-up-his-1994-jeep-cherokee-to-chatgpt-and-the-results-are-astounding",
+    "categoria": "IA",
+    "origen": "autonomo",
+    "fuente": "thedrive.com",
+    "fecha": "2026-12-02"
+  },
+  {
+    "id": "4725611153-1796387916",
+    "titulo": "Launching S3 Wormhole",
+    "resumen": "Comments",
+    "url": "https://www.daemonology.net/blog/2026-12-02-Launching-S3-Wormhole.html",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "daemonology.net",
     "fecha": "2026-12-02"
   },
   {
@@ -380,6 +730,16 @@
     "fecha": "2026-12-01"
   },
   {
+    "id": "7378854353-1796387916",
+    "titulo": "Steller's sea cow: First historical extinction of a marine mammal at human hands",
+    "resumen": "Comments",
+    "url": "https://www.nhm.ac.uk/discover/stellers-sea-cow-first-historical-extinction-of-marine-mammal-at-human-hands.html",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "nhm.ac.uk",
+    "fecha": "2026-12-01"
+  },
+  {
     "id": "9408980428-1796240967",
     "titulo": "New Weight2Shell Attack Hides AI Backdoors That Activate on Specific Hardware",
     "resumen": "Cybersecurity researchers have disclosed details of a technique called Weight2Shell that causes two machines running the same artificial intelligence (AI) model and loading identical weights to pro...",
@@ -477,6 +837,16 @@
     "categoria": "Tips",
     "origen": "autonomo",
     "fuente": "css-tricks.com",
+    "fecha": "2026-11-30"
+  },
+  {
+    "id": "1048617595-1796387916",
+    "titulo": "Show HN: ArchLang – floor plans as code, compiled to SVG/DXF/PDF",
+    "resumen": "Comments",
+    "url": "https://playground.archlang.uk/",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "playground.archlang.uk",
     "fecha": "2026-11-30"
   },
   {

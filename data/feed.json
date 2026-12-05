@@ -1,5 +1,65 @@
 [
   {
+    "id": "6508110875-1796449525",
+    "titulo": "My OpenAI Dot made a discovery without me asking",
+    "resumen": "Comments",
+    "url": "https://echo.ls/dots-cwc/",
+    "categoria": "IA",
+    "origen": "autonomo",
+    "fuente": "echo.ls",
+    "fecha": "2026-12-05"
+  },
+  {
+    "id": "7854352443-1796449525",
+    "titulo": "OpenAI: Smooth four-dimensional Poincaré conjecture disproved [pdf]",
+    "resumen": "Comments",
+    "url": "https://github.com/openai/math/blob/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026/paper.pdf",
+    "categoria": "IA",
+    "origen": "autonomo",
+    "fuente": "github.com",
+    "fecha": "2026-12-05"
+  },
+  {
+    "id": "92157992-1796449525",
+    "titulo": "What broke when I enabled PQC for Git and SSH",
+    "resumen": "Comments",
+    "url": "https://nordlenord.github.io/my-shared-notes/?id=f86ed9e6f4ac17225617717a5a14255f",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "nordlenord.github.io",
+    "fecha": "2026-12-05"
+  },
+  {
+    "id": "4675620785-1796449525",
+    "titulo": "Make Me a Million-Bench: a benchmark where AIs build companies in the real world",
+    "resumen": "Comments",
+    "url": "https://andonlabs.com/evals/mmm-bench",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "andonlabs.com",
+    "fecha": "2026-12-05"
+  },
+  {
+    "id": "4455640513-1796449525",
+    "titulo": "Tinybrowser: A browser running directly in the browser",
+    "resumen": "Comments",
+    "url": "https://tinybrowser.ericc.ch/",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "tinybrowser.ericc.ch",
+    "fecha": "2026-12-05"
+  },
+  {
+    "id": "9949755805-1796449525",
+    "titulo": "BetterSPICE is a free, open-source SPICE circuit simulator",
+    "resumen": "Comments",
+    "url": "https://bspicesim.com/",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "bspicesim.com",
+    "fecha": "2026-12-05"
+  },
+  {
     "id": "8946113112-1796387916",
     "titulo": "How I almost found the eMudhra d=4 Private Key",
     "resumen": "Comments",
@@ -187,6 +247,196 @@
     "categoria": "Ciberseguridad",
     "origen": "autonomo",
     "fuente": "thehackernews.com",
+    "fecha": "2026-12-04"
+  },
+  {
+    "id": "5653317091-1796449525",
+    "titulo": "Did AI rediscover a cryptographic attack NSA had known since 2015?",
+    "resumen": "Comments",
+    "url": "https://an.dywa.ng/ecc.html",
+    "categoria": "IA",
+    "origen": "autonomo",
+    "fuente": "an.dywa.ng",
+    "fecha": "2026-12-04"
+  },
+  {
+    "id": "1900108669-1796449525",
+    "titulo": "How to find and upgrade SSH and PGP keys using P‑256, ED25519, and Curve25519",
+    "resumen": "Comments",
+    "url": "https://sethmlarson.dev/how-to-find-and-upgrade-256-bit-curve-keys",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "sethmlarson.dev",
+    "fecha": "2026-12-04"
+  },
+  {
+    "id": "852118118-1796449525",
+    "titulo": "OpenAI's matrix multiplication paper solved a harder problem in computer science",
+    "resumen": "Comments",
+    "url": "https://www.newscientist.com/article/2602472-openai-solved-a-huge-problem-in-computer-science-and-didnt-even-notice/",
+    "categoria": "IA",
+    "origen": "autonomo",
+    "fuente": "newscientist.com",
+    "fecha": "2026-12-04"
+  },
+  {
+    "id": "3710653908-1796449525",
+    "titulo": "Into which trinitarian heresy hath ye fallen?",
+    "resumen": "Comments",
+    "url": "https://blesswrong.com",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "blesswrong.com",
+    "fecha": "2026-12-04"
+  },
+  {
+    "id": "7254738571-1796449525",
+    "titulo": "CleanYourTV: Remove Ads and Bloat from Android TV and Google TV",
+    "resumen": "Comments",
+    "url": "https://cleanyour.tv",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "cleanyour.tv",
+    "fecha": "2026-12-04"
+  },
+  {
+    "id": "285342767-1796449525",
+    "titulo": "Claude still falls for old jailbreak exploits",
+    "resumen": "Comments",
+    "url": "https://spectrum.ieee.org/anthropic-ipo-security",
+    "categoria": "Ciberseguridad",
+    "origen": "autonomo",
+    "fuente": "spectrum.ieee.org",
+    "fecha": "2026-12-04"
+  },
+  {
+    "id": "5652183782-1796449525",
+    "titulo": "Rare books destroyed in truck crash, upending Oakland man's future",
+    "resumen": "Comments",
+    "url": "https://oaklandside.org/2026/11/25/pratum-rare-books-big-rig-crash-wuum/",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "oaklandside.org",
+    "fecha": "2026-12-04"
+  },
+  {
+    "id": "8686747298-1796449525",
+    "titulo": "Our next chapter: Thunderbird Technologies Corporation",
+    "resumen": "Comments",
+    "url": "https://blog.thunderbird.net/2026/12/our-next-chapter-thunderbird-technologies-corporation/",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "blog.thunderbird.net",
+    "fecha": "2026-12-04"
+  },
+  {
+    "id": "882636809-1796449525",
+    "titulo": "Measuring model capabilities for pacing the frontier",
+    "resumen": "Comments",
+    "url": "https://www.anthropic.com/research/measuring-capabilities-pacing-frontier",
+    "categoria": "IA",
+    "origen": "autonomo",
+    "fuente": "anthropic.com",
+    "fecha": "2026-12-04"
+  },
+  {
+    "id": "6774477988-1796449525",
+    "titulo": "Open Source Volumetric Capture",
+    "resumen": "Comments",
+    "url": "https://ritmps.github.io/chumps/",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "ritmps.github.io",
+    "fecha": "2026-12-04"
+  },
+  {
+    "id": "1719788316-1796449525",
+    "titulo": "I just heard from a reliable source that ECC P-256 was broken",
+    "resumen": "Comments",
+    "url": "https://www.schneier.com/blog/archives/2026/12/nsa-urging-transition-to-post-quantum-cryptography.html",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "schneier.com",
+    "fecha": "2026-12-04"
+  },
+  {
+    "id": "6460973988-1796449525",
+    "titulo": "The spectrum between coding and vibe coding",
+    "resumen": "Comments",
+    "url": "https://dmitryfrank.com/articles/ai_for_coding_in_2026",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "dmitryfrank.com",
+    "fecha": "2026-12-04"
+  },
+  {
+    "id": "952438200-1796449525",
+    "titulo": "Got PQC?",
+    "resumen": "Comments",
+    "url": "https://www.gotpqc.com",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "gotpqc.com",
+    "fecha": "2026-12-04"
+  },
+  {
+    "id": "4492420494-1796449525",
+    "titulo": "Rust (game) is being rewritten in C#",
+    "resumen": "Comments",
+    "url": "https://rust.facepunch.com/news/skin-deep#RustEngine",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "rust.facepunch.com",
+    "fecha": "2026-12-04"
+  },
+  {
+    "id": "5438785017-1796449525",
+    "titulo": "Show HN: Weavon, 99.93% Pandoc in 9.3 MB of Rust, 15-50x faster, PDF without TeX",
+    "resumen": "Comments",
+    "url": "https://github.com/weavon/weavon",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "github.com",
+    "fecha": "2026-12-04"
+  },
+  {
+    "id": "6985325306-1796449525",
+    "titulo": "Darling: Steam, WebKit and the Road to Mac OS 9",
+    "resumen": "Comments",
+    "url": "https://blog.darlinghq.org/2026/12/03/steam-webkit-and-the-road-to-mac-os-9/",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "blog.darlinghq.org",
+    "fecha": "2026-12-04"
+  },
+  {
+    "id": "3710740971-1796449525",
+    "titulo": "Nvidia Delays Quarterly Report Due to Material Weaknesses in Internal Controls",
+    "resumen": "Comments",
+    "url": "https://www.wsj.com/finance/regulation/nvidia-delays-quarterly-report-due-to-material-weaknesses-in-internal-controls-4543b645",
+    "categoria": "IA",
+    "origen": "autonomo",
+    "fuente": "wsj.com",
+    "fecha": "2026-12-04"
+  },
+  {
+    "id": "5562268545-1796449526",
+    "titulo": "Hackers Target Russia and Belarus With EAGERBEE Backdoor Featuring 52-Command Spy Plugin",
+    "resumen": "Cybersecurity researchers have discovered a previously undocumented plugin associated with a backdoor called EAGERBEE that has been put to use in attacks targeting Russian and Belarusian entities s...",
+    "url": "https://thehackernews.com/2026/12/hackers-target-russia-and-belarus-with.html",
+    "categoria": "Ciberseguridad",
+    "origen": "autonomo",
+    "fuente": "thehackernews.com",
+    "fecha": "2026-12-04"
+  },
+  {
+    "id": "2217805454-1796449528",
+    "titulo": "Strings in text-overflow: A Win for Truncated Text!",
+    "resumen": "What does text-overflow: <string> do, exactly? Well, text-overflow: ellipsis adds an ellipsis (…) to the end of the line box, replacing however many characters it takes up. Strings in text-overflow...",
+    "url": "https://css-tricks.com/css-text-overflow-strings/",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "css-tricks.com",
     "fecha": "2026-12-04"
   },
   {
@@ -470,6 +720,26 @@
     "fecha": "2026-12-03"
   },
   {
+    "id": "5596561110-1796449525",
+    "titulo": "The Demise of Deno",
+    "resumen": "Comments",
+    "url": "https://kitsonkelly.com/posts/demise-of-deno",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "kitsonkelly.com",
+    "fecha": "2026-12-03"
+  },
+  {
+    "id": "9068648703-1796449525",
+    "titulo": "Boris and Tibo: Silicon Valley Embraces the Franchise Player",
+    "resumen": "Comments",
+    "url": "https://www.dbreunig.com/2026/12/02/silicon-valley-embraces-the-franchise-player.html",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "dbreunig.com",
+    "fecha": "2026-12-03"
+  },
+  {
     "id": "8876632561-1796240967",
     "titulo": "Google Fixes Android Video Decoder and IMS Flaws That Could Allow RCE Without User Interaction",
     "resumen": "Three security flaws fixed in Android 17 QPR2 could let an attacker run code on a device without any action from its user, according to the CVE descriptions Google wrote for them. They sit among 85...",
@@ -557,6 +827,26 @@
     "categoria": "Programación",
     "origen": "autonomo",
     "fuente": "daemonology.net",
+    "fecha": "2026-12-02"
+  },
+  {
+    "id": "1866512304-1796449525",
+    "titulo": "Building Z86: Lessons from Implementing an Out-of-Order x86 CPU on FPGA",
+    "resumen": "Comments",
+    "url": "https://nand2mario.github.io/posts/2026/z86/",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "nand2mario.github.io",
+    "fecha": "2026-12-02"
+  },
+  {
+    "id": "727525099-1796449525",
+    "titulo": "Snowflake bill has a quiet line for every copy",
+    "resumen": "Comments",
+    "url": "https://medium.com/@yanivleven/your-snowflake-bill-has-a-quiet-line-for-every-copy-7d3799efaaf9",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "medium.com",
     "fecha": "2026-12-02"
   },
   {

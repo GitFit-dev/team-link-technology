@@ -60,6 +60,296 @@
     "fecha": "2026-12-05"
   },
   {
+    "id": "4973818329-1796500063",
+    "titulo": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
+    "resumen": "Comments",
+    "url": "https://www.anthropic.com/news/joint-statement-cryptography",
+    "categoria": "IA",
+    "origen": "autonomo",
+    "fuente": "anthropic.com",
+    "fecha": "2026-12-05"
+  },
+  {
+    "id": "1851625609-1796500063",
+    "titulo": "DKIM was introduced at a unlucky time; or, happy 20 years of CVE-2008-0166",
+    "resumen": "Comments",
+    "url": "https://dreamstation.systems/personal/dkimdebian.html",
+    "categoria": "Ciberseguridad",
+    "origen": "autonomo",
+    "fuente": "dreamstation.systems",
+    "fecha": "2026-12-05"
+  },
+  {
+    "id": "6720282580-1796500063",
+    "titulo": "OpenSSH: \"switch default key type generated to ECDSA NISTP384\"",
+    "resumen": "Comments",
+    "url": "https://github.com/openssh/openssh-portable/commit/5b63da24d393ec5f08ec4371e09b692fc86587a8",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "github.com",
+    "fecha": "2026-12-05"
+  },
+  {
+    "id": "277563034-1796500063",
+    "titulo": "Mistral Vibe: The coding agent for chonky codebases",
+    "resumen": "Comments",
+    "url": "https://mistral.ai/products/vibe/",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "mistral.ai",
+    "fecha": "2026-12-05"
+  },
+  {
+    "id": "7686805657-1796500063",
+    "titulo": "Google Play Integrity locks out alternative operating systems",
+    "resumen": "Comments",
+    "url": "https://consumerrights.wiki/w/Google_Play_Integrity_locks_out_alternative_operating_systems",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "consumerrights.wiki",
+    "fecha": "2026-12-05"
+  },
+  {
+    "id": "517731823-1796500063",
+    "titulo": "Why not rewrite ESLint in Rust?",
+    "resumen": "Comments",
+    "url": "https://github.com/eslint/eslint/discussions/21626",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "github.com",
+    "fecha": "2026-12-05"
+  },
+  {
+    "id": "3989401948-1796500063",
+    "titulo": "Reinforcement Learning from Verifiable Rewards (eBook)",
+    "resumen": "Comments",
+    "url": "https://rlvrbook.com/",
+    "categoria": "Cursos nuevos",
+    "origen": "autonomo",
+    "fuente": "rlvrbook.com",
+    "fecha": "2026-12-05"
+  },
+  {
+    "id": "125543448-1796500063",
+    "titulo": "AI-Driven Scam Economy: Persuasion Knowledge, Consumer Vulnerability Empowerment",
+    "resumen": "Comments",
+    "url": "https://journals.sagepub.com/doi/10.1177/10949968261487442",
+    "categoria": "Ciberseguridad",
+    "origen": "autonomo",
+    "fuente": "journals.sagepub.com",
+    "fecha": "2026-12-05"
+  },
+  {
+    "id": "2143243437-1796500063",
+    "titulo": "OpenEMR Electronic Health Record Platform Under Siege",
+    "resumen": "Comments",
+    "url": "https://www.vulncheck.com/blog/openemr-under-siege",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "vulncheck.com",
+    "fecha": "2026-12-05"
+  },
+  {
+    "id": "6026416515-1796500063",
+    "titulo": "Yes, P-256 is probably cooked",
+    "resumen": "Comments",
+    "url": "https://www.int08h.com/post/how-cooked-are-your-keys/",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "int08h.com",
+    "fecha": "2026-12-05"
+  },
+  {
+    "id": "4624538072-1796500063",
+    "titulo": "OpenAI mcpfs: MCP Filesystem Tools",
+    "resumen": "Comments",
+    "url": "https://github.com/openai/mcpfs",
+    "categoria": "IA",
+    "origen": "autonomo",
+    "fuente": "github.com",
+    "fecha": "2026-12-05"
+  },
+  {
+    "id": "6404933825-1796500063",
+    "titulo": "Just know stuff, or how to achieve success in a machine learning Ph.D (2023)",
+    "resumen": "Comments",
+    "url": "https://kidger.site/thoughts/just-know-stuff/",
+    "categoria": "IA",
+    "origen": "autonomo",
+    "fuente": "kidger.site",
+    "fecha": "2026-12-05"
+  },
+  {
+    "id": "3591132779-1796500063",
+    "titulo": "Congress Could Put Encrypted Messaging at Risk in Next Week's Defense Vote",
+    "resumen": "Comments",
+    "url": "https://www.eff.org/deeplinks/2026/12/congress-could-put-encrypted-messaging-risk-next-weeks-defense-vote",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "eff.org",
+    "fecha": "2026-12-05"
+  },
+  {
+    "id": "4667407606-1796500063",
+    "titulo": "Show HN: Post-quantum secure boot for the ESP32 and Pico 2",
+    "resumen": "Comments",
+    "url": "https://github.com/microtun/microtun-boot",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "github.com",
+    "fecha": "2026-12-05"
+  },
+  {
+    "id": "4228178951-1796500063",
+    "titulo": "FreeHand",
+    "resumen": "Comments",
+    "url": "https://microsoft.github.io/FreeHand/",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "microsoft.github.io",
+    "fecha": "2026-12-05"
+  },
+  {
+    "id": "929559750-1796500063",
+    "titulo": "Your Attention Costs $100k",
+    "resumen": "Comments",
+    "url": "https://tornikeo.com/your-attention-costs-100k/",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "tornikeo.com",
+    "fecha": "2026-12-05"
+  },
+  {
+    "id": "1708454779-1796500063",
+    "titulo": "Are Your Hardware Keys Still Safe? Steelmanning the NSA Panic",
+    "resumen": "Comments",
+    "url": "https://vpetersson.com/2026/12/05/are-your-hardware-keys-still-safe/",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "vpetersson.com",
+    "fecha": "2026-12-05"
+  },
+  {
+    "id": "6019138042-1796500063",
+    "titulo": "Exercise may increase muscle size primarily by reducing protein breakdown",
+    "resumen": "Comments",
+    "url": "https://www.cell.com/iscience/fulltext/S2589-0042(26)03807-1",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "cell.com",
+    "fecha": "2026-12-05"
+  },
+  {
+    "id": "7020185882-1796500063",
+    "titulo": "Show HN: Ibex a C++ engine for Polars and standalone DSL",
+    "resumen": "Comments",
+    "url": "https://ibexlang.org/polars.html",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "ibexlang.org",
+    "fecha": "2026-12-05"
+  },
+  {
+    "id": "9014656244-1796500063",
+    "titulo": "A growing number of heists target cargoes of kit for data centres",
+    "resumen": "Comments",
+    "url": "https://www.economist.com/united-states/2026/12/03/the-other-tech-smuggling-scheme",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "economist.com",
+    "fecha": "2026-12-05"
+  },
+  {
+    "id": "7852859669-1796500063",
+    "titulo": "California to require businesses to provide customers with human support",
+    "resumen": "Comments",
+    "url": "https://calmatters.digitaldemocracy.org/bills/b-29278",
+    "categoria": "IA",
+    "origen": "autonomo",
+    "fuente": "calmatters.digitaldemocracy.org",
+    "fecha": "2026-12-05"
+  },
+  {
+    "id": "1064979733-1796500063",
+    "titulo": "Website where an animated cat generates your password",
+    "resumen": "Comments",
+    "url": "https://www.catpassword.com",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "catpassword.com",
+    "fecha": "2026-12-05"
+  },
+  {
+    "id": "7222100750-1796500063",
+    "titulo": "Drop the FFN – A Column Attention Transformer for TinyStories",
+    "resumen": "Comments",
+    "url": "https://github.com/jiaminres/drop-the-ffn",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "github.com",
+    "fecha": "2026-12-05"
+  },
+  {
+    "id": "8584767759-1796500063",
+    "titulo": "OpenAI and Anthropic Confirm Internet Cryptography Weaknesses Found During AI Model Testing",
+    "resumen": "Researchers at OpenAI and Anthropic separately found the cryptography weaknesses behind this week's U.S. government warning, the two companies said today. The flaws, uncovered in recent months duri...",
+    "url": "https://thehackernews.com/2026/12/openai-and-anthropic-confirm.html",
+    "categoria": "IA",
+    "origen": "autonomo",
+    "fuente": "thehackernews.com",
+    "fecha": "2026-12-05"
+  },
+  {
+    "id": "5168454165-1796500063",
+    "titulo": "FBI Warns Hackers Are Using Autonomous AI to Attack Government and Critical Infrastructure",
+    "resumen": "Hackers are using autonomous artificial intelligence (AI) frameworks to attack government, law enforcement, and critical infrastructure organizations around the world, the U.S. Federal Bureau of In...",
+    "url": "https://thehackernews.com/2026/12/fbi-warns-hackers-are-using-autonomous.html",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "thehackernews.com",
+    "fecha": "2026-12-05"
+  },
+  {
+    "id": "9178791728-1796500063",
+    "titulo": "The State of Cybersecurity in the Age of AI",
+    "resumen": "Insights and innovations from the companies shaping what comes next Featuring: Cybersecurity is entering a period of rapid change. Cloud environments, interconnected applications, digital assets, a...",
+    "url": "https://thehackernews.com/2026/12/the-state-of-cybersecurity-in-age-of-ai.html",
+    "categoria": "Ciberseguridad",
+    "origen": "autonomo",
+    "fuente": "thehackernews.com",
+    "fecha": "2026-12-05"
+  },
+  {
+    "id": "8449830690-1796500063",
+    "titulo": "Hackers Exploit 10 Veeam and OpenEMR Vulnerabilities in Active Cyberattacks",
+    "resumen": "The Canadian Centre for Cyber Security has warned that two now-patched security flaws impacting the Service Provider Console have come under active exploitation in the wild. The vulnerabilities, wh...",
+    "url": "https://thehackernews.com/2026/12/hackers-exploit-10-veeam-and-openemr.html",
+    "categoria": "Ciberseguridad",
+    "origen": "autonomo",
+    "fuente": "thehackernews.com",
+    "fecha": "2026-12-05"
+  },
+  {
+    "id": "6701805154-1796500063",
+    "titulo": "Commercial iPhone Spyware UltraMob Went Undetected on Apple's App Store for Six Months",
+    "resumen": "A previously unknown Italian spyware vendor named Robco SpA managed to sneak a spyware app into the Apple App Store, where it managed to stay undetected for six months, according to new findings fr...",
+    "url": "https://thehackernews.com/2026/12/commercial-iphone-spyware-ultramob-went.html",
+    "categoria": "Ciberseguridad",
+    "origen": "autonomo",
+    "fuente": "thehackernews.com",
+    "fecha": "2026-12-05"
+  },
+  {
+    "id": "7064784059-1796500063",
+    "titulo": "CISA Warns of 3 Critical PingIDM and Azure API Management Flaws Under Active Exploitation",
+    "resumen": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Friday added three flaws impacting Ping Identity PingIDM (formerly ForgeRock Identity Management) and Microsoft Azure API Managem...",
+    "url": "https://thehackernews.com/2026/12/cisa-warns-of-3-critical-pingidm-and.html",
+    "categoria": "Ciberseguridad",
+    "origen": "autonomo",
+    "fuente": "thehackernews.com",
+    "fecha": "2026-12-05"
+  },
+  {
     "id": "8946113112-1796387916",
     "titulo": "How I almost found the eMudhra d=4 Private Key",
     "resumen": "Comments",
@@ -740,6 +1030,16 @@
     "fecha": "2026-12-03"
   },
   {
+    "id": "2626509297-1796500063",
+    "titulo": "Forced Colour Testing",
+    "resumen": "Comments",
+    "url": "https://www.24a11y.com/2026/forced-colour-testing/",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "24a11y.com",
+    "fecha": "2026-12-03"
+  },
+  {
     "id": "8876632561-1796240967",
     "titulo": "Google Fixes Android Video Decoder and IMS Flaws That Could Allow RCE Without User Interaction",
     "resumen": "Three security flaws fixed in Android 17 QPR2 could let an attacker run code on a device without any action from its user, according to the CVE descriptions Google wrote for them. They sit among 85...",
@@ -847,6 +1147,46 @@
     "categoria": "Programación",
     "origen": "autonomo",
     "fuente": "medium.com",
+    "fecha": "2026-12-02"
+  },
+  {
+    "id": "6426023605-1796500063",
+    "titulo": "For random numbers on the GPU, encrypt a counter",
+    "resumen": "Comments",
+    "url": "https://klauria.tech/for-random-numbers-on-the-gpu-encrypt-a-counter/",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "klauria.tech",
+    "fecha": "2026-12-02"
+  },
+  {
+    "id": "3374053294-1796500063",
+    "titulo": "Show HN: Scene.p10node – A handbook of camera angles, shots and film technique",
+    "resumen": "Comments",
+    "url": "https://scene.p10node.org/en",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "scene.p10node.org",
+    "fecha": "2026-12-02"
+  },
+  {
+    "id": "7384426678-1796500063",
+    "titulo": "13 Years' Data Fuels NASA's Prithvi AI Model",
+    "resumen": "Comments",
+    "url": "https://quantumzeitgeist.com/nasa-prithvi-ai-years-data/",
+    "categoria": "IA",
+    "origen": "autonomo",
+    "fuente": "quantumzeitgeist.com",
+    "fecha": "2026-12-02"
+  },
+  {
+    "id": "1093750002-1796500063",
+    "titulo": "Making cement in seconds just needs a big microwave",
+    "resumen": "Comments",
+    "url": "https://arstechnica.com/science/2026/12/making-cement-in-seconds-just-needs-a-really-big-microwave/",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "arstechnica.com",
     "fecha": "2026-12-02"
   },
   {

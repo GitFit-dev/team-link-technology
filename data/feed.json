@@ -90,6 +90,186 @@
     "fecha": "2026-12-06"
   },
   {
+    "id": "7365011510-1796586460",
+    "titulo": "Making Open-Source Models Reliable Research Assistants for Mathematicians",
+    "resumen": "Comments",
+    "url": "https://hy.tencent.ai/research/hymath?langVersion=en",
+    "categoria": "IA",
+    "origen": "autonomo",
+    "fuente": "hy.tencent.ai",
+    "fecha": "2026-12-06"
+  },
+  {
+    "id": "3890368425-1796586460",
+    "titulo": "Cracking the cryptogram in a Zürich law firm's window",
+    "resumen": "Comments",
+    "url": "https://www.dogatekin.com/blog/zurich-cryptogram/",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "dogatekin.com",
+    "fecha": "2026-12-06"
+  },
+  {
+    "id": "5009377605-1796586460",
+    "titulo": "How fast can you break an elliptic curve?",
+    "resumen": "Comments",
+    "url": "https://ecdlp.live/",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "ecdlp.live",
+    "fecha": "2026-12-06"
+  },
+  {
+    "id": "8667714114-1796586460",
+    "titulo": "Mt. Gox still hasn't finished paying creditors, 12 years on",
+    "resumen": "Comments",
+    "url": "https://blog.everstrike.io/mt-gox-repayment-timeline/",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "blog.everstrike.io",
+    "fecha": "2026-12-06"
+  },
+  {
+    "id": "4335058201-1796586460",
+    "titulo": "Mid-conversation system instructions in the Gemini API",
+    "resumen": "Comments",
+    "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "blog.google",
+    "fecha": "2026-12-06"
+  },
+  {
+    "id": "6938883918-1796586460",
+    "titulo": "LLM UI Smells and How to Avoid Them",
+    "resumen": "Comments",
+    "url": "https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb",
+    "categoria": "IA",
+    "origen": "autonomo",
+    "fuente": "gist.github.com",
+    "fecha": "2026-12-06"
+  },
+  {
+    "id": "7115264469-1796586460",
+    "titulo": "Using Kindle Paperwhite first gen (5th gen) in 2026",
+    "resumen": "Comments",
+    "url": "https://issei.space/blog/kindle-paperwhite-5th-gen-2026/",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "issei.space",
+    "fecha": "2026-12-06"
+  },
+  {
+    "id": "4712292991-1796586460",
+    "titulo": "Robotic Dog Designed to Scare Off Bears, Research Team in Akita, Japan",
+    "resumen": "Comments",
+    "url": "https://japannews.yomiuri.co.jp/science-nature/technology/20261018-354306/",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "japannews.yomiuri.co.jp",
+    "fecha": "2026-12-06"
+  },
+  {
+    "id": "3353487461-1796586460",
+    "titulo": "Artie (YC S23) Is Hiring Senior/Staff Engineers and Enterprise AES",
+    "resumen": "Comments",
+    "url": "https://artie.com/careers",
+    "categoria": "Trabajo",
+    "origen": "autonomo",
+    "fuente": "artie.com",
+    "fecha": "2026-12-06"
+  },
+  {
+    "id": "6718413077-1796586460",
+    "titulo": "OpenSSH adds support for composite ML-DSA 87 / ECDSA p384",
+    "resumen": "Comments",
+    "url": "https://github.com/openssh/openssh-portable/commit/fc6f265302adcbf88c5b4273e9cc9f4e5f81ab94",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "github.com",
+    "fecha": "2026-12-06"
+  },
+  {
+    "id": "7693610398-1796586460",
+    "titulo": "Mirage: VLM and OCR and Detection and Segment and Decide in 22 MB",
+    "resumen": "Comments",
+    "url": "https://cactuscompute.com/blog/mirage",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "cactuscompute.com",
+    "fecha": "2026-12-06"
+  },
+  {
+    "id": "1463394526-1796586460",
+    "titulo": "OpenAI's CFO reveals \"$3B ad run rate\" was annualized off ONE DAY",
+    "resumen": "Comments",
+    "url": "https://twitter.com/ns123abc/status/2128911006709457268",
+    "categoria": "IA",
+    "origen": "autonomo",
+    "fuente": "twitter.com",
+    "fecha": "2026-12-06"
+  },
+  {
+    "id": "3477920639-1796586460",
+    "titulo": "Local models are good enough now",
+    "resumen": "Comments",
+    "url": "https://www.potluria.com/blog/local-models-are-good-enough-now",
+    "categoria": "IA",
+    "origen": "autonomo",
+    "fuente": "potluria.com",
+    "fecha": "2026-12-06"
+  },
+  {
+    "id": "1178828631-1796586460",
+    "titulo": "Project Gutenberg stuck offline after vandal turns book pages into link farm",
+    "resumen": "Comments",
+    "url": "https://www.theregister.com/security/2026/12/04/project-gutenberg-stuck-offline-after-vandal-turns-book-pages-into-smut-link-farm/5314326",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "theregister.com",
+    "fecha": "2026-12-06"
+  },
+  {
+    "id": "1128451971-1796586460",
+    "titulo": "Minisign 2 Is Here",
+    "resumen": "Comments",
+    "url": "https://00f.net/2026/12/04/minisign2/",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "00f.net",
+    "fecha": "2026-12-06"
+  },
+  {
+    "id": "7996371735-1796586460",
+    "titulo": "Show HN: Opsh – A terminal AI assistant for Linux servers over SSH",
+    "resumen": "Comments",
+    "url": "https://opsh.dev/",
+    "categoria": "IA",
+    "origen": "autonomo",
+    "fuente": "opsh.dev",
+    "fecha": "2026-12-06"
+  },
+  {
+    "id": "736183830-1796586460",
+    "titulo": "Intel confirms Hyper-Threading flaw in several CPUs",
+    "resumen": "Comments",
+    "url": "https://tldrdailynews.com/news/technology/technology/intel-confirms-unfixable-hyper-threading-flaw-in-alder-raptor-and-meteor-lake-cpus-blwieqih1m",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "tldrdailynews.com",
+    "fecha": "2026-12-06"
+  },
+  {
+    "id": "7758286887-1796586460",
+    "titulo": "An Antikythera Field Trip",
+    "resumen": "Comments",
+    "url": "https://analogue.press/p/an-antikythera-field-trip",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "analogue.press",
+    "fecha": "2026-12-06"
+  },
+  {
     "id": "6508110875-1796449525",
     "titulo": "My OpenAI Dot made a discovery without me asking",
     "resumen": "Comments",
@@ -527,6 +707,16 @@
     "categoria": "Programación",
     "origen": "autonomo",
     "fuente": "forum.crystal-lang.org",
+    "fecha": "2026-12-05"
+  },
+  {
+    "id": "5948111794-1796586460",
+    "titulo": "Mountain Lion Killsite Forensics: Identify Predation Scavenging Kleptoparasitism",
+    "resumen": "Comments",
+    "url": "https://mountainlion.org/2020/11/03/mountain-lion-kill-site-forensics-identifying-predation-scavenging-and-kleptoparasitism/",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "mountainlion.org",
     "fecha": "2026-12-05"
   },
   {
@@ -1240,6 +1430,16 @@
     "fecha": "2026-12-03"
   },
   {
+    "id": "880866010-1796586460",
+    "titulo": "Cem's Bottle Caps – a childhood collection, browsable by drink, color and year",
+    "resumen": "Comments",
+    "url": "https://denizcemonduygu.com/caps/",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "denizcemonduygu.com",
+    "fecha": "2026-12-03"
+  },
+  {
     "id": "8876632561-1796240967",
     "titulo": "Google Fixes Android Video Decoder and IMS Flaws That Could Allow RCE Without User Interaction",
     "resumen": "Three security flaws fixed in Android 17 QPR2 could let an attacker run code on a device without any action from its user, according to the CVE descriptions Google wrote for them. They sit among 85...",
@@ -1397,6 +1597,36 @@
     "categoria": "Programación",
     "origen": "autonomo",
     "fuente": "github.com",
+    "fecha": "2026-12-02"
+  },
+  {
+    "id": "8043137303-1796586460",
+    "titulo": "Making It Easier to Build and Ship Games on Xbox",
+    "resumen": "Comments",
+    "url": "https://news.xbox.com/en-us/2026/12/02/making-easier-build-and-ship-games-xbox/",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "news.xbox.com",
+    "fecha": "2026-12-02"
+  },
+  {
+    "id": "4508392814-1796586460",
+    "titulo": "Evidence for the Tomb of Alexander the Great at Alexandria's Shallalat Gardens",
+    "resumen": "Comments",
+    "url": "https://www.academia.edu/182065274/The_Sema_of_Alexandria_Archaeological_Architectural_and_Topographical_Evidence_for_the_Monumental_Mausoleum_at_the_Shallalat_Gardens",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "academia.edu",
+    "fecha": "2026-12-02"
+  },
+  {
+    "id": "8286100059-1796586460",
+    "titulo": "Killed Any Mutants Lately?",
+    "resumen": "Comments",
+    "url": "https://entropicthoughts.com/killed-any-mutants-recently",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "entropicthoughts.com",
     "fecha": "2026-12-02"
   },
   {
@@ -1597,6 +1827,36 @@
     "categoria": "Programación",
     "origen": "autonomo",
     "fuente": "calebkruse.com",
+    "fecha": "2026-12-01"
+  },
+  {
+    "id": "2260333793-1796586460",
+    "titulo": "I Randomly Started Caring About Coconut Water",
+    "resumen": "Comments",
+    "url": "https://natewooding.com/blog/how-i-randomly-started-caring-about-coconut-water.html",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "natewooding.com",
+    "fecha": "2026-12-01"
+  },
+  {
+    "id": "7850721389-1796586460",
+    "titulo": "How Hot Are Mitochondria?",
+    "resumen": "Comments",
+    "url": "https://matthewleighton.substack.com/p/how-hot-are-mitochondria",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "matthewleighton.substack.com",
+    "fecha": "2026-12-01"
+  },
+  {
+    "id": "1137786472-1796586460",
+    "titulo": "Snakes can cartwheel, hilarious new slow-motion footage shows",
+    "resumen": "Comments",
+    "url": "https://www.sciencefocus.com/news/snakes-cartwheel-footage",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "sciencefocus.com",
     "fecha": "2026-12-01"
   },
   {

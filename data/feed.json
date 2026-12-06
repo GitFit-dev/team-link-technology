@@ -1,5 +1,95 @@
 [
   {
+    "id": "4729597825-1796534959",
+    "titulo": "MAI Transcribe 2.5: The new frontier of speech recognition",
+    "resumen": "Comments",
+    "url": "https://microsoft.ai/news/mai-transcribe-2-5/",
+    "categoria": "IA",
+    "origen": "autonomo",
+    "fuente": "microsoft.ai",
+    "fecha": "2026-12-06"
+  },
+  {
+    "id": "2585101306-1796534959",
+    "titulo": "The bitter lesson for agent memory",
+    "resumen": "Comments",
+    "url": "https://hatchery.build/blog/the-bitter-lesson-for-agent-memory",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "hatchery.build",
+    "fecha": "2026-12-06"
+  },
+  {
+    "id": "6474210667-1796534959",
+    "titulo": "Gaia unveils two-billion-star map of our galaxy and beyond",
+    "resumen": "Comments",
+    "url": "https://www.esa.int/articles/about-us/directorates/science/gaia/gaia-unveils-two-billion-star-map-of-our-galaxy-and-beyond",
+    "categoria": "IA",
+    "origen": "autonomo",
+    "fuente": "esa.int",
+    "fecha": "2026-12-06"
+  },
+  {
+    "id": "5856130722-1796534959",
+    "titulo": "Open Music Theory",
+    "resumen": "Comments",
+    "url": "https://viva.pressbooks.pub/openmusictheory/",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "viva.pressbooks.pub",
+    "fecha": "2026-12-06"
+  },
+  {
+    "id": "9662663273-1796534959",
+    "titulo": "Linux 7.3 on a stock 4 MB Macintosh Plus",
+    "resumen": "Comments",
+    "url": "https://github.com/ActionRetro/nugget-linux",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "github.com",
+    "fecha": "2026-12-06"
+  },
+  {
+    "id": "4754429367-1796534959",
+    "titulo": "Plato's Key-a rotation and a global scale let an LLM use other's representations",
+    "resumen": "Comments",
+    "url": "https://hazyresearch.stanford.edu/blog/2026-11-25-platos-key",
+    "categoria": "IA",
+    "origen": "autonomo",
+    "fuente": "hazyresearch.stanford.edu",
+    "fecha": "2026-12-06"
+  },
+  {
+    "id": "5284173670-1796534959",
+    "titulo": "Practical Quantum Safe Bitcoin",
+    "resumen": "Comments",
+    "url": "https://github.com/EspressoSystems/PQSB",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "github.com",
+    "fecha": "2026-12-06"
+  },
+  {
+    "id": "3226790135-1796534959",
+    "titulo": "Claude Coke: Would Al agents buy cocaine from the dark web?",
+    "resumen": "Comments",
+    "url": "https://ghollbeck.github.io/claude-coke-blog/",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "ghollbeck.github.io",
+    "fecha": "2026-12-06"
+  },
+  {
+    "id": "5564744445-1796534959",
+    "titulo": "New York court bars Kalshi from offering sports bets to users under 21",
+    "resumen": "Comments",
+    "url": "https://www.reuters.com/legal/government/new-york-ag-says-court-bars-kalshi-offering-sports-bets-user-under-21-2026-12-02/",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "reuters.com",
+    "fecha": "2026-12-06"
+  },
+  {
     "id": "6508110875-1796449525",
     "titulo": "My OpenAI Dot made a discovery without me asking",
     "resumen": "Comments",
@@ -347,6 +437,96 @@
     "categoria": "Ciberseguridad",
     "origen": "autonomo",
     "fuente": "thehackernews.com",
+    "fecha": "2026-12-05"
+  },
+  {
+    "id": "1513575595-1796534959",
+    "titulo": "I gave Claude a $100 drone and some instructions",
+    "resumen": "Comments",
+    "url": "https://oleksgorpynich.com/blog/claude-drone",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "oleksgorpynich.com",
+    "fecha": "2026-12-05"
+  },
+  {
+    "id": "6473593181-1796534959",
+    "titulo": "OpenBridge, a modern standard for industrial UIs",
+    "resumen": "Comments",
+    "url": "https://www.openbridge.no",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "openbridge.no",
+    "fecha": "2026-12-05"
+  },
+  {
+    "id": "1488266152-1796534959",
+    "titulo": "The need for at least a third mobile OS option",
+    "resumen": "Comments",
+    "url": "https://blog.ovalerio.net/archives/3359",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "blog.ovalerio.net",
+    "fecha": "2026-12-05"
+  },
+  {
+    "id": "7359557710-1796534959",
+    "titulo": "Science fiction for people who hate science fiction",
+    "resumen": "Comments",
+    "url": "https://classicsofsciencefiction.com/2026/12/05/science-fiction-for-people-who-hate-science-fiction/",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "classicsofsciencefiction.com",
+    "fecha": "2026-12-05"
+  },
+  {
+    "id": "6609055837-1796534959",
+    "titulo": "Cryptography rumors are getting more specific",
+    "resumen": "Comments",
+    "url": "https://www.johndcook.com/blog/2026/12/05/dlp-attack/",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "johndcook.com",
+    "fecha": "2026-12-05"
+  },
+  {
+    "id": "6035705251-1796534959",
+    "titulo": "“I know better than you”: Evaluating silent instruction overrides",
+    "resumen": "Comments",
+    "url": "https://www.roboticscenter.ai/research/papers/i-know-better-than-you-evaluating-silent-instruction-overrides-across-15-frontier-and-open-2612",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "roboticscenter.ai",
+    "fecha": "2026-12-05"
+  },
+  {
+    "id": "4020076350-1796534959",
+    "titulo": "RSS Still Works",
+    "resumen": "Comments",
+    "url": "https://toolbox.rss.here.now/",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "toolbox.rss.here.now",
+    "fecha": "2026-12-05"
+  },
+  {
+    "id": "5165185976-1796534959",
+    "titulo": "Royal Society Publishing Photography Competition Finalists 2026",
+    "resumen": "Comments",
+    "url": "https://royalsociety.org/journals/publishing-activities/photo-competition/2026-winners-runners-up/",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "royalsociety.org",
+    "fecha": "2026-12-05"
+  },
+  {
+    "id": "6899571527-1796534959",
+    "titulo": "I'm archiving the GTK bindings",
+    "resumen": "Comments",
+    "url": "https://forum.crystal-lang.org/t/im-archiving-the-gtk-bindings/9601",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "forum.crystal-lang.org",
     "fecha": "2026-12-05"
   },
   {
@@ -730,6 +910,16 @@
     "fecha": "2026-12-04"
   },
   {
+    "id": "1219569300-1796534959",
+    "titulo": "Owls in Towels",
+    "resumen": "Comments",
+    "url": "https://owlsintowels.org/",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "owlsintowels.org",
+    "fecha": "2026-12-04"
+  },
+  {
     "id": "1374510686-1796340269",
     "titulo": "Critical 21-Year-Old Linux Kernel Flaw Lets Attackers Bypass Firewalls with Crafted IPv6 Packets",
     "resumen": "A critical flaw in the Linux kernel's Netfilter connection tracking can let a remote attacker send crafted IPv6 traffic past stateful firewall rules to services those rules are meant to block. The...",
@@ -1040,6 +1230,16 @@
     "fecha": "2026-12-03"
   },
   {
+    "id": "1485240270-1796534959",
+    "titulo": "Does a worm have thoughts? A conversation with biologist Michael Levin",
+    "resumen": "Comments",
+    "url": "https://new.life.com/stories-details/michael-levin-consciousness",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "new.life.com",
+    "fecha": "2026-12-03"
+  },
+  {
     "id": "8876632561-1796240967",
     "titulo": "Google Fixes Android Video Decoder and IMS Flaws That Could Allow RCE Without User Interaction",
     "resumen": "Three security flaws fixed in Android 17 QPR2 could let an attacker run code on a device without any action from its user, according to the CVE descriptions Google wrote for them. They sit among 85...",
@@ -1187,6 +1387,16 @@
     "categoria": "Programación",
     "origen": "autonomo",
     "fuente": "arstechnica.com",
+    "fecha": "2026-12-02"
+  },
+  {
+    "id": "7508934757-1796534959",
+    "titulo": "Two-Photon Mesoscope",
+    "resumen": "Comments",
+    "url": "https://github.com/benkrasnow/Two_photon_mesoscope",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "github.com",
     "fecha": "2026-12-02"
   },
   {
@@ -1367,6 +1577,26 @@
     "categoria": "Programación",
     "origen": "autonomo",
     "fuente": "nhm.ac.uk",
+    "fecha": "2026-12-01"
+  },
+  {
+    "id": "4152317795-1796534959",
+    "titulo": "Unlimited SVG Works: Projection of Visual Worlds into SVG-Anything",
+    "resumen": "Comments",
+    "url": "https://github.com/baidu/Unlimited-SVG/",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "github.com",
+    "fecha": "2026-12-01"
+  },
+  {
+    "id": "3316775857-1796534959",
+    "titulo": "Celestial Navigation",
+    "resumen": "Comments",
+    "url": "https://calebkruse.com/10-projects/sextant/",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "calebkruse.com",
     "fecha": "2026-12-01"
   },
   {

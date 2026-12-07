@@ -1,5 +1,75 @@
 [
   {
+    "id": "9229590879-1796622728",
+    "titulo": "Pelican Ride – a 3D ASCII pelican on a bicycle, rendered in a single",
+    "resumen": "Comments",
+    "url": "https://chetaslua.github.io/pelican-ride/",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "chetaslua.github.io",
+    "fecha": "2026-12-07"
+  },
+  {
+    "id": "476261748-1796622728",
+    "titulo": "Anonymous Lean proof of resolution of singularities",
+    "resumen": "Comments",
+    "url": "https://www.math.ias.edu/~bhatt/resolutions/index.html",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "math.ias.edu",
+    "fecha": "2026-12-07"
+  },
+  {
+    "id": "1288116765-1796622728",
+    "titulo": "I spent $715 trying to claim the Pangram bounty using the LessWrong corpus",
+    "resumen": "Comments",
+    "url": "https://www.lesswrong.com/posts/JgPRrqnRHqENDmTCy/i-spent-usd715-trying-to-claim-the-pangram-bounty-using-the",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "lesswrong.com",
+    "fecha": "2026-12-07"
+  },
+  {
+    "id": "9335053666-1796622728",
+    "titulo": "FreeCAD 26.3 released, moving to three releases a year",
+    "resumen": "Comments",
+    "url": "https://github.com/FreeCAD/FreeCAD/releases/tag/26.3",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "github.com",
+    "fecha": "2026-12-07"
+  },
+  {
+    "id": "6627436278-1796622728",
+    "titulo": "Sovereign Agents: The Pathway to Irreversible Loss of Control",
+    "resumen": "Comments",
+    "url": "https://www.cnas.org/publications/reports/sovereign-agents",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "cnas.org",
+    "fecha": "2026-12-07"
+  },
+  {
+    "id": "7873367668-1796622728",
+    "titulo": "A dispute over a startup CEO’s $4.6M loan leads to wrongful-termination lawsuit",
+    "resumen": "Comments",
+    "url": "https://www.inc.com/moses-jeanfrancois/robotics-startup-loaned-ceo-4-million-dollars-co-founder-questioned-it-got-fired/91447246",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "inc.com",
+    "fecha": "2026-12-07"
+  },
+  {
+    "id": "1996928210-1796622728",
+    "titulo": "The Proof in the Code",
+    "resumen": "Comments",
+    "url": "https://www.quantabooks.org/books/the-proof-in-the-code/",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "quantabooks.org",
+    "fecha": "2026-12-07"
+  },
+  {
     "id": "4729597825-1796534959",
     "titulo": "MAI Transcribe 2.5: The new frontier of speech recognition",
     "resumen": "Comments",
@@ -267,6 +337,106 @@
     "categoria": "Programación",
     "origen": "autonomo",
     "fuente": "analogue.press",
+    "fecha": "2026-12-06"
+  },
+  {
+    "id": "5738203540-1796622728",
+    "titulo": "NSA weighing restrictions on AI-powered cryptography work",
+    "resumen": "Comments",
+    "url": "https://www.reuters.com/world/us-nsa-weighing-restrictions-ai-powered-cryptography-work-2026-12-06/",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "reuters.com",
+    "fecha": "2026-12-06"
+  },
+  {
+    "id": "6797699565-1796622728",
+    "titulo": "Open source firmware for MediaTek MT7601U USB WiFi cards",
+    "resumen": "Comments",
+    "url": "https://github.com/matu6968/open-mt7601u-fw",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "github.com",
+    "fecha": "2026-12-06"
+  },
+  {
+    "id": "9325268193-1796622728",
+    "titulo": "Show HN: German Enigma Machine Walkthrough",
+    "resumen": "Comments",
+    "url": "https://raemond.com/enigma/",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "raemond.com",
+    "fecha": "2026-12-06"
+  },
+  {
+    "id": "1681631286-1796622728",
+    "titulo": "Build a 100% Local Family Medical Companion on Mac with Google MedGemma 2",
+    "resumen": "Comments",
+    "url": "https://ashutoshai.com/showcase/guides/local-family-medical-companion",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "ashutoshai.com",
+    "fecha": "2026-12-06"
+  },
+  {
+    "id": "2139063026-1796622728",
+    "titulo": "Lutnick Meddled in Nvidia Probes So Much That His Deputies Went to FBI",
+    "resumen": "Comments",
+    "url": "https://newrepublic.com/post/218584/lutnick-intefered-nvidia-probes-deputies-fbi",
+    "categoria": "IA",
+    "origen": "autonomo",
+    "fuente": "newrepublic.com",
+    "fecha": "2026-12-06"
+  },
+  {
+    "id": "4105232291-1796622728",
+    "titulo": "Claude now burns your own tokens preparing bug reports for Anthropic",
+    "resumen": "Comments",
+    "url": "https://twitter.com/game00dev/status/2129709935953076495",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "twitter.com",
+    "fecha": "2026-12-06"
+  },
+  {
+    "id": "9807617283-1796622728",
+    "titulo": "A Wave of Data Leaks in Japan Comes from a Single Marketing Tool",
+    "resumen": "Comments",
+    "url": "https://unseen-japan.com/karte-data-leak-japan-banks/",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "unseen-japan.com",
+    "fecha": "2026-12-06"
+  },
+  {
+    "id": "4608407378-1796622728",
+    "titulo": "Opus 5.5 quietly changed business instructions in 42.8% of enterprise prompts",
+    "resumen": "Comments",
+    "url": "https://twitter.com/rohanpaul_ai/status/2128994665320079536",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "twitter.com",
+    "fecha": "2026-12-06"
+  },
+  {
+    "id": "6662559067-1796622728",
+    "titulo": "\"ARR\" Stands for \"Fraud\"",
+    "resumen": "Comments",
+    "url": "https://maddo.xxx/thoughts/arr-stands-for-fraud.html",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "maddo.xxx",
+    "fecha": "2026-12-06"
+  },
+  {
+    "id": "6686459719-1796622728",
+    "titulo": "Learnings from running an LLM honeypot network",
+    "resumen": "Comments",
+    "url": "https://vectoral.com/blog/llm-honeypot-network",
+    "categoria": "IA",
+    "origen": "autonomo",
+    "fuente": "vectoral.com",
     "fecha": "2026-12-06"
   },
   {
@@ -1110,6 +1280,26 @@
     "fecha": "2026-12-04"
   },
   {
+    "id": "1271869579-1796622728",
+    "titulo": "The Arraylist That Never Moves",
+    "resumen": "Comments",
+    "url": "https://shkhuz.github.io/blog/the-arraylist-that-never-moves.html",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "shkhuz.github.io",
+    "fecha": "2026-12-04"
+  },
+  {
+    "id": "7631838219-1796622728",
+    "titulo": "Visited Links Are Purple",
+    "resumen": "Comments",
+    "url": "https://dbushell.com/2026/11/16/visited-links/",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "dbushell.com",
+    "fecha": "2026-12-04"
+  },
+  {
     "id": "1374510686-1796340269",
     "titulo": "Critical 21-Year-Old Linux Kernel Flaw Lets Attackers Bypass Firewalls with Crafted IPv6 Packets",
     "resumen": "A critical flaw in the Linux kernel's Netfilter connection tracking can let a remote attacker send crafted IPv6 traffic past stateful firewall rules to services those rules are meant to block. The...",
@@ -1440,6 +1630,16 @@
     "fecha": "2026-12-03"
   },
   {
+    "id": "5561386581-1796622728",
+    "titulo": "Hardware design rules you should never break",
+    "resumen": "Comments",
+    "url": "https://predictabledesigns.com/hardware-design-rules-never-break/",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "predictabledesigns.com",
+    "fecha": "2026-12-03"
+  },
+  {
     "id": "8876632561-1796240967",
     "titulo": "Google Fixes Android Video Decoder and IMS Flaws That Could Allow RCE Without User Interaction",
     "resumen": "Three security flaws fixed in Android 17 QPR2 could let an attacker run code on a device without any action from its user, according to the CVE descriptions Google wrote for them. They sit among 85...",
@@ -1627,6 +1827,16 @@
     "categoria": "Programación",
     "origen": "autonomo",
     "fuente": "entropicthoughts.com",
+    "fecha": "2026-12-02"
+  },
+  {
+    "id": "1740815857-1796622728",
+    "titulo": "Quantization Everywhere with Rotated Fourier Surrogate",
+    "resumen": "Comments",
+    "url": "https://arxiv.org/abs/2612.00568",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "arxiv.org",
     "fecha": "2026-12-02"
   },
   {
@@ -1857,6 +2067,16 @@
     "categoria": "Programación",
     "origen": "autonomo",
     "fuente": "sciencefocus.com",
+    "fecha": "2026-12-01"
+  },
+  {
+    "id": "1012593753-1796622728",
+    "titulo": "A Design for a Mechanical Computer",
+    "resumen": "Comments",
+    "url": "https://timhutton.github.io/2026/11/30/mechanical-computer.html",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "timhutton.github.io",
     "fecha": "2026-12-01"
   },
   {

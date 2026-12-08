@@ -20,6 +20,326 @@
     "fecha": "2026-12-08"
   },
   {
+    "id": "6877670323-1796770712",
+    "titulo": "After the Lead Detonation in Iowa",
+    "resumen": "Comments",
+    "url": "https://www.science.org/content/blog-post/after-lead-detonation-iowa",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "science.org",
+    "fecha": "2026-12-08"
+  },
+  {
+    "id": "5737744917-1796770712",
+    "titulo": "Nano Banana 3",
+    "resumen": "Comments",
+    "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "blog.google",
+    "fecha": "2026-12-08"
+  },
+  {
+    "id": "3422648916-1796770712",
+    "titulo": "Vega",
+    "resumen": "Comments",
+    "url": "https://www.nianticspatial.com/blog/vega",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "nianticspatial.com",
+    "fecha": "2026-12-08"
+  },
+  {
+    "id": "1538352661-1796770712",
+    "titulo": "Un cri de Cœur chiffré: restricting LLM usage for cryptography research is bad",
+    "resumen": "Comments",
+    "url": "https://web.eecs.umich.edu/~paulgrub/essay.html",
+    "categoria": "IA",
+    "origen": "autonomo",
+    "fuente": "web.eecs.umich.edu",
+    "fecha": "2026-12-08"
+  },
+  {
+    "id": "1182580799-1796770712",
+    "titulo": "On Donald Knuth’s lecture “Claude and The Art of Computer Programming”",
+    "resumen": "Comments",
+    "url": "https://www.lesswrong.com/posts/g4fRpj6S9joAhSkWk/donald-knuth-near-the-end",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "lesswrong.com",
+    "fecha": "2026-12-08"
+  },
+  {
+    "id": "5011575209-1796770712",
+    "titulo": "State of AI, 2026",
+    "resumen": "Comments",
+    "url": "https://openrouter.ai/state-of-ai/2026",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "openrouter.ai",
+    "fecha": "2026-12-08"
+  },
+  {
+    "id": "949461373-1796770712",
+    "titulo": "The New Autodidacts",
+    "resumen": "Comments",
+    "url": "https://yalereview.org/article/charlie-tyson-new-autodidacts",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "yalereview.org",
+    "fecha": "2026-12-08"
+  },
+  {
+    "id": "4798957197-1796770712",
+    "titulo": "Life has seven secrets but I can only remember one at a time",
+    "resumen": "Comments",
+    "url": "https://www.experimental-history.com/p/life-has-seven-secrets-but-i-can",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "experimental-history.com",
+    "fecha": "2026-12-08"
+  },
+  {
+    "id": "5348333490-1796770712",
+    "titulo": "Local LLM development is here?",
+    "resumen": "Comments",
+    "url": "https://blog.klabbet.com/2026/12/07/local-llm-development-is-here/",
+    "categoria": "IA",
+    "origen": "autonomo",
+    "fuente": "blog.klabbet.com",
+    "fecha": "2026-12-08"
+  },
+  {
+    "id": "8758174997-1796770712",
+    "titulo": "Tell HN: Ten years ago I asked HN for help",
+    "resumen": "Comments",
+    "url": "https://news.ycombinator.com/item?id=50805617",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "news.ycombinator.com",
+    "fecha": "2026-12-08"
+  },
+  {
+    "id": "9389598267-1796770712",
+    "titulo": "Ask HN: I'm burned out",
+    "resumen": "Comments",
+    "url": "https://news.ycombinator.com/item?id=50808749",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "news.ycombinator.com",
+    "fecha": "2026-12-08"
+  },
+  {
+    "id": "100348567-1796770712",
+    "titulo": "Copilot Fusion",
+    "resumen": "Comments",
+    "url": "https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "blog.github.com",
+    "fecha": "2026-12-08"
+  },
+  {
+    "id": "4006676624-1796770712",
+    "titulo": "The EU is sneaking Chat Control through the backdoor",
+    "resumen": "Comments",
+    "url": "https://www.thomasfazi.com/p/the-eu-is-sneaking-mass-surveillance",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "thomasfazi.com",
+    "fecha": "2026-12-08"
+  },
+  {
+    "id": "9610806877-1796770712",
+    "titulo": "Updates to our Usage Policy and cyber safeguards for cryptanalysis",
+    "resumen": "Comments",
+    "url": "https://claude.com/changelog/cyber-safeguards-cryptanalysis",
+    "categoria": "Ciberseguridad",
+    "origen": "autonomo",
+    "fuente": "claude.com",
+    "fecha": "2026-12-08"
+  },
+  {
+    "id": "2047515455-1796770712",
+    "titulo": "Frank Miller has died",
+    "resumen": "Comments",
+    "url": "https://www.hollywoodreporter.com/movies/movie-news/frank-miller-dead-batman-dark-knight-returns-sin-city-1236771716/",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "hollywoodreporter.com",
+    "fecha": "2026-12-08"
+  },
+  {
+    "id": "4540938185-1796770712",
+    "titulo": "Security Update Regarding HashiCorp CI Systems",
+    "resumen": "Comments",
+    "url": "https://discuss.hashicorp.com/t/hcsec-2026-64-security-update-regarding-hashicorp-ci-systems/78844",
+    "categoria": "Ciberseguridad",
+    "origen": "autonomo",
+    "fuente": "discuss.hashicorp.com",
+    "fecha": "2026-12-08"
+  },
+  {
+    "id": "6873945128-1796770712",
+    "titulo": "Plasma physics progress towards fusion energy",
+    "resumen": "Comments",
+    "url": "https://www.fusionenergybase.com/articles/fusion-physics-part-2-plasma-physics-progress-towards-fusion-energy-lawson-criteria",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "fusionenergybase.com",
+    "fecha": "2026-12-08"
+  },
+  {
+    "id": "3764692407-1796770712",
+    "titulo": "Every infra tool eventually hosts a Minecraft server",
+    "resumen": "Comments",
+    "url": "https://zydra.sh/articles/every-infra-tool-eventually-hosts-a-minecraft-server/",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "zydra.sh",
+    "fecha": "2026-12-08"
+  },
+  {
+    "id": "1703153434-1796770712",
+    "titulo": "The Singularity",
+    "resumen": "Comments",
+    "url": "https://www.math.columbia.edu/~woit/wordpress/?p=16037",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "math.columbia.edu",
+    "fecha": "2026-12-08"
+  },
+  {
+    "id": "226589482-1796770712",
+    "titulo": "QuestDB (YC S20) Is Hiring a Core Database Engineer",
+    "resumen": "Comments",
+    "url": "https://questdb.com/careers/core-database-engineer/",
+    "categoria": "Trabajo",
+    "origen": "autonomo",
+    "fuente": "questdb.com",
+    "fecha": "2026-12-08"
+  },
+  {
+    "id": "5944712267-1796770712",
+    "titulo": "Show HN: Gaussian Splat of a Blue Morpho Didius",
+    "resumen": "Comments",
+    "url": "https://superspl.at/scene/5a0f9818",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "superspl.at",
+    "fecha": "2026-12-08"
+  },
+  {
+    "id": "7325017373-1796770712",
+    "titulo": "Measuring the impact of ads on Netflix",
+    "resumen": "Comments",
+    "url": "https://netflixtechblog.com/to-catch-an-uplift-measuring-the-impact-of-ads-on-netflix-b5f3e838b56d",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "netflixtechblog.com",
+    "fecha": "2026-12-08"
+  },
+  {
+    "id": "281556191-1796770713",
+    "titulo": "531 Websites Try to Trick AI Coding Agents Into Handing Over Entire Git Repositories",
+    "resumen": "Cybersecurity researchers have disclosed details of an indirect prompt injection (IDPI) campaign spanning 531 domains that transmits Git repository data from a developer machine to a third-party do...",
+    "url": "https://thehackernews.com/2026/12/531-websites-try-to-trick-ai-coding.html",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "thehackernews.com",
+    "fecha": "2026-12-08"
+  },
+  {
+    "id": "4588452903-1796770713",
+    "titulo": "Fortra Revokes All Current Cobalt Strike License Keys After Reported AI-Driven Cyberattack",
+    "resumen": "Fortra has taken the step of revoking all current Cobalt Strike license keys following what it described as an artificial intelligence (AI)-driven \"cybersecurity event.\" Although an investigation i...",
+    "url": "https://thehackernews.com/2026/12/fortra-revokes-all-current-cobalt.html",
+    "categoria": "Ciberseguridad",
+    "origen": "autonomo",
+    "fuente": "thehackernews.com",
+    "fecha": "2026-12-08"
+  },
+  {
+    "id": "3825607502-1796770713",
+    "titulo": "Cloud Infra Provider Latitude Shuts Down VMs, Urges Credential Rotation After Security Incident",
+    "resumen": "Cloud infrastructure provider Latitude.sh has suspended customer access to its virtual machines and taken its management services offline while it investigates a security incident. The company has...",
+    "url": "https://thehackernews.com/2026/12/cloud-infra-provider-latitude-shuts.html",
+    "categoria": "Ciberseguridad",
+    "origen": "autonomo",
+    "fuente": "thehackernews.com",
+    "fecha": "2026-12-08"
+  },
+  {
+    "id": "2179178512-1796770713",
+    "titulo": "5 AI Attacks of 2026: What to Test on Your Website Now",
+    "resumen": "TL;DR AI agents did real operational work in 2026. They scanned applications, exploited weaknesses, and helped steal data. Human involvement varied across campaigns. Several campaigns repurposed op...",
+    "url": "https://thehackernews.com/2026/12/5-ai-attacks-of-2026-what-to-test-on.html",
+    "categoria": "Ciberseguridad",
+    "origen": "autonomo",
+    "fuente": "thehackernews.com",
+    "fecha": "2026-12-08"
+  },
+  {
+    "id": "833722878-1796770713",
+    "titulo": "Linux Issues 2,300+ CVE Notices in 2 Weeks, Including 9-Year-Old TCP Port Hijacking Flaw",
+    "resumen": "A nine-year-old flaw in the Linux kernel allows an unprivileged local user to take over a TCP port that another user's service is listening on, so new connections intended for that service reach th...",
+    "url": "https://thehackernews.com/2026/12/linux-issues-2300-cve-notices-in-2.html",
+    "categoria": "Ciberseguridad",
+    "origen": "autonomo",
+    "fuente": "thehackernews.com",
+    "fecha": "2026-12-08"
+  },
+  {
+    "id": "947837852-1796770713",
+    "titulo": "Google Releases Android 18 Beta 1 With NFC Relay Attack Protections and Rust PNG Codec",
+    "resumen": "Google has previewed the next major iteration of Android, outlining changes for contactless payments and a Rust-based PNG codec in its Skia 2D graphics library. One of the most significant upgrades...",
+    "url": "https://thehackernews.com/2026/12/google-releases-android-18-beta-1-with.html",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "thehackernews.com",
+    "fecha": "2026-12-08"
+  },
+  {
+    "id": "8643514947-1796770713",
+    "titulo": "HashiCorp Urges Users to Pause Automated Terraform and Vault Upgrades After CI Attack",
+    "resumen": "HashiCorp has restricted new software releases and advised users to temporarily avoid automated upgrades of Terraform, Vault, and its other products. The move follows an attack late last week in wh...",
+    "url": "https://thehackernews.com/2026/12/hashicorp-urges-users-to-pause.html",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "thehackernews.com",
+    "fecha": "2026-12-08"
+  },
+  {
+    "id": "2043524757-1796770713",
+    "titulo": "WhatsApp Rolls Out On-Device Scam Detection With End-to-End Encryption Preserved",
+    "resumen": "Meta-owned WhatsApp has begun to roll out Scam Alert, an optional feature that warns users when they receive a message from someone that's likely a scam. Scam Alert \"warns you when a message from s...",
+    "url": "https://thehackernews.com/2026/12/whatsapp-rolls-out-on-device-scam.html",
+    "categoria": "Ciberseguridad",
+    "origen": "autonomo",
+    "fuente": "thehackernews.com",
+    "fecha": "2026-12-08"
+  },
+  {
+    "id": "1341556591-1796770713",
+    "titulo": "CISA Warns of Critical Microsoft Exchange Flaw Hackers Are Exploiting to Target Email Accounts",
+    "resumen": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Monday added a critical security flaw impacting Microsoft Exchange to its Known Exploited Vulnerabilities (KEV) catalog, citing e...",
+    "url": "https://thehackernews.com/2026/12/cisa-warns-of-critical-microsoft.html",
+    "categoria": "Ciberseguridad",
+    "origen": "autonomo",
+    "fuente": "thehackernews.com",
+    "fecha": "2026-12-08"
+  },
+  {
+    "id": "4337194526-1796770714",
+    "titulo": "What’s !important Newsletter #23",
+    "resumen": "Here’s Kevin Powell saying something positive about vibe coding as a pathway to learning how to code, which is nice given how divisive AI is, especially in our industry. It’s also nice to see that...",
+    "url": "https://css-tricks.com/newsletter/whats-important-23/",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "css-tricks.com",
+    "fecha": "2026-12-08"
+  },
+  {
     "id": "9229590879-1796622728",
     "titulo": "Pelican Ride – a 3D ASCII pelican on a bicycle, rendered in a single",
     "resumen": "Comments",
@@ -377,6 +697,26 @@
     "categoria": "Programación",
     "origen": "autonomo",
     "fuente": "css-tricks.com",
+    "fecha": "2026-12-07"
+  },
+  {
+    "id": "732266170-1796770712",
+    "titulo": "The War Thunder Forum Closure",
+    "resumen": "Comments",
+    "url": "https://forum.warthunder.com/t/the-war-thunder-forum-closure/370315",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "forum.warthunder.com",
+    "fecha": "2026-12-07"
+  },
+  {
+    "id": "7986614611-1796770712",
+    "titulo": "Alpöge claims proofs for ABC, Vojta, and other major number theory conjectures",
+    "resumen": "Comments",
+    "url": "https://twitter.com/__alpoge__/status/2130080183470411888",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "twitter.com",
     "fecha": "2026-12-07"
   },
   {
@@ -1250,6 +1590,36 @@
     "fecha": "2026-12-05"
   },
   {
+    "id": "7699988926-1796770712",
+    "titulo": "Why did big pharmaceutical companies abandon antibiotics?",
+    "resumen": "Comments",
+    "url": "https://www.construction-physics.com/p/why-did-big-pharmaceutical-companies",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "construction-physics.com",
+    "fecha": "2026-12-05"
+  },
+  {
+    "id": "9158059456-1796770712",
+    "titulo": "Show HN: FiiO Snowsky Disc player custom firmware",
+    "resumen": "Comments",
+    "url": "https://github.com/olegantonyan/discfw",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "github.com",
+    "fecha": "2026-12-05"
+  },
+  {
+    "id": "8273418534-1796770712",
+    "titulo": "Repurposing dark fiber for high-resolution surveillance of urban wildlife",
+    "resumen": "Comments",
+    "url": "https://www.nature.com/articles/s43247-025-02904-y",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "nature.com",
+    "fecha": "2026-12-05"
+  },
+  {
     "id": "8946113112-1796387916",
     "titulo": "How I almost found the eMudhra d=4 Private Key",
     "resumen": "Comments",
@@ -1670,6 +2040,16 @@
     "fecha": "2026-12-04"
   },
   {
+    "id": "8545156271-1796770712",
+    "titulo": "Repair vs. Replace",
+    "resumen": "Comments",
+    "url": "https://kaverennedy.substack.com/p/repair-vs-replace",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "kaverennedy.substack.com",
+    "fecha": "2026-12-04"
+  },
+  {
     "id": "1374510686-1796340269",
     "titulo": "Critical 21-Year-Old Linux Kernel Flaw Lets Attackers Bypass Firewalls with Crafted IPv6 Packets",
     "resumen": "A critical flaw in the Linux kernel's Netfilter connection tracking can let a remote attacker send crafted IPv6 traffic past stateful firewall rules to services those rules are meant to block. The...",
@@ -2020,6 +2400,16 @@
     "fecha": "2026-12-03"
   },
   {
+    "id": "5187621287-1796770712",
+    "titulo": "Solving the 1B Concurrent Connections (C1B) Problem on My Laptop",
+    "resumen": "Comments",
+    "url": "https://kyle.cascade.family/posts/solving-the-1-billion-concurrent-connections-c1b-problem-on-my-laptop/",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "kyle.cascade.family",
+    "fecha": "2026-12-03"
+  },
+  {
     "id": "8876632561-1796240967",
     "titulo": "Google Fixes Android Video Decoder and IMS Flaws That Could Allow RCE Without User Interaction",
     "resumen": "Three security flaws fixed in Android 17 QPR2 could let an attacker run code on a device without any action from its user, according to the CVE descriptions Google wrote for them. They sit among 85...",
@@ -2227,6 +2617,16 @@
     "categoria": "Programación",
     "origen": "autonomo",
     "fuente": "ambrook.com",
+    "fecha": "2026-12-02"
+  },
+  {
+    "id": "6793761114-1796770712",
+    "titulo": "Show HN: Platen Reader, a free and OSS EPUB Reader for iOS and Mac",
+    "resumen": "Comments",
+    "url": "https://shahidhussain.com/projects/platen-reader/",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "shahidhussain.com",
     "fecha": "2026-12-02"
   },
   {
@@ -2904,6 +3304,16 @@
     "titulo": "Dev Material Archive",
     "resumen": "A new resource resurrecting lost web-dev articles and posts : This is an archive of written articles about web development, web design, and web accessibility that once existed on the World Wide Web...",
     "url": "https://css-tricks.com/dev-material-archive/",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "css-tricks.com",
+    "fecha": "2026-11-23"
+  },
+  {
+    "id": "3492696524-1796770714",
+    "titulo": "What’s !important Newsletter #22",
+    "resumen": "Black Friday. Not a happy-sounding name, but…deals, you know? Geoff already put a Black Friday 2026 Deals post together almost two weeks ago, but I always do a last-minute sweep for things to put i...",
+    "url": "https://css-tricks.com/newsletter/whats-important-22/",
     "categoria": "Programación",
     "origen": "autonomo",
     "fuente": "css-tricks.com",

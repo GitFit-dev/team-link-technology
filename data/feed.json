@@ -1,5 +1,25 @@
 [
   {
+    "id": "7939446243-1796692118",
+    "titulo": "Building a theorem prover in pure TypeScript Types and proving Riemann with it",
+    "resumen": "Comments",
+    "url": "https://github.com/FrickHazard/typescript-riemann-hypothesis",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "github.com",
+    "fecha": "2026-12-08"
+  },
+  {
+    "id": "6464695774-1796692118",
+    "titulo": "Sidewalk Archive: How has ordinary life changed since the earliest films?",
+    "resumen": "Comments",
+    "url": "https://www.sidewalkarchive.com",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "sidewalkarchive.com",
+    "fecha": "2026-12-08"
+  },
+  {
     "id": "9229590879-1796622728",
     "titulo": "Pelican Ride – a 3D ASCII pelican on a bicycle, rendered in a single",
     "resumen": "Comments",
@@ -67,6 +87,296 @@
     "categoria": "Programación",
     "origen": "autonomo",
     "fuente": "quantabooks.org",
+    "fecha": "2026-12-07"
+  },
+  {
+    "id": "1874146771-1796692118",
+    "titulo": "Unprivileged users can hijack TCP ports on Linux kernels since 4.11",
+    "resumen": "Comments",
+    "url": "https://www.openwall.com/lists/oss-security/2026/12/07/3",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "openwall.com",
+    "fecha": "2026-12-07"
+  },
+  {
+    "id": "4768575068-1796692118",
+    "titulo": "Thank You HN: Six Years of Mathematics",
+    "resumen": "Comments",
+    "url": "https://news.ycombinator.com/item?id=50798828",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "news.ycombinator.com",
+    "fecha": "2026-12-07"
+  },
+  {
+    "id": "2895036189-1796692118",
+    "titulo": "21-Year-Old Linux Kernel Flaw Enables Firewall Bypass via Crafted IPv6 Packets",
+    "resumen": "Comments",
+    "url": "https://orca.security/resources/blog/21-year-old-linux-kernel-flaw-enables-firewall-bypass-via-crafted-ipv6-packets/",
+    "categoria": "IA",
+    "origen": "autonomo",
+    "fuente": "orca.security",
+    "fecha": "2026-12-07"
+  },
+  {
+    "id": "1411301578-1796692118",
+    "titulo": "Cohere Transcribe 2: Open-Weight Speech Recognition",
+    "resumen": "Comments",
+    "url": "https://cohere.com/blog/transcribe-2",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "cohere.com",
+    "fecha": "2026-12-07"
+  },
+  {
+    "id": "1844800570-1796692118",
+    "titulo": "Beyond the Theorem Economy",
+    "resumen": "Comments",
+    "url": "https://davidbessis.substack.com/p/beyond-the-theorem-economy",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "davidbessis.substack.com",
+    "fecha": "2026-12-07"
+  },
+  {
+    "id": "4982981085-1796692118",
+    "titulo": "They are vibecoding in the field",
+    "resumen": "Comments",
+    "url": "https://fig.blue/posts/they-are-vibecoding-in-the-field/",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "fig.blue",
+    "fecha": "2026-12-07"
+  },
+  {
+    "id": "6913875565-1796692118",
+    "titulo": "Ask HN: Is Learning a Waste of Time?",
+    "resumen": "Comments",
+    "url": "https://news.ycombinator.com/item?id=50797973",
+    "categoria": "Cursos nuevos",
+    "origen": "autonomo",
+    "fuente": "news.ycombinator.com",
+    "fecha": "2026-12-07"
+  },
+  {
+    "id": "4104128610-1796692118",
+    "titulo": "Small acts of kindness matter more than you think (2023)",
+    "resumen": "Comments",
+    "url": "https://www.vox.com/even-better/23670005/small-acts-kindness-matter-liking-gap",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "vox.com",
+    "fecha": "2026-12-07"
+  },
+  {
+    "id": "5702299994-1796692118",
+    "titulo": "Ask HN: Is AI \"Skill\" Irrelevant?",
+    "resumen": "Comments",
+    "url": "https://news.ycombinator.com/item?id=50796504",
+    "categoria": "IA",
+    "origen": "autonomo",
+    "fuente": "news.ycombinator.com",
+    "fecha": "2026-12-07"
+  },
+  {
+    "id": "2447799604-1796692118",
+    "titulo": "Critical Vulnerability Chain in TeamViewer Clients",
+    "resumen": "Comments",
+    "url": "https://www.teamviewer.com/en/resources/trust-center/security-bulletins/tv-2026-1017/",
+    "categoria": "Ciberseguridad",
+    "origen": "autonomo",
+    "fuente": "teamviewer.com",
+    "fecha": "2026-12-07"
+  },
+  {
+    "id": "1061082753-1796692118",
+    "titulo": "Show HN: I found a dead Microsoft URL on a $3 shirt and registered it",
+    "resumen": "Comments",
+    "url": "https://defyallchallenges.com/",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "defyallchallenges.com",
+    "fecha": "2026-12-07"
+  },
+  {
+    "id": "9949497489-1796692118",
+    "titulo": "GitHub needs collective moderation primitives",
+    "resumen": "Comments",
+    "url": "https://blog.yossarian.net/2026/12/07/github-needs-collective-moderation-primitives",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "blog.yossarian.net",
+    "fecha": "2026-12-07"
+  },
+  {
+    "id": "2918041809-1796692118",
+    "titulo": "P-256, Workhorse Elliptic Curve, Dies at 29",
+    "resumen": "Comments",
+    "url": "https://www.int08h.com/post/p-256-obituary/",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "int08h.com",
+    "fecha": "2026-12-07"
+  },
+  {
+    "id": "6260307774-1796692118",
+    "titulo": "Converge (YC S23) is hiring a product engineer (NYC)",
+    "resumen": "Comments",
+    "url": "https://www.runconverge.com/careers/product-engineer",
+    "categoria": "Trabajo",
+    "origen": "autonomo",
+    "fuente": "runconverge.com",
+    "fecha": "2026-12-07"
+  },
+  {
+    "id": "14231931-1796692118",
+    "titulo": "Lawmakers Probe Data Security at ID Verification Firms",
+    "resumen": "Comments",
+    "url": "https://krebsonsecurity.com/2026/12/lawmakers-probe-data-security-at-id-verification-firms/",
+    "categoria": "Ciberseguridad",
+    "origen": "autonomo",
+    "fuente": "krebsonsecurity.com",
+    "fecha": "2026-12-07"
+  },
+  {
+    "id": "5010622244-1796692118",
+    "titulo": "No Internet, No Problem: LoRa for an Off-Grid Alpine Hut",
+    "resumen": "Comments",
+    "url": "https://www.jakobmaier.at/posts/off-grid-lora-in-the-alps/",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "jakobmaier.at",
+    "fecha": "2026-12-07"
+  },
+  {
+    "id": "8054376606-1796692118",
+    "titulo": "Exit Signs: A deep dive into the backhaul infrastructure of residential proxies",
+    "resumen": "Comments",
+    "url": "https://arxiv.org/abs/2612.07426",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "arxiv.org",
+    "fecha": "2026-12-07"
+  },
+  {
+    "id": "6614573600-1796692118",
+    "titulo": "Tesla and SpaceX end talks over merger",
+    "resumen": "Comments",
+    "url": "https://www.ft.com/content/28e30186-b30d-43b6-bb07-c03611ba39b2",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "ft.com",
+    "fecha": "2026-12-07"
+  },
+  {
+    "id": "6686208861-1796692118",
+    "titulo": "Disruption with GitHub Actions",
+    "resumen": "Comments",
+    "url": "https://www.githubstatus.com/incidents/53t083fsgv4t",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "githubstatus.com",
+    "fecha": "2026-12-07"
+  },
+  {
+    "id": "3060156029-1796692118",
+    "titulo": "So all software is free as in money now?",
+    "resumen": "Comments",
+    "url": "https://matduggan.com/so-all-software-is-free-as-in-money-now/",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "matduggan.com",
+    "fecha": "2026-12-07"
+  },
+  {
+    "id": "1798387434-1796692119",
+    "titulo": "AI-Assisted Hacker Breaches Apereo CAS Servers, Steals About 9,000 MFA Secrets",
+    "resumen": "An unknown threat actor has been observed leveraging a large language model (LLM)-assisted workflow to target three different entities, with each attack \"faster and more technically complex than th...",
+    "url": "https://thehackernews.com/2026/12/ai-assisted-hacker-breaches-apereo-cas.html",
+    "categoria": "IA",
+    "origen": "autonomo",
+    "fuente": "thehackernews.com",
+    "fecha": "2026-12-07"
+  },
+  {
+    "id": "2153235223-1796692119",
+    "titulo": "⚡ Recap: Exchange 0-Day, iPhone Exploit Kits, AI-Powered Attacks, Fake MCP Servers and More",
+    "resumen": "How much can go wrong while you're doing everything you're supposed to? Reading your work email, installing a tool with good reviews, visiting a familiar website, or paying for a newspaper subscrip...",
+    "url": "https://thehackernews.com/2026/12/weekly-recap-exchange-0-day-iphone.html",
+    "categoria": "Ciberseguridad",
+    "origen": "autonomo",
+    "fuente": "thehackernews.com",
+    "fecha": "2026-12-07"
+  },
+  {
+    "id": "6412101321-1796692119",
+    "titulo": "The Detection Gap AI-driven Attackers Are Exploiting—And How to Close It",
+    "resumen": "Attackers using AI only have to change one thing to beat a single-stage detection. An AI SOC is only as effective as the detections that feed it. When those detections focus on isolated indicators,...",
+    "url": "https://thehackernews.com/2026/12/the-detection-gap-ai-driven-attackers.html",
+    "categoria": "IA",
+    "origen": "autonomo",
+    "fuente": "thehackernews.com",
+    "fecha": "2026-12-07"
+  },
+  {
+    "id": "2583059631-1796692119",
+    "titulo": "TeamViewer Warns of Critical CVSS 10.0 Flaw That Could Allow Remote Code Execution",
+    "resumen": "TeamViewer on Monday released security updates for all supported platforms, including a fix for a critical vulnerability chain that could allow an attacker to execute code over a network. The vulne...",
+    "url": "https://thehackernews.com/2026/12/teamviewer-warns-of-critical-cvss-100.html",
+    "categoria": "Ciberseguridad",
+    "origen": "autonomo",
+    "fuente": "thehackernews.com",
+    "fecha": "2026-12-07"
+  },
+  {
+    "id": "5696183461-1796692119",
+    "titulo": "Poland’s PM Says NSO Group Had Full Access to Data Gathered Through Pegasus Spyware",
+    "resumen": "Polish Prime Minister Donald Tusk last week disclosed that NSO Group, the Israeli company behind the Pegasus spyware, had complete access to private data the former governing party of the country g...",
+    "url": "https://thehackernews.com/2026/12/polands-pm-says-nso-group-had-full.html",
+    "categoria": "Ciberseguridad",
+    "origen": "autonomo",
+    "fuente": "thehackernews.com",
+    "fecha": "2026-12-07"
+  },
+  {
+    "id": "3715774216-1796692119",
+    "titulo": "Patchwork Hackers Target 123 Organizations in Espionage Campaigns Using BADNEWS Backdoor",
+    "resumen": "Cybersecurity researchers have disclosed multiple cyber espionage campaigns orchestrated by an India-nexus threat actor dubbed Patchwork (aka Chinastrats, Dropping Elephant, Louse, Operation Hangov...",
+    "url": "https://thehackernews.com/2026/12/patchwork-hackers-target-123.html",
+    "categoria": "Ciberseguridad",
+    "origen": "autonomo",
+    "fuente": "thehackernews.com",
+    "fecha": "2026-12-07"
+  },
+  {
+    "id": "1027586211-1796692119",
+    "titulo": "New Microsoft Exchange Zero-Day CVE-2026-145693 Under Active Attack with No Patch Available",
+    "resumen": "Attackers are exploiting a previously unknown vulnerability in Outlook Web Access, the webmail interface of on-premises Microsoft Exchange Server, Microsoft said on Sunday. A specially crafted emai...",
+    "url": "https://thehackernews.com/2026/12/new-microsoft-exchange-zero-day-cve.html",
+    "categoria": "Ciberseguridad",
+    "origen": "autonomo",
+    "fuente": "thehackernews.com",
+    "fecha": "2026-12-07"
+  },
+  {
+    "id": "4269163152-1796692119",
+    "titulo": "Apache Warns of Critical 9.8-Rated Submarine Vulnerability With No Patch Planned",
+    "resumen": "Apache has disclosed details of a critical unpatched flaw in Submarine, an end-to-end machine learning platform, that could be exploited to sidestep API access restrictions. The vulnerability, trac...",
+    "url": "https://thehackernews.com/2026/12/apache-warns-of-critical-98-rated.html",
+    "categoria": "Ciberseguridad",
+    "origen": "autonomo",
+    "fuente": "thehackernews.com",
+    "fecha": "2026-12-07"
+  },
+  {
+    "id": "3175585474-1796692121",
+    "titulo": "Let’s Create random() CSS Shapes",
+    "resumen": "In case you missed it, we got a new random() ! Follow along to master this new CSS feature while creating cool shapes! Let’s Create random() CSS Shapes originally handwritten and published with lov...",
+    "url": "https://css-tricks.com/random-css-shapes/",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "css-tricks.com",
     "fecha": "2026-12-07"
   },
   {
@@ -437,6 +747,36 @@
     "categoria": "IA",
     "origen": "autonomo",
     "fuente": "vectoral.com",
+    "fecha": "2026-12-06"
+  },
+  {
+    "id": "5514009483-1796692118",
+    "titulo": "First footage of an anglerfish sucking prey into its toothed maw",
+    "resumen": "Comments",
+    "url": "https://www.cbc.ca/lite/story/9.7447059",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "cbc.ca",
+    "fecha": "2026-12-06"
+  },
+  {
+    "id": "6714032214-1796692118",
+    "titulo": "OpenRouter has GPT-4 and GPT-3.5 endpoints but they go to GPT-4.1 mini/4o",
+    "resumen": "Comments",
+    "url": "https://bsky.app/profile/emollick.bsky.social/post/3n3wtotp3ps2d",
+    "categoria": "IA",
+    "origen": "autonomo",
+    "fuente": "bsky.app",
+    "fecha": "2026-12-06"
+  },
+  {
+    "id": "20509580-1796692118",
+    "titulo": "A Better UTF-8 Automaton",
+    "resumen": "Comments",
+    "url": "https://orlp.net/blog/utf8-dfa/",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "orlp.net",
     "fecha": "2026-12-06"
   },
   {
@@ -890,6 +1230,26 @@
     "fecha": "2026-12-05"
   },
   {
+    "id": "8997781828-1796692118",
+    "titulo": "Tiling the Plane with Pentagons",
+    "resumen": "Comments",
+    "url": "https://plus.maths.org/trouble-five",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "plus.maths.org",
+    "fecha": "2026-12-05"
+  },
+  {
+    "id": "4068526566-1796692118",
+    "titulo": "Show HN:GVX - Unprivileged Linux Containers via gVisor (macOS, Windows, Android)",
+    "resumen": "Comments",
+    "url": "https://github.com/gfire-sigs/gvx",
+    "categoria": "IA",
+    "origen": "autonomo",
+    "fuente": "github.com",
+    "fecha": "2026-12-05"
+  },
+  {
     "id": "8946113112-1796387916",
     "titulo": "How I almost found the eMudhra d=4 Private Key",
     "resumen": "Comments",
@@ -1300,6 +1660,16 @@
     "fecha": "2026-12-04"
   },
   {
+    "id": "6109997412-1796692118",
+    "titulo": "Dehydrated 'water bears' may be able to survive a millennium on Mars",
+    "resumen": "Comments",
+    "url": "https://www.psu.edu/news/research/story/dehydrated-water-bears-may-be-able-survive-millennium-mars",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "psu.edu",
+    "fecha": "2026-12-04"
+  },
+  {
     "id": "1374510686-1796340269",
     "titulo": "Critical 21-Year-Old Linux Kernel Flaw Lets Attackers Bypass Firewalls with Crafted IPv6 Packets",
     "resumen": "A critical flaw in the Linux kernel's Netfilter connection tracking can let a remote attacker send crafted IPv6 traffic past stateful firewall rules to services those rules are meant to block. The...",
@@ -1640,6 +2010,16 @@
     "fecha": "2026-12-03"
   },
   {
+    "id": "7470048566-1796692118",
+    "titulo": "Xbox CLI",
+    "resumen": "Comments",
+    "url": "https://github.com/xbox/cli/blob/main/docs/README.md",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "github.com",
+    "fecha": "2026-12-03"
+  },
+  {
     "id": "8876632561-1796240967",
     "titulo": "Google Fixes Android Video Decoder and IMS Flaws That Could Allow RCE Without User Interaction",
     "resumen": "Three security flaws fixed in Android 17 QPR2 could let an attacker run code on a device without any action from its user, according to the CVE descriptions Google wrote for them. They sit among 85...",
@@ -1837,6 +2217,16 @@
     "categoria": "Programación",
     "origen": "autonomo",
     "fuente": "arxiv.org",
+    "fecha": "2026-12-02"
+  },
+  {
+    "id": "3190715588-1796692118",
+    "titulo": "No New Crops",
+    "resumen": "Comments",
+    "url": "https://ambrook.com/offrange/perspective/no-new-crops",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "ambrook.com",
     "fecha": "2026-12-02"
   },
   {

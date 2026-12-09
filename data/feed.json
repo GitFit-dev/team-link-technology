@@ -1,5 +1,105 @@
 [
   {
+    "id": "2333666576-1796807640",
+    "titulo": "Anneal – Formal verification for Rust programs in Lean 4",
+    "resumen": "Comments",
+    "url": "https://github.com/google/anneal",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "github.com",
+    "fecha": "2026-12-09"
+  },
+  {
+    "id": "4457420542-1796807640",
+    "titulo": "Kodak Revives Microfilm for Long-Term Records Preservation",
+    "resumen": "Comments",
+    "url": "https://www.kodak.com/en/company/press-release/kodak-revives-microfilm-for-long-term-records-preservation/",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "kodak.com",
+    "fecha": "2026-12-09"
+  },
+  {
+    "id": "2402591449-1796807640",
+    "titulo": "The Intel 8087 chip: logarithm algorithms",
+    "resumen": "Comments",
+    "url": "http://www.righto.com/2026/12/intel-8087-logarithm-microcode.html",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "righto.com",
+    "fecha": "2026-12-09"
+  },
+  {
+    "id": "6009455937-1796807640",
+    "titulo": "Building a networking switch ASIC chip",
+    "resumen": "Comments",
+    "url": "https://essenceia.github.io/projects/expresso/",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "essenceia.github.io",
+    "fecha": "2026-12-09"
+  },
+  {
+    "id": "147098309-1796807640",
+    "titulo": "Daemonless.io: Over 160 native FreeBSD OCI containers",
+    "resumen": "Comments",
+    "url": "https://daemonless.io/",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "daemonless.io",
+    "fecha": "2026-12-09"
+  },
+  {
+    "id": "2087803834-1796807641",
+    "titulo": "IIS2Bleed: Researchers Turn 7.5-Rated Windows Flaw Into Unauthenticated RCE on IIS Servers",
+    "resumen": "A flaw in HTTP.sys, the Windows driver that answers web requests for IIS, can leak a server's memory to anyone who can reach it over the network. Researchers at the security companies HWG Sababa an...",
+    "url": "https://thehackernews.com/2026/12/iis2bleed-researchers-turn-75-rated.html",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "thehackernews.com",
+    "fecha": "2026-12-09"
+  },
+  {
+    "id": "9581988810-1796807641",
+    "titulo": "Microsoft Patches Critical ASP.NET Flaw (9.8) Enabling Unauthenticated RCE via One HTTP Request",
+    "resumen": "A critical vulnerability in classic ASP.NET, the web framework that runs on the .NET Framework, allows attackers to run code without logging in on unpatched Internet Information Services (IIS) serv...",
+    "url": "https://thehackernews.com/2026/12/critical-microsoft-aspnet-flaw-enables.html",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "thehackernews.com",
+    "fecha": "2026-12-09"
+  },
+  {
+    "id": "2634307644-1796807641",
+    "titulo": "Microsoft Patches Record 1,329 Security Flaws as Hackers Actively Exploit Two of Them",
+    "resumen": "Microsoft closed out 2026 with fixes for a record 1,329 security flaws in its products, including two vulnerabilities that have been flagged as publicly known at the time of the release. Of these v...",
+    "url": "https://thehackernews.com/2026/12/microsoft-patches-record-1329-security.html",
+    "categoria": "Ciberseguridad",
+    "origen": "autonomo",
+    "fuente": "thehackernews.com",
+    "fecha": "2026-12-09"
+  },
+  {
+    "id": "1416845596-1796807641",
+    "titulo": "Ivanti, SAP, and WatchGuard Patch Critical Flaws, Including Three CVSS 10.0 Bugs Requiring No Login",
+    "resumen": "Ivanti, SAP, and WatchGuard released patches yesterday for critical flaws in their enterprise software and firewalls, including three rated a maximum 10.0 on the CVSS scale that need no login to ex...",
+    "url": "https://thehackernews.com/2026/12/ivanti-sap-and-watchguard-patch.html",
+    "categoria": "Ciberseguridad",
+    "origen": "autonomo",
+    "fuente": "thehackernews.com",
+    "fecha": "2026-12-09"
+  },
+  {
+    "id": "8684271203-1796807641",
+    "titulo": "Anthropic Bans Use of Claude AI to Develop New Attacks on Widely Used Cryptography",
+    "resumen": "Anthropic on Tuesday announced new safeguards and updated its usage policy to bar its Claude artificial intelligence (AI) models from being used to develop new methods that could be used to break c...",
+    "url": "https://thehackernews.com/2026/12/anthropic-bans-use-of-claude-ai-to.html",
+    "categoria": "IA",
+    "origen": "autonomo",
+    "fuente": "thehackernews.com",
+    "fecha": "2026-12-09"
+  },
+  {
     "id": "7939446243-1796692118",
     "titulo": "Building a theorem prover in pure TypeScript Types and proving Riemann with it",
     "resumen": "Comments",
@@ -337,6 +437,26 @@
     "categoria": "Programación",
     "origen": "autonomo",
     "fuente": "css-tricks.com",
+    "fecha": "2026-12-08"
+  },
+  {
+    "id": "3952066174-1796807640",
+    "titulo": "Cloudflare CLI (cf) 1.0 is now generally available",
+    "resumen": "Comments",
+    "url": "https://developers.cloudflare.com/changelog/post/2026-12-08-general-availability/",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "developers.cloudflare.com",
+    "fecha": "2026-12-08"
+  },
+  {
+    "id": "8128837537-1796807640",
+    "titulo": "I am curious about the anti-AI motivations",
+    "resumen": "Comments",
+    "url": "https://twitter.com/ID_AA_Carmack/status/2130364067005251907",
+    "categoria": "IA",
+    "origen": "autonomo",
+    "fuente": "twitter.com",
     "fecha": "2026-12-08"
   },
   {
@@ -1120,6 +1240,46 @@
     "fecha": "2026-12-06"
   },
   {
+    "id": "719321957-1796807640",
+    "titulo": "The 10 Levels of Shader Math",
+    "resumen": "Comments",
+    "url": "https://fragcoord.xyz/t/tf1bv2g5",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "fragcoord.xyz",
+    "fecha": "2026-12-06"
+  },
+  {
+    "id": "2647411424-1796807640",
+    "titulo": "Lapis Lazuli Found in Japan for First Time in Niigata",
+    "resumen": "Comments",
+    "url": "https://japan-forward.com/lapis-lazuli-niigata-itoigawa-first-discovery/",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "japan-forward.com",
+    "fecha": "2026-12-06"
+  },
+  {
+    "id": "6512578153-1796807640",
+    "titulo": "Ed448 – Goldilocks and Elliptic Curve Cryptography",
+    "resumen": "Comments",
+    "url": "https://www.johndcook.com/blog/2026/12/06/ed448/",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "johndcook.com",
+    "fecha": "2026-12-06"
+  },
+  {
+    "id": "3907794834-1796807640",
+    "titulo": "The drive to 'daylight' London's buried waterways",
+    "resumen": "Comments",
+    "url": "https://www.theguardian.com/environment/2026/dec/06/london-buried-rivers-should-we-dig-them-up-daylight",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "theguardian.com",
+    "fecha": "2026-12-06"
+  },
+  {
     "id": "6508110875-1796449525",
     "titulo": "My OpenAI Dot made a discovery without me asking",
     "resumen": "Comments",
@@ -1617,6 +1777,26 @@
     "categoria": "Programación",
     "origen": "autonomo",
     "fuente": "nature.com",
+    "fecha": "2026-12-05"
+  },
+  {
+    "id": "9694277357-1796807640",
+    "titulo": "Chrome switched config signing from P-256 to hybrid post-quantum MLDSA and P-256",
+    "resumen": "Comments",
+    "url": "https://twitter.com/paulmillr/status/2129049156719427881",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "twitter.com",
+    "fecha": "2026-12-05"
+  },
+  {
+    "id": "2670405754-1796807640",
+    "titulo": "Windows Subsystem for macOS",
+    "resumen": "Comments",
+    "url": "https://github.com/mxhm11cr/WSM",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "github.com",
     "fecha": "2026-12-05"
   },
   {

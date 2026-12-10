@@ -1,5 +1,75 @@
 [
   {
+    "id": "8763377988-1796868855",
+    "titulo": "Cisco Secure Email Gateway: unauthenticated root RCE under active exploitation",
+    "resumen": "Comments",
+    "url": "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-esa-code-inj-8zUTerfW",
+    "categoria": "Ciberseguridad",
+    "origen": "autonomo",
+    "fuente": "sec.cloudapps.cisco.com",
+    "fecha": "2026-12-10"
+  },
+  {
+    "id": "547711929-1796868855",
+    "titulo": "Fortinet confirms FortiManager auth bypass exploited in the wild (CVSS 9.6)",
+    "resumen": "Comments",
+    "url": "https://www.fortiguard.com/psirt/FG-IR-26-290",
+    "categoria": "Ciberseguridad",
+    "origen": "autonomo",
+    "fuente": "fortiguard.com",
+    "fecha": "2026-12-10"
+  },
+  {
+    "id": "8953609825-1796868855",
+    "titulo": "Free Domainsproject.org Tool – Domain Overview",
+    "resumen": "Comments",
+    "url": "https://domainsproject.org/tools/overview",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "domainsproject.org",
+    "fecha": "2026-12-10"
+  },
+  {
+    "id": "7004133729-1796868855",
+    "titulo": "Show HN: Canaryfile. Post-quantum E2EE file sending",
+    "resumen": "Comments",
+    "url": "https://canaryfile.com",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "canaryfile.com",
+    "fecha": "2026-12-10"
+  },
+  {
+    "id": "4328433510-1796868855",
+    "titulo": "Cold Sore Virus Is Now a Leading Suspect in Alzheimer's Disease",
+    "resumen": "Comments",
+    "url": "https://www.sciencealert.com/common-herpes-virus-linked-to-44-higher-odds-of-alzheimers-major-study-finds",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "sciencealert.com",
+    "fecha": "2026-12-10"
+  },
+  {
+    "id": "1002921812-1796868855",
+    "titulo": "Nvidia Just Issued a Slew of New Warnings About Problems with Its Business",
+    "resumen": "Comments",
+    "url": "https://techcrunch.com/2026/12/09/nvidia-just-issued-a-slew-of-new-warnings-about-problems-with-its-business/",
+    "categoria": "IA",
+    "origen": "autonomo",
+    "fuente": "techcrunch.com",
+    "fecha": "2026-12-10"
+  },
+  {
+    "id": "321012403-1796868855",
+    "titulo": "Oil Wells Hidden in Plain Sight in L.A",
+    "resumen": "Comments",
+    "url": "https://lamag.com/technology/hidden-oil-wells/",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "lamag.com",
+    "fecha": "2026-12-10"
+  },
+  {
     "id": "2333666576-1796807640",
     "titulo": "Anneal – Formal verification for Rust programs in Lean 4",
     "resumen": "Comments",
@@ -97,6 +167,296 @@
     "categoria": "IA",
     "origen": "autonomo",
     "fuente": "thehackernews.com",
+    "fecha": "2026-12-09"
+  },
+  {
+    "id": "3654902105-1796868855",
+    "titulo": "The internet needs new locks. Don't let NSA pick them",
+    "resumen": "Comments",
+    "url": "https://soghoian.net/blog/internet-needs-new-locks/",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "soghoian.net",
+    "fecha": "2026-12-09"
+  },
+  {
+    "id": "5137522498-1796868855",
+    "titulo": "Olo – A whole desktop for Linux, in the spirit of BeOS",
+    "resumen": "Comments",
+    "url": "https://olo-desktop.com/",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "olo-desktop.com",
+    "fecha": "2026-12-09"
+  },
+  {
+    "id": "2262447958-1796868855",
+    "titulo": "After Oakland installed classroom air purifiers, kids missed less school",
+    "resumen": "Comments",
+    "url": "https://oaklandside.org/2026/12/04/after-oakland-installed-classroom-air-purifiers-kids-missed-less-school/",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "oaklandside.org",
+    "fecha": "2026-12-09"
+  },
+  {
+    "id": "2657428020-1796868855",
+    "titulo": "Theta – A foundation model trained on neural network weights directly",
+    "resumen": "Comments",
+    "url": "https://weightspacelabs.ai/theta/",
+    "categoria": "IA",
+    "origen": "autonomo",
+    "fuente": "weightspacelabs.ai",
+    "fecha": "2026-12-09"
+  },
+  {
+    "id": "7344051804-1796868855",
+    "titulo": ".NET Framework flaw lets unauthenticated attackers run code",
+    "resumen": "Comments",
+    "url": "https://radar.cloudflare.com/zero-wire/dotnet-framework-aspnet-iis-rce",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "radar.cloudflare.com",
+    "fecha": "2026-12-09"
+  },
+  {
+    "id": "8486453320-1796868855",
+    "titulo": "GPUI Has Its Own Repository",
+    "resumen": "Comments",
+    "url": "https://zed.dev/blog/gpui-own-repository",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "zed.dev",
+    "fecha": "2026-12-09"
+  },
+  {
+    "id": "8044082955-1796868855",
+    "titulo": "Anthropic announces Explore, a Claude artifacts app store",
+    "resumen": "Comments",
+    "url": "https://claude.com/resources/articles/explore-artifacts",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "claude.com",
+    "fecha": "2026-12-09"
+  },
+  {
+    "id": "2189004250-1796868855",
+    "titulo": "Dario Amodei approved torrenting 5M books from LibGen, lawsuit filings say",
+    "resumen": "Comments",
+    "url": "https://twitter.com/i/trending/2130681329087906197",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "twitter.com",
+    "fecha": "2026-12-09"
+  },
+  {
+    "id": "2419106050-1796868855",
+    "titulo": "LibreOffice downloads and donations surge as Europe grows wary of US tech",
+    "resumen": "Comments",
+    "url": "https://www.theregister.com/software/2026/12/08/libreoffice-downloads-and-donations-surge-as-europe-grows-wary-of-us-tech/5315394",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "theregister.com",
+    "fecha": "2026-12-09"
+  },
+  {
+    "id": "9257890579-1796868855",
+    "titulo": "Plants That Live Off Fungi",
+    "resumen": "Comments",
+    "url": "https://www.mushroom-appreciation.com/mycoheterotrophic-plants.html",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "mushroom-appreciation.com",
+    "fecha": "2026-12-09"
+  },
+  {
+    "id": "9409148654-1796868855",
+    "titulo": "Proofs for Free",
+    "resumen": "Comments",
+    "url": "https://elm-lang.org/news/proofs-for-free",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "elm-lang.org",
+    "fecha": "2026-12-09"
+  },
+  {
+    "id": "3949996192-1796868855",
+    "titulo": "HashiCorp has identified unauthorized access to HCP Terraform",
+    "resumen": "Comments",
+    "url": "https://discuss.hashicorp.com/t/hcsec-2026-64-security-update-regarding-hashicorp-ci-systems-updated-december-9-2026/78844",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "discuss.hashicorp.com",
+    "fecha": "2026-12-09"
+  },
+  {
+    "id": "5836736378-1796868855",
+    "titulo": "Ask HN: What are the best resources/examples for writing well?",
+    "resumen": "Comments",
+    "url": "https://news.ycombinator.com/item?id=50820868",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "news.ycombinator.com",
+    "fecha": "2026-12-09"
+  },
+  {
+    "id": "7888116578-1796868855",
+    "titulo": "Backblaze customer found a tracking pixel that sent user file names to LinkedIn",
+    "resumen": "Comments",
+    "url": "https://arstechnica.com/information-technology/2026/12/backblaze-customer-found-a-tracking-pixel-that-sent-user-file-names-to-linkedin/",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "arstechnica.com",
+    "fecha": "2026-12-09"
+  },
+  {
+    "id": "7699128910-1796868855",
+    "titulo": "SwiftCrossUI",
+    "resumen": "Comments",
+    "url": "https://swiftcrossui.dev",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "swiftcrossui.dev",
+    "fecha": "2026-12-09"
+  },
+  {
+    "id": "7224653734-1796868855",
+    "titulo": "Kimi K3.1 Pro performs comparably to Claude Mythos 5 on our new cyber ranges",
+    "resumen": "Comments",
+    "url": "https://www.aisi.gov.uk/blog/kimi-k3-1-pro-performs-comparably-to-claude-mythos-5-on-our-new-cyber-ranges",
+    "categoria": "Ciberseguridad",
+    "origen": "autonomo",
+    "fuente": "aisi.gov.uk",
+    "fecha": "2026-12-09"
+  },
+  {
+    "id": "8501483057-1796868855",
+    "titulo": "How much water and electricity does AI use?",
+    "resumen": "Comments",
+    "url": "https://openai.com/index/how-much-water-and-electricity-does-ai-use/",
+    "categoria": "IA",
+    "origen": "autonomo",
+    "fuente": "openai.com",
+    "fecha": "2026-12-09"
+  },
+  {
+    "id": "8966677293-1796868855",
+    "titulo": "Looks Like the Intelligence Explosion Will Happen in 2027 After All",
+    "resumen": "Comments",
+    "url": "https://www.lesswrong.com/posts/f9PajMLmBYzmWzyDv/q3-5-timelines-update-looks-like-the-intelligence-explosion",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "lesswrong.com",
+    "fecha": "2026-12-09"
+  },
+  {
+    "id": "9419514442-1796868855",
+    "titulo": "Zerostack Client SDK – the Unix-like library for building agents",
+    "resumen": "Comments",
+    "url": "https://crates.io/crates/zerostack-client-sdk",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "crates.io",
+    "fecha": "2026-12-09"
+  },
+  {
+    "id": "9830779032-1796868855",
+    "titulo": "Microsoft Patches 1,300 Flaws, Warns of Exchange Zero-Day",
+    "resumen": "Comments",
+    "url": "https://krebsonsecurity.com/2026/12/microsoft-patches-1300-flaws-warns-of-exchange-zero-day/",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "krebsonsecurity.com",
+    "fecha": "2026-12-09"
+  },
+  {
+    "id": "6292175829-1796868855",
+    "titulo": "Quantum attacks on ECC within the block times of most cryptocurrencies",
+    "resumen": "Comments",
+    "url": "https://arxiv.org/abs/2612.13694",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "arxiv.org",
+    "fecha": "2026-12-09"
+  },
+  {
+    "id": "7447566334-1796868855",
+    "titulo": "Russia-Linked Caspian Raven Hackers Target 36 Entities in Cyber Espionage Campaign",
+    "resumen": "Cybersecurity researchers have disclosed details of a cyber espionage campaign targeting energy, defense, government, and aviation organizations across Central Asia and the Caucasus. The activity,...",
+    "url": "https://thehackernews.com/2026/12/russia-linked-caspian-raven-hackers.html",
+    "categoria": "Ciberseguridad",
+    "origen": "autonomo",
+    "fuente": "thehackernews.com",
+    "fecha": "2026-12-09"
+  },
+  {
+    "id": "4961597828-1796868855",
+    "titulo": "26-Year-Old glibc Flaw Could Let Local Attackers Escalate Privileges on Ubuntu and Debian",
+    "resumen": "A flaw in the GNU C Library (glibc) that has existed since November 2000 could allow a local attacker to gain elevated privileges through setuid programs, the library's maintainers disclosed yester...",
+    "url": "https://thehackernews.com/2026/12/26-year-old-glibc-flaw-could-let-local.html",
+    "categoria": "Ciberseguridad",
+    "origen": "autonomo",
+    "fuente": "thehackernews.com",
+    "fecha": "2026-12-09"
+  },
+  {
+    "id": "5901543579-1796868855",
+    "titulo": "New TURNTAG Malware Alters Alarm and Safety Settings on Internet-Exposed Rockwell PLCs",
+    "resumen": "Cybersecurity researchers have disclosed details of the tenth Industrial Control Systems (ICS)-focused malware that has been used to target internet-exposed Rockwell Automation programmable logic c...",
+    "url": "https://thehackernews.com/2026/12/new-turntag-malware-alters-alarm-and.html",
+    "categoria": "Ciberseguridad",
+    "origen": "autonomo",
+    "fuente": "thehackernews.com",
+    "fecha": "2026-12-09"
+  },
+  {
+    "id": "3139640009-1796868855",
+    "titulo": "Researchers Chain Four gVisor Flaws to Escape Container Sandbox and Gain Host Root",
+    "resumen": "Four vulnerabilities in gVisor, the open-source sandbox created by Google to run untrusted code, let a malicious container image break out and run code as root on the host machine, researchers at t...",
+    "url": "https://thehackernews.com/2026/12/researchers-chain-four-gvisor-flaws-to.html",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "thehackernews.com",
+    "fecha": "2026-12-09"
+  },
+  {
+    "id": "5609896787-1796868855",
+    "titulo": "The Top 5 Predictions for AI Penetration Testing in 2027",
+    "resumen": "For most of the past decade, enterprises could treat penetration testing as an annual checkpoint because their infrastructure changed slowly enough for a once-a-year snapshot to stay roughly accura...",
+    "url": "https://thehackernews.com/2026/12/the-top-5-predictions-for-ai.html",
+    "categoria": "Ciberseguridad",
+    "origen": "autonomo",
+    "fuente": "thehackernews.com",
+    "fecha": "2026-12-09"
+  },
+  {
+    "id": "9606222395-1796868855",
+    "titulo": "Critical ASP.NET NemesIIS Flaw Draws Exploitation Attempts Just Hours After Disclosure",
+    "resumen": "A newly patched critical security flaw impacting classic ASP.NET is already witnessing active exploitation efforts in the wild, less than 24 hours of public disclosure. The vulnerability in questio...",
+    "url": "https://thehackernews.com/2026/12/critical-aspnet-nemesiis-flaw-draws.html",
+    "categoria": "Ciberseguridad",
+    "origen": "autonomo",
+    "fuente": "thehackernews.com",
+    "fecha": "2026-12-09"
+  },
+  {
+    "id": "427251365-1796868855",
+    "titulo": "Hackers Poison WordPress Plugin Notification Feeds to Plant Hidden Admin Accounts",
+    "resumen": "Cybersecurity researchers have disclosed details of a software supply chain attack targeting the ExtendThemes ecosystem by poisoning the notification feeds associated with eight WordPress plugins t...",
+    "url": "https://thehackernews.com/2026/12/hackers-poison-wordpress-plugin.html",
+    "categoria": "Ciberseguridad",
+    "origen": "autonomo",
+    "fuente": "thehackernews.com",
+    "fecha": "2026-12-09"
+  },
+  {
+    "id": "3139101617-1796868857",
+    "titulo": "7 CSS Features I Use For Writing Concise Code",
+    "resumen": "A few modern CSS rules — or at least modern ways of using existing ones — I have found that make my CSS cleaner and more concise in 2026 than previous approaches I’ve relied on in the past. 7 CSS F...",
+    "url": "https://css-tricks.com/7-css-features-for-concise-code/",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "css-tricks.com",
     "fecha": "2026-12-09"
   },
   {
@@ -457,6 +817,16 @@
     "categoria": "IA",
     "origen": "autonomo",
     "fuente": "twitter.com",
+    "fecha": "2026-12-08"
+  },
+  {
+    "id": "8039226893-1796868855",
+    "titulo": "Early Humans May Have Kept Souvenirs to Help Remember Their Lives",
+    "resumen": "Comments",
+    "url": "https://www.sci.news/archaeology/paleolithic-souvenirs-15229.html",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "sci.news",
     "fecha": "2026-12-08"
   },
   {
@@ -1797,6 +2167,16 @@
     "categoria": "Programación",
     "origen": "autonomo",
     "fuente": "github.com",
+    "fecha": "2026-12-05"
+  },
+  {
+    "id": "3286606297-1796868855",
+    "titulo": "Understanding the VP ≠ VNP Proof",
+    "resumen": "Comments",
+    "url": "https://www.daniellowengrub.com/blog/2026/11/29/vnp",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "daniellowengrub.com",
     "fecha": "2026-12-05"
   },
   {

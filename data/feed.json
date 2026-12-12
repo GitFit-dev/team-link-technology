@@ -1,5 +1,35 @@
 [
   {
+    "id": "2176376-1797051551",
+    "titulo": "How Diplomats See the World",
+    "resumen": "Comments",
+    "url": "https://asteriskmag.com/issues/15/how-diplomats-see-the-world",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "asteriskmag.com",
+    "fecha": "2026-12-12"
+  },
+  {
+    "id": "5687812765-1797051551",
+    "titulo": "Show HN: AI Era: an open timeline of artificial intelligence since 1700",
+    "resumen": "Comments",
+    "url": "https://eraofai.org/",
+    "categoria": "IA",
+    "origen": "autonomo",
+    "fuente": "eraofai.org",
+    "fecha": "2026-12-12"
+  },
+  {
+    "id": "4631325390-1797051551",
+    "titulo": "Raymond Roussel's 1914 novel anticipated the age of digital resurrection",
+    "resumen": "Comments",
+    "url": "https://blue-continuum.com/the-invention-of-immortality",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "blue-continuum.com",
+    "fecha": "2026-12-12"
+  },
+  {
     "id": "9866867418-1796965816",
     "titulo": "Pretraining Data Can Play a Large Role in Misalignment",
     "resumen": "Comments",
@@ -47,6 +77,346 @@
     "categoria": "Programación",
     "origen": "autonomo",
     "fuente": "seg6.space",
+    "fecha": "2026-12-11"
+  },
+  {
+    "id": "5306084704-1797051551",
+    "titulo": "GPT-6.3 Astra",
+    "resumen": "Comments",
+    "url": "https://openai.com/index/introducing-gpt-6-3-astra/",
+    "categoria": "IA",
+    "origen": "autonomo",
+    "fuente": "openai.com",
+    "fecha": "2026-12-11"
+  },
+  {
+    "id": "3987706757-1797051551",
+    "titulo": "Cosmopolitan v5.0",
+    "resumen": "Comments",
+    "url": "https://github.com/jart/cosmopolitan/releases/tag/5.0.0",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "github.com",
+    "fecha": "2026-12-11"
+  },
+  {
+    "id": "6318012814-1797051551",
+    "titulo": "Portable Markdown – A PDF Alternative",
+    "resumen": "Comments",
+    "url": "https://portablemarkdown.com",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "portablemarkdown.com",
+    "fecha": "2026-12-11"
+  },
+  {
+    "id": "7166075249-1797051551",
+    "titulo": "Detecting unreported random number generation in scientific papers",
+    "resumen": "Comments",
+    "url": "https://moreisdifferent.blog/p/detecting-random-number-generator",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "moreisdifferent.blog",
+    "fecha": "2026-12-11"
+  },
+  {
+    "id": "6340201997-1797051551",
+    "titulo": "Jank is being renamed to ClojureNative",
+    "resumen": "Comments",
+    "url": "https://jank-lang.org/blog/2026-12-11-clojurenative/",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "jank-lang.org",
+    "fecha": "2026-12-11"
+  },
+  {
+    "id": "9303271106-1797051551",
+    "titulo": "A kind thing more people should do",
+    "resumen": "Comments",
+    "url": "https://unturnedhovel.bearblog.dev/a-really-kind-thing-more-people-should-do/",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "unturnedhovel.bearblog.dev",
+    "fecha": "2026-12-11"
+  },
+  {
+    "id": "3950793389-1797051551",
+    "titulo": "TensorFlow Enters Maintenance Mode",
+    "resumen": "Comments",
+    "url": "https://developers.googleblog.com/whats-new-in-tensorflow-222/",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "developers.googleblog.com",
+    "fecha": "2026-12-11"
+  },
+  {
+    "id": "3762262604-1797051551",
+    "titulo": "GPT-6.3 Astra is 1 point behind Claude Fable 5.2 at ~4x lower cost per task",
+    "resumen": "Comments",
+    "url": "https://artificialanalysis.ai/articles/gpt-6-3-astra-new-number-two-intelligence",
+    "categoria": "IA",
+    "origen": "autonomo",
+    "fuente": "artificialanalysis.ai",
+    "fecha": "2026-12-11"
+  },
+  {
+    "id": "8990096990-1797051551",
+    "titulo": "A Statement from Cryptography Researchers",
+    "resumen": "Comments",
+    "url": "https://cryptography-letter.ai",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "cryptography-letter.ai",
+    "fecha": "2026-12-11"
+  },
+  {
+    "id": "2691899699-1797051551",
+    "titulo": "Crush v1.0",
+    "resumen": "Comments",
+    "url": "https://github.com/charmbracelet/crush/releases/tag/v1.0.0",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "github.com",
+    "fecha": "2026-12-11"
+  },
+  {
+    "id": "617713191-1797051551",
+    "titulo": "Evolution strategies at scale: LLM fine-tuning beyond reinforcement learning",
+    "resumen": "Comments",
+    "url": "https://arxiv.org/abs/2509.24372",
+    "categoria": "IA",
+    "origen": "autonomo",
+    "fuente": "arxiv.org",
+    "fecha": "2026-12-11"
+  },
+  {
+    "id": "3546559366-1797051551",
+    "titulo": "Radius",
+    "resumen": "Comments",
+    "url": "https://earendil.com/posts/radius/",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "earendil.com",
+    "fecha": "2026-12-11"
+  },
+  {
+    "id": "5057379882-1797051551",
+    "titulo": "MSNightmare, researcher who disclosed 14 Windows zero days, reportedly dead",
+    "resumen": "Comments",
+    "url": "https://blog.projectnightcrawler.dev/posts/2026-12-10-yes-he-is-indeed-gone-and-it-is-difficult-to-process/",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "blog.projectnightcrawler.dev",
+    "fecha": "2026-12-11"
+  },
+  {
+    "id": "2617324413-1797051551",
+    "titulo": "Ask HN: Technical books for learning AI?",
+    "resumen": "Comments",
+    "url": "https://news.ycombinator.com/item?id=50854831",
+    "categoria": "Cursos nuevos",
+    "origen": "autonomo",
+    "fuente": "news.ycombinator.com",
+    "fecha": "2026-12-11"
+  },
+  {
+    "id": "5227598363-1797051551",
+    "titulo": "Lean is cool, but have you heard of Dafny?",
+    "resumen": "Comments",
+    "url": "https://gavinray97.github.io/blog/lean-is-cool-but-have-you-heard-of-dafny",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "gavinray97.github.io",
+    "fecha": "2026-12-11"
+  },
+  {
+    "id": "2138656790-1797051551",
+    "titulo": "PostHog got attacked and what we're doing about it",
+    "resumen": "Comments",
+    "url": "https://posthog.com/blog/posthog-attack-dec-2026",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "posthog.com",
+    "fecha": "2026-12-11"
+  },
+  {
+    "id": "6591925554-1797051551",
+    "titulo": "Dario Amodei wants to destroy open LLMs through the TRACE Act?",
+    "resumen": "Comments",
+    "url": "https://impidev.substack.com/p/anthropic-ceo-dario-amodei-wants",
+    "categoria": "IA",
+    "origen": "autonomo",
+    "fuente": "impidev.substack.com",
+    "fecha": "2026-12-11"
+  },
+  {
+    "id": "862631789-1797051551",
+    "titulo": "RISC-V ISA Manuals Ratified as ISO/IEC 26791 International Standards",
+    "resumen": "Comments",
+    "url": "https://riscv.org/blog/riscv-isa-iso-iec-26791-international-standard/",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "riscv.org",
+    "fecha": "2026-12-11"
+  },
+  {
+    "id": "3809809673-1797051551",
+    "titulo": "Drones that land on live power lines and recharge from the magnetic field",
+    "resumen": "Comments",
+    "url": "https://blog.adafruit.com/2026/11/18/drones-that-land-on-live-power-lines-and-recharge-from-the-magnetic-field/",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "blog.adafruit.com",
+    "fecha": "2026-12-11"
+  },
+  {
+    "id": "9184081212-1797051551",
+    "titulo": "IBM banning communications about HashiCorp incident",
+    "resumen": "Comments",
+    "url": "https://twitter.com/GergelyOrosz/status/2131474363119800642",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "twitter.com",
+    "fecha": "2026-12-11"
+  },
+  {
+    "id": "3844218074-1797051551",
+    "titulo": "Claude suspected I was removing DRM from Kindle books I own and shut itself down",
+    "resumen": "Comments",
+    "url": "https://twitter.com/jcenters/status/2131159012800626885",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "twitter.com",
+    "fecha": "2026-12-11"
+  },
+  {
+    "id": "4286293618-1797051551",
+    "titulo": "Secret Squares: Why Do Quadratic Forms Rule Physics?",
+    "resumen": "Comments",
+    "url": "https://galileo-unbound.blog/2026/12/02/secret-squares-why-do-quadratic-forms-rule-physics/",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "galileo-unbound.blog",
+    "fecha": "2026-12-11"
+  },
+  {
+    "id": "6277786726-1797051551",
+    "titulo": "OpenFace – A permanent archive for open-source AI models",
+    "resumen": "Comments",
+    "url": "https://openface.co/",
+    "categoria": "IA",
+    "origen": "autonomo",
+    "fuente": "openface.co",
+    "fecha": "2026-12-11"
+  },
+  {
+    "id": "953897641-1797051551",
+    "titulo": "Hackers Exploit Critical Vite Flaw to Deploy Havoc via Shellcode Hidden in Battery Chemistry Data",
+    "resumen": "Threat actors have been observed exploiting a critical security flaw in Vite, a frontend build tool and development server, to deliver a Rust-based shellcode loader designed to deploy the Havoc com...",
+    "url": "https://thehackernews.com/2026/12/hackers-exploit-critical-vite-flaw-to.html",
+    "categoria": "Ciberseguridad",
+    "origen": "autonomo",
+    "fuente": "thehackernews.com",
+    "fecha": "2026-12-11"
+  },
+  {
+    "id": "9262402628-1797051551",
+    "titulo": "Hackers Begin Probing Microsoft IIS2Bleed Flaw as NemesIIS Attacks Hit Over 3,200 Servers",
+    "resumen": "Threat actors have been observed probing for a newly patched Microsoft HTTP.sys vulnerability called IIS2Bleed, according to Previdian. The threat intelligence firm said it detected activity target...",
+    "url": "https://thehackernews.com/2026/12/hackers-begin-probing-microsoft.html",
+    "categoria": "Ciberseguridad",
+    "origen": "autonomo",
+    "fuente": "thehackernews.com",
+    "fecha": "2026-12-11"
+  },
+  {
+    "id": "2372790071-1797051551",
+    "titulo": "Inside Pentera Apps: How an AI Agent Reasons Through an Attack",
+    "resumen": "Everything looked right. A television was listed at $599.99, the shopping cart showed the correct price, and checkout worked the way it should. But an AI agent testing the retail site challenged wh...",
+    "url": "https://thehackernews.com/2026/12/inside-pentera-apps-how-ai-agent.html",
+    "categoria": "IA",
+    "origen": "autonomo",
+    "fuente": "thehackernews.com",
+    "fecha": "2026-12-11"
+  },
+  {
+    "id": "6418591792-1797051551",
+    "titulo": "GitHub Confirms Enterprise Customer Data Exposure in Breach of About 4,300 Internal Repositories",
+    "resumen": "The May supply chain attack on GitHub exposed information that some of its enterprise customers had supplied to the company. The theft is now put at about 4,300 internal repositories, around 500 mo...",
+    "url": "https://thehackernews.com/2026/12/github-confirms-enterprise-customer.html",
+    "categoria": "Ciberseguridad",
+    "origen": "autonomo",
+    "fuente": "thehackernews.com",
+    "fecha": "2026-12-11"
+  },
+  {
+    "id": "3481853155-1797051551",
+    "titulo": "SharePoint 0-Day Exploited 2 Months Pre-Patch, NetScaler Hit With Firmware-Resistant Bootkit",
+    "resumen": "A security flaw impacting Microsoft SharePoint Server was exploited as a zero-day by a suspected China-nexus cyber espionage cluster dubbed Plume Castle (formerly UNC6851) two months before it was...",
+    "url": "https://thehackernews.com/2026/12/sharepoint-0-day-exploited-2-months-pre.html",
+    "categoria": "Ciberseguridad",
+    "origen": "autonomo",
+    "fuente": "thehackernews.com",
+    "fecha": "2026-12-11"
+  },
+  {
+    "id": "8034269724-1797051551",
+    "titulo": "GitLab Quietly Shipped Hidden Instructions for AI Agents, Pointing Them to a File It Controls",
+    "resumen": "GitLab has been hiding instructions for AI coding agents inside issue and task pages, known in the product as work items, since its 19.2 release cycle in July. The hidden block ships in the product...",
+    "url": "https://thehackernews.com/2026/12/gitlab-quietly-shipped-hidden.html",
+    "categoria": "IA",
+    "origen": "autonomo",
+    "fuente": "thehackernews.com",
+    "fecha": "2026-12-11"
+  },
+  {
+    "id": "2228537615-1797051551",
+    "titulo": "Thai Opposition Leader's iPhone Hacked With Spyware Built to Survive Reboots and iOS Updates",
+    "resumen": "The iPhone of Thai opposition leader Natthaphong Ruengpanyawut was hacked at least 5 times between February and June with spyware made by Paragon, the University of Toronto's Citizen Lab said in a...",
+    "url": "https://thehackernews.com/2026/12/thai-opposition-leaders-iphone-hacked.html",
+    "categoria": "IA",
+    "origen": "autonomo",
+    "fuente": "thehackernews.com",
+    "fecha": "2026-12-11"
+  },
+  {
+    "id": "1397346609-1797051551",
+    "titulo": "Citrix Patches Six Critical NetScaler Flaws That Could Allow RCE and Authentication Bypass",
+    "resumen": "Citrix has published security updates to address multiple security flaws in customer-managed NetScaler ADC, NetScaler Gateway, and NetScaler Console products. \"As part of our commitment to continuo...",
+    "url": "https://thehackernews.com/2026/12/citrix-patches-six-critical-netscaler.html",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "thehackernews.com",
+    "fecha": "2026-12-11"
+  },
+  {
+    "id": "6613740761-1797051551",
+    "titulo": "Hackers Use Malicious Chrome Extension to Hijack Bank Transfers and Hide Payment Fraud",
+    "resumen": "Attackers are using a malicious Chrome extension to take over online banking sessions and quietly reroute victims' money, the Milan-based fraud-prevention company Cleafy said this week. The kit, wh...",
+    "url": "https://thehackernews.com/2026/12/hackers-use-malicious-chrome-extension.html",
+    "categoria": "Ciberseguridad",
+    "origen": "autonomo",
+    "fuente": "thehackernews.com",
+    "fecha": "2026-12-11"
+  },
+  {
+    "id": "5458811689-1797051551",
+    "titulo": "Microsoft Issues Emergency Patch for Another Actively Exploited IIS RCE Vulnerability",
+    "resumen": "Microsoft has released an out-of-band security update for a critical vulnerability affecting Internet Information Services (IIS) that has been exploited in the wild. The vulnerability, CVE-2026-105...",
+    "url": "https://thehackernews.com/2026/12/microsoft-releases-emergency-patch-for.html",
+    "categoria": "Ciberseguridad",
+    "origen": "autonomo",
+    "fuente": "thehackernews.com",
+    "fecha": "2026-12-11"
+  },
+  {
+    "id": "7664604286-1797051552",
+    "titulo": "Styling and with CSS",
+    "resumen": "We style our images with CSS, obviously. But what about styling videos? Or audio? Declan Chidlow dives into the tricky terrain that is styling audio and video in CSS. Styling <audio> and <video> wi...",
+    "url": "https://css-tricks.com/styling-audio-video-css/",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "css-tricks.com",
     "fecha": "2026-12-11"
   },
   {
@@ -447,6 +817,16 @@
     "categoria": "Programación",
     "origen": "autonomo",
     "fuente": "css-tricks.com",
+    "fecha": "2026-12-10"
+  },
+  {
+    "id": "8723736258-1797051551",
+    "titulo": "Show HN: I built a retro game console for my kids",
+    "resumen": "Comments",
+    "url": "https://simedw.com/2026/12/10/skiva-retro-console/",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "simedw.com",
     "fecha": "2026-12-10"
   },
   {
@@ -1257,6 +1637,26 @@
     "categoria": "Programación",
     "origen": "autonomo",
     "fuente": "sci.news",
+    "fecha": "2026-12-08"
+  },
+  {
+    "id": "1530665437-1797051551",
+    "titulo": "France's first electronic instrument library to open in Saint-Denis",
+    "resumen": "Comments",
+    "url": "https://djmag.com/news/frances-first-electronic-instrument-library-open-saint-denis",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "djmag.com",
+    "fecha": "2026-12-08"
+  },
+  {
+    "id": "5110825206-1797051551",
+    "titulo": "Fiber Gateway – performance-first C++23 framework for gateways, reverse proxies",
+    "resumen": "Comments",
+    "url": "https://github.com/fiber-net-gateway/fiber-gateway-cpp",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "github.com",
     "fecha": "2026-12-08"
   },
   {
@@ -2077,6 +2477,16 @@
     "categoria": "Programación",
     "origen": "autonomo",
     "fuente": "theguardian.com",
+    "fecha": "2026-12-06"
+  },
+  {
+    "id": "7461802145-1797051551",
+    "titulo": "My bike was stolen. I tracked it down and got it back",
+    "resumen": "Comments",
+    "url": "https://duggan.ie/posts/my-bike-was-stolen-i-tracked-it-down-and-got-it-back",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "duggan.ie",
     "fecha": "2026-12-06"
   },
   {

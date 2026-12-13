@@ -1,5 +1,45 @@
 [
   {
+    "id": "4681790924-1797133706",
+    "titulo": "S-Transistors Reports 99.86% Pilot-Line Wafer Yield for Graphene Transistors",
+    "resumen": "Comments",
+    "url": "https://quantumcomputingreport.com/s-transistors-reports-99-86-pilot-line-wafer-yield-for-graphene-based-superconducting-transistors/",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "quantumcomputingreport.com",
+    "fecha": "2026-12-13"
+  },
+  {
+    "id": "9977459622-1797133706",
+    "titulo": "Installing PWA just became way easier",
+    "resumen": "Comments",
+    "url": "https://blogs.windows.com/msedgedev/2026/12/10/making-the-web-a-better-place-to-discover-and-install-apps/",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "blogs.windows.com",
+    "fecha": "2026-12-13"
+  },
+  {
+    "id": "840395867-1797133706",
+    "titulo": "Seagate has sold out all of next years HDD supply, raising prices to test demand",
+    "resumen": "Comments",
+    "url": "https://www.tomshardware.com/pc-components/hdds/seagate-has-sold-out-all-of-next-years-hdd-supply-keeps-raising-prices-to-test-demand-and-still-hasnt-hit-a-price-ceiling-margins-surge-from-20-percent-to-60-percent-amid-14-quarter-shortage",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "tomshardware.com",
+    "fecha": "2026-12-13"
+  },
+  {
+    "id": "2516175439-1797133706",
+    "titulo": "Where does P-256 live in a passport?",
+    "resumen": "Comments",
+    "url": "https://unmitigatedrisk.com/2026/12/where-does-p-256-live-in-a-passport/",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "unmitigatedrisk.com",
+    "fecha": "2026-12-13"
+  },
+  {
     "id": "2176376-1797051551",
     "titulo": "How Diplomats See the World",
     "resumen": "Comments",
@@ -27,6 +67,236 @@
     "categoria": "Programación",
     "origen": "autonomo",
     "fuente": "blue-continuum.com",
+    "fecha": "2026-12-12"
+  },
+  {
+    "id": "1066581540-1797133706",
+    "titulo": "I found re-used images in Alzheimer's papers",
+    "resumen": "Comments",
+    "url": "https://science.caseyhandmer.com/alzheimers/",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "science.caseyhandmer.com",
+    "fecha": "2026-12-12"
+  },
+  {
+    "id": "777292632-1797133706",
+    "titulo": "OpenAI's proof of the Extended Riemann Hypothesis passes lean checks",
+    "resumen": "Comments",
+    "url": "https://math.mit.edu/~drew/erh/",
+    "categoria": "IA",
+    "origen": "autonomo",
+    "fuente": "math.mit.edu",
+    "fecha": "2026-12-12"
+  },
+  {
+    "id": "5108992345-1797133706",
+    "titulo": "The abc conjecture [pdf]",
+    "resumen": "Comments",
+    "url": "https://github.com/openai/math/blob/main/preprints/The-abc-conjecture-December-11-2026/paper.pdf",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "github.com",
+    "fecha": "2026-12-12"
+  },
+  {
+    "id": "1465729207-1797133706",
+    "titulo": "TableTop-Beamer: Atmospheric projection mapping for tabletop board games",
+    "resumen": "Comments",
+    "url": "https://github.com/McFredward/TableTop-Beamer",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "github.com",
+    "fecha": "2026-12-12"
+  },
+  {
+    "id": "5212362550-1797133706",
+    "titulo": "Zinc: An OCaml Bytecode CPU on FPGA",
+    "resumen": "Comments",
+    "url": "https://www.tunbury.org/2026/12/02/zinc-fpga/",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "tunbury.org",
+    "fecha": "2026-12-12"
+  },
+  {
+    "id": "4862450694-1797133706",
+    "titulo": "Cat Petting Simulator",
+    "resumen": "Comments",
+    "url": "https://pet-the-cat.pages.dev/",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "pet-the-cat.pages.dev",
+    "fecha": "2026-12-12"
+  },
+  {
+    "id": "1437998800-1797133706",
+    "titulo": "MediaTek AP driver: WPA2/WPA3 auth bypass, SAE key recovery, pre-auth DoS, more",
+    "resumen": "Comments",
+    "url": "https://www.openwall.com/lists/oss-security/2026/12/12/5",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "openwall.com",
+    "fecha": "2026-12-12"
+  },
+  {
+    "id": "9614781630-1797133706",
+    "titulo": "Acorn Computers co-founder Chris Curry dies aged 80",
+    "resumen": "Comments",
+    "url": "https://www.bbc.co.uk/news/articles/cw62p1pevy79o",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "bbc.co.uk",
+    "fecha": "2026-12-12"
+  },
+  {
+    "id": "9629301144-1797133706",
+    "titulo": "Critical security update in Home Assistant 2026.12.2",
+    "resumen": "Comments",
+    "url": "https://www.home-assistant.io/blog/2026/12/11/critical-security-update-in-home-assistant-2026-12-2/",
+    "categoria": "Ciberseguridad",
+    "origen": "autonomo",
+    "fuente": "home-assistant.io",
+    "fecha": "2026-12-12"
+  },
+  {
+    "id": "2058535720-1797133706",
+    "titulo": "BMDS – Bare Metal Do Stuff",
+    "resumen": "Comments",
+    "url": "https://github.com/jthwho/bmds",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "github.com",
+    "fecha": "2026-12-12"
+  },
+  {
+    "id": "4215425480-1797133706",
+    "titulo": "Ask HN: What are your favorite niche books?",
+    "resumen": "Comments",
+    "url": "https://news.ycombinator.com/item?id=50865757",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "news.ycombinator.com",
+    "fecha": "2026-12-12"
+  },
+  {
+    "id": "8163125108-1797133706",
+    "titulo": "Algebraic Independence of Odd Zeta Values [pdf]",
+    "resumen": "Comments",
+    "url": "https://github.com/openai/math/blob/main/preprints/Algebraic-independence-of-odd-zeta-values-December-11-2026/paper.pdf",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "github.com",
+    "fecha": "2026-12-12"
+  },
+  {
+    "id": "5273685844-1797133706",
+    "titulo": "Debian Linux on 2020 iPad Pro with A12Z SoC",
+    "resumen": "Comments",
+    "url": "https://github.com/Pauli1Go/a12z-linux",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "github.com",
+    "fecha": "2026-12-12"
+  },
+  {
+    "id": "4987313279-1797133706",
+    "titulo": "Show HN: Fixing IKEA's locked air monitor by writing to its sensor's I²C bus",
+    "resumen": "Comments",
+    "url": "https://github.com/tuct/alpstuga-esphome",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "github.com",
+    "fecha": "2026-12-12"
+  },
+  {
+    "id": "4014707515-1797133706",
+    "titulo": "Show HN: No Slop UI",
+    "resumen": "Comments",
+    "url": "https://no-slop-ui.dev/",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "no-slop-ui.dev",
+    "fecha": "2026-12-12"
+  },
+  {
+    "id": "3317434978-1797133706",
+    "titulo": "The Making of a Market Maker (2025)",
+    "resumen": "Comments",
+    "url": "https://colossus.com/article/thomas-peterffy-market-maker/",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "colossus.com",
+    "fecha": "2026-12-12"
+  },
+  {
+    "id": "5353558370-1797133706",
+    "titulo": "Ptolemy – A 3D-accelerated Mac OS 9 and X emulator for Apple Silicon",
+    "resumen": "Comments",
+    "url": "https://github.com/dadanobel/ptolemy",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "github.com",
+    "fecha": "2026-12-12"
+  },
+  {
+    "id": "914718434-1797133706",
+    "titulo": "Show HN: Turning an old iPad into an always-on wall dashboard",
+    "resumen": "Comments",
+    "url": "https://hzqtc.github.io/2026/11/turn-an-old-ipad-into-a-wall-dashboard-with-glance.html",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "hzqtc.github.io",
+    "fecha": "2026-12-12"
+  },
+  {
+    "id": "7592577096-1797133706",
+    "titulo": "Where we live, and where we don't",
+    "resumen": "Comments",
+    "url": "https://wherewelive.bogachev.fr/",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "wherewelive.bogachev.fr",
+    "fecha": "2026-12-12"
+  },
+  {
+    "id": "8834635383-1797133707",
+    "titulo": "Ledger Urges Affected Users to Move Funds as Signing Flaw Risks Private Keys in 8 Crypto Apps",
+    "resumen": "A flaw in Ledger devices can allow an attacker to derive a private key once that key has signed enough transactions, the hardware wallet maker said yesterday. It affects Taproot accounts that sent...",
+    "url": "https://thehackernews.com/2026/12/ledger-urges-affected-users-to-move.html",
+    "categoria": "Ciberseguridad",
+    "origen": "autonomo",
+    "fuente": "thehackernews.com",
+    "fecha": "2026-12-12"
+  },
+  {
+    "id": "3837532817-1797133707",
+    "titulo": "HashiCorp Confirms HCP Terraform Breach Impacted Customers as Service Remains Offline",
+    "resumen": "A breach of HashiCorp's HCP Terraform service affected some customers, the IBM-owned company said yesterday. It called them a \"small subset\" and said it has told them directly. HCP Terraform is the...",
+    "url": "https://thehackernews.com/2026/12/hashicorp-confirms-hcp-terraform-breach.html",
+    "categoria": "Ciberseguridad",
+    "origen": "autonomo",
+    "fuente": "thehackernews.com",
+    "fecha": "2026-12-12"
+  },
+  {
+    "id": "928704052-1797133707",
+    "titulo": "NemesIIS Hackers Use ARTEX AI to Hunt for ASP.NET Keys That Could Preserve Post-Patch Access",
+    "resumen": "Attackers using the ARTEX AI framework searched for machine keys, database credentials, and other secrets on servers they had broken into via the NemesIIS flaw in classic ASP.NET, Microsoft said on...",
+    "url": "https://thehackernews.com/2026/12/nemesiis-hackers-use-artex-ai-to-hunt.html",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "thehackernews.com",
+    "fecha": "2026-12-12"
+  },
+  {
+    "id": "2985010246-1797133707",
+    "titulo": "Microsoft Details ShadowWraith Windows Backdoor That Compiles and Runs C# in Memory",
+    "resumen": "Attackers suspected of belonging to Russia's Turla espionage group are using a Windows backdoor called ShadowWraith that compiles and runs C# source code sent by its operators in memory on an infec...",
+    "url": "https://thehackernews.com/2026/12/microsoft-details-shadowwraith-windows.html",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "thehackernews.com",
     "fecha": "2026-12-12"
   },
   {
@@ -417,6 +687,16 @@
     "categoria": "Programación",
     "origen": "autonomo",
     "fuente": "css-tricks.com",
+    "fecha": "2026-12-11"
+  },
+  {
+    "id": "6313584061-1797133706",
+    "titulo": "Stop the STOP CSAM Act",
+    "resumen": "Comments",
+    "url": "https://blog.cryptographyengineering.com/2026/12/11/stop-the-stop-csam-act/",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "blog.cryptographyengineering.com",
     "fecha": "2026-12-11"
   },
   {
@@ -827,6 +1107,16 @@
     "categoria": "Programación",
     "origen": "autonomo",
     "fuente": "simedw.com",
+    "fecha": "2026-12-10"
+  },
+  {
+    "id": "6261730219-1797133706",
+    "titulo": "A Brain Tumor Patient's Journey",
+    "resumen": "Comments",
+    "url": "https://www.denizcemonduygu.com/2026/12/a-brain-tumor-patients-journey/",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "denizcemonduygu.com",
     "fecha": "2026-12-10"
   },
   {
@@ -1267,6 +1557,26 @@
     "categoria": "Programación",
     "origen": "autonomo",
     "fuente": "growmesh.io",
+    "fecha": "2026-12-09"
+  },
+  {
+    "id": "7951565371-1797133706",
+    "titulo": "Teaching distributed SQLite to agree on what time it is",
+    "resumen": "Comments",
+    "url": "https://philipotoole.com/teaching-distributed-sqlite-to-agree-on-what-time-it-is/",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "philipotoole.com",
+    "fecha": "2026-12-09"
+  },
+  {
+    "id": "3056049123-1797133706",
+    "titulo": "Play accordion on your laptop keyboard",
+    "resumen": "Comments",
+    "url": "https://tylerwhughes.com/accordion/",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "tylerwhughes.com",
     "fecha": "2026-12-09"
   },
   {
@@ -2037,6 +2347,26 @@
     "categoria": "Programación",
     "origen": "autonomo",
     "fuente": "twitter.com",
+    "fecha": "2026-12-07"
+  },
+  {
+    "id": "6580414089-1797133706",
+    "titulo": "Building a 3″ 1S Toothpick FPV Drone",
+    "resumen": "Comments",
+    "url": "https://www.jakobmaier.at/posts/3-inch-toothpick-drone/",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "jakobmaier.at",
+    "fecha": "2026-12-07"
+  },
+  {
+    "id": "7934236855-1797133706",
+    "titulo": "The Beauty of Curtis's Botanical Magazine",
+    "resumen": "Comments",
+    "url": "https://blog.alexbeals.com/posts/curtis-botanical",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "blog.alexbeals.com",
     "fecha": "2026-12-07"
   },
   {

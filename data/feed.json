@@ -1,5 +1,85 @@
 [
   {
+    "id": "2000852762-1797217623",
+    "titulo": "CVE-2026-146431: Dropbear SSH Timing Leak Allows Extraction of Ecdsa Private Key",
+    "resumen": "Comments",
+    "url": "https://nvd.nist.gov/vuln/detail/cve-2026-146431",
+    "categoria": "Ciberseguridad",
+    "origen": "autonomo",
+    "fuente": "nvd.nist.gov",
+    "fecha": "2026-12-14"
+  },
+  {
+    "id": "6118331346-1797217623",
+    "titulo": "Photographic VR at 30 FPS on a 90 MHz Pentium in 1994",
+    "resumen": "Comments",
+    "url": "https://colo.to/vtv.html",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "colo.to",
+    "fecha": "2026-12-14"
+  },
+  {
+    "id": "4183284211-1797217623",
+    "titulo": "At 17, Hannah Cairo Solved a Major Math Mystery (2025)",
+    "resumen": "Comments",
+    "url": "https://www.quantamagazine.org/at-17-hannah-cairo-solved-a-major-math-mystery-20250801/",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "quantamagazine.org",
+    "fecha": "2026-12-14"
+  },
+  {
+    "id": "5933291198-1797217623",
+    "titulo": "MIT CADR Lisp Machine Emulator in the Browser",
+    "resumen": "Comments",
+    "url": "https://stass.github.io/webcadr/",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "stass.github.io",
+    "fecha": "2026-12-14"
+  },
+  {
+    "id": "3993069188-1797217623",
+    "titulo": "Be sure to clean up your SPF records when moving hosts",
+    "resumen": "Comments",
+    "url": "https://darrelherbst.com/post/be-sure-to-clean-up-your-spf-records-when-moving-hosts/",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "darrelherbst.com",
+    "fecha": "2026-12-14"
+  },
+  {
+    "id": "8217407280-1797217623",
+    "titulo": "Blood: A memory-safe systems language",
+    "resumen": "Comments",
+    "url": "https://blood-lang.org/",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "blood-lang.org",
+    "fecha": "2026-12-14"
+  },
+  {
+    "id": "5766537255-1797217623",
+    "titulo": "Young viewers are rapidly losing interest in AI-made content",
+    "resumen": "Comments",
+    "url": "https://kidscreen.com/2026/05/04/report-young-viewers-are-rapidly-losing-interest-in-ai-made-content/",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "kidscreen.com",
+    "fecha": "2026-12-14"
+  },
+  {
+    "id": "8636595310-1797217623",
+    "titulo": "Show HN: A robot that physically operate an iPhone",
+    "resumen": "Comments",
+    "url": "https://github.com/physiclaw/PhysiClaw",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "github.com",
+    "fecha": "2026-12-14"
+  },
+  {
     "id": "4681790924-1797133706",
     "titulo": "S-Transistors Reports 99.86% Pilot-Line Wafer Yield for Graphene Transistors",
     "resumen": "Comments",
@@ -37,6 +117,186 @@
     "categoria": "Programación",
     "origen": "autonomo",
     "fuente": "unmitigatedrisk.com",
+    "fecha": "2026-12-13"
+  },
+  {
+    "id": "4840626839-1797217623",
+    "titulo": "I’m Leaving Canonical and planning to support open source software in Namibia",
+    "resumen": "Comments",
+    "url": "https://vurt.org/articles/leaving-canonical/",
+    "categoria": "IA",
+    "origen": "autonomo",
+    "fuente": "vurt.org",
+    "fecha": "2026-12-13"
+  },
+  {
+    "id": "7249800015-1797217623",
+    "titulo": "Linux for M4 Macs with Vulkan 1.4; M5 Launch Imminent; Gravity Linux Release",
+    "resumen": "Comments",
+    "url": "https://gravitylinux.org/blog/m4-release/",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "gravitylinux.org",
+    "fecha": "2026-12-13"
+  },
+  {
+    "id": "8206368480-1797217623",
+    "titulo": "Ask HN: What are you working on? (December 2026)",
+    "resumen": "Comments",
+    "url": "https://news.ycombinator.com/item?id=50880426",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "news.ycombinator.com",
+    "fecha": "2026-12-13"
+  },
+  {
+    "id": "464443638-1797217623",
+    "titulo": "Native macOS on OnePlus Pad 2 Pro",
+    "resumen": "Comments",
+    "url": "https://github.com/yzddmr6/onepluspad-2pro-macos/blob/main/README.en.md",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "github.com",
+    "fecha": "2026-12-13"
+  },
+  {
+    "id": "9832371722-1797217623",
+    "titulo": "First steps on a new server",
+    "resumen": "Comments",
+    "url": "https://david.alvarezrosa.com/posts/first-steps-on-a-new-server/",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "david.alvarezrosa.com",
+    "fecha": "2026-12-13"
+  },
+  {
+    "id": "8033951325-1797217623",
+    "titulo": "A guide through civil court for people who show up alone",
+    "resumen": "Comments",
+    "url": "https://free.law/justice-initiatives/litigant-portal/",
+    "categoria": "Tips",
+    "origen": "autonomo",
+    "fuente": "free.law",
+    "fecha": "2026-12-13"
+  },
+  {
+    "id": "9766162168-1797217623",
+    "titulo": "Google Fi adds Verizon as a second 5G network",
+    "resumen": "Comments",
+    "url": "https://blog.google/products-and-platforms/products/google-fi-wireless/super-network/",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "blog.google",
+    "fecha": "2026-12-13"
+  },
+  {
+    "id": "1443403996-1797217623",
+    "titulo": "Ask HN: Best podcasts of 2026?",
+    "resumen": "Comments",
+    "url": "https://news.ycombinator.com/item?id=50876124",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "news.ycombinator.com",
+    "fecha": "2026-12-13"
+  },
+  {
+    "id": "5482056624-1797217623",
+    "titulo": "I turned my hometown into a 144 km² open world by talking to an old Echo Dot",
+    "resumen": "Comments",
+    "url": "https://quesma.com/blog/i-talked-my-hometown-into-a-3d-game-with-an-old-echo-dot/",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "quesma.com",
+    "fecha": "2026-12-13"
+  },
+  {
+    "id": "5354390033-1797217623",
+    "titulo": "Bild AI (YC W25) Is a Founding Product Engineer",
+    "resumen": "Comments",
+    "url": "https://jobs.ashbyhq.com/bild-ai/f147abf8-7548-46e4-bf0f-5873fdf16036",
+    "categoria": "IA",
+    "origen": "autonomo",
+    "fuente": "jobs.ashbyhq.com",
+    "fecha": "2026-12-13"
+  },
+  {
+    "id": "2690412668-1797217623",
+    "titulo": "Ask HN: What are you optimistic about?",
+    "resumen": "Comments",
+    "url": "https://news.ycombinator.com/item?id=50872798",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "news.ycombinator.com",
+    "fecha": "2026-12-13"
+  },
+  {
+    "id": "1111734488-1797217623",
+    "titulo": "AI is writing the equivalent of the public internet every 15 days",
+    "resumen": "Comments",
+    "url": "https://www.sid.ai/research/llm-output-vs-human-text",
+    "categoria": "IA",
+    "origen": "autonomo",
+    "fuente": "sid.ai",
+    "fecha": "2026-12-13"
+  },
+  {
+    "id": "7282936802-1797217623",
+    "titulo": "Deterministic BitTorrent Infohashes for Open-Weight Models",
+    "resumen": "Comments",
+    "url": "https://github.com/pirateface/pirateface_cli/blob/main/docs/PACKING_SPEC.md",
+    "categoria": "IA",
+    "origen": "autonomo",
+    "fuente": "github.com",
+    "fecha": "2026-12-13"
+  },
+  {
+    "id": "3701944421-1797217623",
+    "titulo": "Rust Needs to Decentralize",
+    "resumen": "Comments",
+    "url": "https://jyn.dev/rust-needs-to-decentralize/",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "jyn.dev",
+    "fecha": "2026-12-13"
+  },
+  {
+    "id": "3813884270-1797217623",
+    "titulo": "Consider the Lobster (2004) [pdf]",
+    "resumen": "Comments",
+    "url": "https://www.columbia.edu/~col8/lobsterarticle.pdf",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "columbia.edu",
+    "fecha": "2026-12-13"
+  },
+  {
+    "id": "5336612323-1797217623",
+    "titulo": "Opus and Sonnet keep breaking written rules in skills",
+    "resumen": "Comments",
+    "url": "https://ajaychavda.com/blog/turn-off-superpowers-frontier-models",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "ajaychavda.com",
+    "fecha": "2026-12-13"
+  },
+  {
+    "id": "4987432743-1797217623",
+    "titulo": "Engineered fabric cools skin by up to 12°C in extreme heat",
+    "resumen": "Comments",
+    "url": "https://www.kaust.edu.sa/en/news/engineered-fabric-cools-skin-by-up-to-12-degrees-celsius-in-extreme-heat",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "kaust.edu.sa",
+    "fecha": "2026-12-13"
+  },
+  {
+    "id": "8095292976-1797217624",
+    "titulo": "China-Linked Hackers Use Nepal-Tibet Flood Lures in Sliver Phishing Campaign Targeting Over 200",
+    "resumen": "A China-nexus threat actor has been observed leveraging lures related to the August 2026 Nepal-Tibet floods to target Tibetan organizations with an aim to deliver the Sliver implant. The targeted s...",
+    "url": "https://thehackernews.com/2026/12/china-linked-hackers-use-nepal-tibet.html",
+    "categoria": "Ciberseguridad",
+    "origen": "autonomo",
+    "fuente": "thehackernews.com",
     "fecha": "2026-12-13"
   },
   {
@@ -297,6 +557,26 @@
     "categoria": "Programación",
     "origen": "autonomo",
     "fuente": "thehackernews.com",
+    "fecha": "2026-12-12"
+  },
+  {
+    "id": "1179258697-1797217623",
+    "titulo": "AI agent cracks HDMI's HDCP 2.x encryption with keys from 303 monitors",
+    "resumen": "Comments",
+    "url": "https://mlq.ai/news/ai-agent-cracks-hdcp-2x-hdmi-encryption-using-private-keys-from-303-monitor-models/",
+    "categoria": "IA",
+    "origen": "autonomo",
+    "fuente": "mlq.ai",
+    "fecha": "2026-12-12"
+  },
+  {
+    "id": "3071712249-1797217623",
+    "titulo": "Serial Diners Official Rules",
+    "resumen": "Comments",
+    "url": "https://probability.ca/diners/rules.html",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "probability.ca",
     "fecha": "2026-12-12"
   },
   {
@@ -697,6 +977,26 @@
     "categoria": "Programación",
     "origen": "autonomo",
     "fuente": "blog.cryptographyengineering.com",
+    "fecha": "2026-12-11"
+  },
+  {
+    "id": "8899374807-1797217623",
+    "titulo": "Ancient DNA shows no sign of modern dog breeds until the Middle Ages",
+    "resumen": "Comments",
+    "url": "https://arstechnica.com/science/2026/12/europes-dog-breeds-can-be-traced-back-to-the-middle-ages/",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "arstechnica.com",
+    "fecha": "2026-12-11"
+  },
+  {
+    "id": "2687378407-1797217623",
+    "titulo": "Reprogramming Kernels for Rubin",
+    "resumen": "Comments",
+    "url": "https://modal.com/blog/reprogramming-rubin",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "modal.com",
     "fecha": "2026-12-11"
   },
   {
@@ -1117,6 +1417,16 @@
     "categoria": "Programación",
     "origen": "autonomo",
     "fuente": "denizcemonduygu.com",
+    "fecha": "2026-12-10"
+  },
+  {
+    "id": "3721287332-1797217623",
+    "titulo": "The SØPHIA Android app can spot undercover cop cars using WiFi and Bluetooth",
+    "resumen": "Comments",
+    "url": "https://www.thedrive.com/news/your-phone-can-spot-undercover-cop-cars-for-you-using-wifi-and-bluetooth",
+    "categoria": "IA",
+    "origen": "autonomo",
+    "fuente": "thedrive.com",
     "fecha": "2026-12-10"
   },
   {

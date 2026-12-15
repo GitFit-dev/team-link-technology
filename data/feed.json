@@ -1,5 +1,85 @@
 [
   {
+    "id": "396838703-1797326584",
+    "titulo": "GPT-6.3 Astra is a beast at video creation and 3D modeling",
+    "resumen": "Comments",
+    "url": "https://simonwillison.net/2026/Dec/13/astra-is-a-beast/",
+    "categoria": "IA",
+    "origen": "autonomo",
+    "fuente": "simonwillison.net",
+    "fecha": "2026-12-15"
+  },
+  {
+    "id": "7392889132-1797326584",
+    "titulo": "Beal's Conjecture Solved [pdf]",
+    "resumen": "Comments",
+    "url": "https://github.com/openai/math/blob/main/preprints/Beals-conjecture-and-primes-of-order-three-December-14-2026/paper.pdf",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "github.com",
+    "fecha": "2026-12-15"
+  },
+  {
+    "id": "8530466014-1797326584",
+    "titulo": "Kill Your Darlings: Your Network Edge Needs to Go",
+    "resumen": "Comments",
+    "url": "https://taggart-tech.com/edge/",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "taggart-tech.com",
+    "fecha": "2026-12-15"
+  },
+  {
+    "id": "407590741-1797326584",
+    "titulo": "Why Scientists Can't Recreate the Sound of Stradivarius Violins",
+    "resumen": "Comments",
+    "url": "https://www.openculture.com/2026/12/why-scientists-cant-recreate-the-sound-of-stradivarius-violins-the-mystery-of-their-inimitable-sound.html",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "openculture.com",
+    "fecha": "2026-12-15"
+  },
+  {
+    "id": "5215414059-1797326584",
+    "titulo": "Haiku Activity and Contract Report, November 2026",
+    "resumen": "Comments",
+    "url": "https://www.haiku-os.org/blog/waddlesplash/2026-12-14-haiku_activity_contract_report_november_2026",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "haiku-os.org",
+    "fecha": "2026-12-15"
+  },
+  {
+    "id": "1249609782-1797326584",
+    "titulo": "Verification of the Alpöge–Anonymous–Claude Lean Proofs",
+    "resumen": "Comments",
+    "url": "https://math.mit.edu/~drew/alpoge-anon-claude/index.html",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "math.mit.edu",
+    "fecha": "2026-12-15"
+  },
+  {
+    "id": "6073420348-1797326584",
+    "titulo": "Brazil's Nubank will provide an MCP server for AI agents",
+    "resumen": "Comments",
+    "url": "https://nu-mcp.nubank.com.br/?lang=en",
+    "categoria": "IA",
+    "origen": "autonomo",
+    "fuente": "nu-mcp.nubank.com.br",
+    "fecha": "2026-12-15"
+  },
+  {
+    "id": "4028813760-1797326584",
+    "titulo": "Programmable Flow Protection: Filtering custom UDP traffic with verified C",
+    "resumen": "Comments",
+    "url": "https://blog.cloudflare.com/programmable-flow-protection-ga/",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "blog.cloudflare.com",
+    "fecha": "2026-12-15"
+  },
+  {
     "id": "2000852762-1797217623",
     "titulo": "CVE-2026-146431: Dropbear SSH Timing Leak Allows Extraction of Ecdsa Private Key",
     "resumen": "Comments",
@@ -77,6 +157,296 @@
     "categoria": "Programación",
     "origen": "autonomo",
     "fuente": "github.com",
+    "fecha": "2026-12-14"
+  },
+  {
+    "id": "2385704518-1797326584",
+    "titulo": "Skydive",
+    "resumen": "Comments",
+    "url": "https://openai.com/index/meet-skydive/",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "openai.com",
+    "fecha": "2026-12-14"
+  },
+  {
+    "id": "3753575670-1797326584",
+    "titulo": "DeepSeek-v4.1-Flash-1214",
+    "resumen": "Comments",
+    "url": "https://api-docs.deepseek.com/zh-cn/updates/",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "api-docs.deepseek.com",
+    "fecha": "2026-12-14"
+  },
+  {
+    "id": "522933154-1797326584",
+    "titulo": "Technical Review at Oxide",
+    "resumen": "Comments",
+    "url": "https://rfd.shared.oxide.computer/rfd/0801",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "rfd.shared.oxide.computer",
+    "fecha": "2026-12-14"
+  },
+  {
+    "id": "272767257-1797326584",
+    "titulo": "MacBooks can feel what you type: read keystrokes from the built-in motion sensor",
+    "resumen": "Comments",
+    "url": "https://github.com/ds-kimi/keytremor",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "github.com",
+    "fecha": "2026-12-14"
+  },
+  {
+    "id": "3755709464-1797326584",
+    "titulo": "Unauthorized access to the information system of France's Ministry of Finance",
+    "resumen": "Comments",
+    "url": "https://presse.economie.gouv.fr/acces-illegitime-au-systeme-dinformation-de-la-direction-generale-du-tresor/",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "presse.economie.gouv.fr",
+    "fecha": "2026-12-14"
+  },
+  {
+    "id": "775294268-1797326584",
+    "titulo": "Gemini Agent",
+    "resumen": "Comments",
+    "url": "https://gemini.google/overview/agent/",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "gemini.google",
+    "fecha": "2026-12-14"
+  },
+  {
+    "id": "8551013657-1797326584",
+    "titulo": "No home",
+    "resumen": "Comments",
+    "url": "https://ethanmarcotte.com/wrote/no-home/",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "ethanmarcotte.com",
+    "fecha": "2026-12-14"
+  },
+  {
+    "id": "1368703577-1797326584",
+    "titulo": "HashiCorp HCP Terraform is still down after the weekend",
+    "resumen": "Comments",
+    "url": "https://status.hashicorp.com",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "status.hashicorp.com",
+    "fecha": "2026-12-14"
+  },
+  {
+    "id": "8474705142-1797326584",
+    "titulo": "I got hacked and now treat local security with more care",
+    "resumen": "Comments",
+    "url": "https://mrlokans.work/posts/towards-a-more-secure-local-environment/",
+    "categoria": "Ciberseguridad",
+    "origen": "autonomo",
+    "fuente": "mrlokans.work",
+    "fecha": "2026-12-14"
+  },
+  {
+    "id": "7974863479-1797326584",
+    "titulo": "I cut GTA Online loading times by 70% (2021)",
+    "resumen": "Comments",
+    "url": "https://nee.lv/2021/02/28/How-I-cut-GTA-Online-loading-times-by-70/",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "nee.lv",
+    "fecha": "2026-12-14"
+  },
+  {
+    "id": "9483750705-1797326584",
+    "titulo": "Permission received from Arm to keep running this site",
+    "resumen": "Comments",
+    "url": "https://arm.jonpalmisc.com/?date=20261214",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "arm.jonpalmisc.com",
+    "fecha": "2026-12-14"
+  },
+  {
+    "id": "1706861016-1797326584",
+    "titulo": "Wait till AI turns its attention to papers in the humanities and social sciences",
+    "resumen": "Comments",
+    "url": "https://twitter.com/paulg/status/2132515722815316160",
+    "categoria": "IA",
+    "origen": "autonomo",
+    "fuente": "twitter.com",
+    "fecha": "2026-12-14"
+  },
+  {
+    "id": "8735823680-1797326584",
+    "titulo": "US cybersecurity firm Kryptos Logic provided code which powered Predator spyware",
+    "resumen": "Comments",
+    "url": "https://www.lighthousereports.com/investigation/hidden-exploits/",
+    "categoria": "Ciberseguridad",
+    "origen": "autonomo",
+    "fuente": "lighthousereports.com",
+    "fecha": "2026-12-14"
+  },
+  {
+    "id": "5673814203-1797326584",
+    "titulo": "Service Degradation on Microsoft 365",
+    "resumen": "Comments",
+    "url": "https://status.cloud.microsoft/#2026-12-14",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "status.cloud.microsoft",
+    "fecha": "2026-12-14"
+  },
+  {
+    "id": "6052628763-1797326584",
+    "titulo": "LLM Memory Calculator",
+    "resumen": "Comments",
+    "url": "https://sebastianraschka.com/llm-architecture-gallery/memory-calculator/",
+    "categoria": "IA",
+    "origen": "autonomo",
+    "fuente": "sebastianraschka.com",
+    "fecha": "2026-12-14"
+  },
+  {
+    "id": "4215710241-1797326584",
+    "titulo": "NIH director says \"Havana syndrome\" research was manipulated, unethical",
+    "resumen": "Comments",
+    "url": "https://arstechnica.com/health/2026/12/nih-director-says-havana-syndrome-research-was-manipulated-unethical/",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "arstechnica.com",
+    "fecha": "2026-12-14"
+  },
+  {
+    "id": "7223299007-1797326584",
+    "titulo": "Simulating iOS and Android",
+    "resumen": "Comments",
+    "url": "https://peachsim.com/why",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "peachsim.com",
+    "fecha": "2026-12-14"
+  },
+  {
+    "id": "830853196-1797326585",
+    "titulo": "Microsoft 365 Flaw Let Attackers Spoof Over 100 Brands and Bypass Email Authentication",
+    "resumen": "Attackers impersonated over 100 trusted brands, including GitHub, Cisco, Accenture, Hilton, American Airlines, and UBS, in a months-long malicious campaign that abused Microsoft 365 to bypass email...",
+    "url": "https://thehackernews.com/2026/12/microsoft-365-flaw-let-attackers-spoof.html",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "thehackernews.com",
+    "fecha": "2026-12-14"
+  },
+  {
+    "id": "6530887142-1797326585",
+    "titulo": "Police Seize Over 300 Servers and Domains, €3 Million in Akira Ransomware Takedown",
+    "resumen": "An international law enforcement operation dubbed Dystopia has announced the takedown of infrastructure operated by Akira, a notorious ransomware group responsible for hundreds of victims globally...",
+    "url": "https://thehackernews.com/2026/12/police-seize-over-300-servers-and.html",
+    "categoria": "IA",
+    "origen": "autonomo",
+    "fuente": "thehackernews.com",
+    "fecha": "2026-12-14"
+  },
+  {
+    "id": "8275217668-1797326585",
+    "titulo": "⚡ Recap: Microsoft IIS 0-Day, iPhone Spyware, Crypto Wallet Implants, Fake AI Tools and More",
+    "resumen": "A lot of security advice boils down to checking who sent you something. This week, that wouldn't have helped much. Attackers used a plugin’s own notice board to spread malicious code. A cloud servi...",
+    "url": "https://thehackernews.com/2026/12/recap-microsoft-iis-0-day-iphone.html",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "thehackernews.com",
+    "fecha": "2026-12-14"
+  },
+  {
+    "id": "537610628-1797326585",
+    "titulo": "Researchers Identify Kryptos Logic as Supplier of Zero-Days Used in Predator Spyware Attacks",
+    "resumen": "Kryptos Logic, a U.S. security company, supplied the zero-day exploits that Intellexa's Predator spyware used to break into phones from at least 2021 to 2024, Amnesty International's Security Lab a...",
+    "url": "https://thehackernews.com/2026/12/researchers-identify-kryptos-logic-as.html",
+    "categoria": "Ciberseguridad",
+    "origen": "autonomo",
+    "fuente": "thehackernews.com",
+    "fecha": "2026-12-14"
+  },
+  {
+    "id": "777962280-1797326585",
+    "titulo": "Official Zotero MCP Server Release Hijacked to Deliver Malware for Windows and macOS",
+    "resumen": "Threat actors compromised \"zotero-mcp-server,\" a Python package used for connecting artificial intelligence (AI) assistants to Zotero, to deliver a malware loader targeting Windows and macOS system...",
+    "url": "https://thehackernews.com/2026/12/official-zotero-mcp-server-release.html",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "thehackernews.com",
+    "fecha": "2026-12-14"
+  },
+  {
+    "id": "820139712-1797326585",
+    "titulo": "Your CI/CD Pipeline Has Production Access. Who Controls It?",
+    "resumen": "CI/CD pipeline security requires controlling who can modify workflows, which production systems jobs can access and how deployment credentials are used. CI/CD workflows with production access shoul...",
+    "url": "https://thehackernews.com/2026/12/your-cicd-pipeline-has-production.html",
+    "categoria": "Ciberseguridad",
+    "origen": "autonomo",
+    "fuente": "thehackernews.com",
+    "fecha": "2026-12-14"
+  },
+  {
+    "id": "7346294447-1797326585",
+    "titulo": "Malware Found in Official Mailbird Email Client Installers and In-App Updates for Windows",
+    "resumen": "Some official Windows installers and in-app updates for Mailbird Next, the rebuilt version of the Mailbird email client, were modified to include malware, the company said over the weekend. The mal...",
+    "url": "https://thehackernews.com/2026/12/malware-found-in-official-mailbird.html",
+    "categoria": "Ciberseguridad",
+    "origen": "autonomo",
+    "fuente": "thehackernews.com",
+    "fecha": "2026-12-14"
+  },
+  {
+    "id": "3489825316-1797326585",
+    "titulo": "Etherscan Says Attackers Exploited ASP.NET and IIS Flaws to Breach Some Servers",
+    "resumen": "Ethereum blockchain explorer and search engine Etherscan disclosed on Monday that some of its servers were compromised by exploiting two recently disclosed security flaws in Microsoft ASP.NET and I...",
+    "url": "https://thehackernews.com/2026/12/etherscan-says-attackers-exploited.html",
+    "categoria": "Ciberseguridad",
+    "origen": "autonomo",
+    "fuente": "thehackernews.com",
+    "fecha": "2026-12-14"
+  },
+  {
+    "id": "2901148024-1797326585",
+    "titulo": "India Orders WhatsApp, Telegram, and Signal to Bind Accounts to SIMs From January 2027",
+    "resumen": "The Indian government has ordered major instant messaging apps like WhatsApp, Telegram, and Signal to allow new accounts to be created only with SIM binding starting January 1, 2027. \"Effective 1 J...",
+    "url": "https://thehackernews.com/2026/12/india-orders-whatsapp-telegram-and.html",
+    "categoria": "IA",
+    "origen": "autonomo",
+    "fuente": "thehackernews.com",
+    "fecha": "2026-12-14"
+  },
+  {
+    "id": "8904320645-1797326585",
+    "titulo": "Attackers Exploit Critical Vite Bug to Plant Backdoor Targeting Claude Code and Codex",
+    "resumen": "Threat actors are exploiting a recently patched security flaw impacting Vite to deliver a new implant designed to steal credentials and tokens associated with artificial intelligence (AI) coding to...",
+    "url": "https://thehackernews.com/2026/12/attackers-exploit-critical-vite-bug-to.html",
+    "categoria": "Ciberseguridad",
+    "origen": "autonomo",
+    "fuente": "thehackernews.com",
+    "fecha": "2026-12-14"
+  },
+  {
+    "id": "1536046027-1797326585",
+    "titulo": "Mitel Issues Revised MiCollab Hardening Script for Actively Exploited Flaws Ahead of Patches",
+    "resumen": "Mitel has released an updated version of a hardening script to assist customers with reducing their exposure following the disclosure of security flaws in MiCollab and MiVoice Business Solution Vir...",
+    "url": "https://thehackernews.com/2026/12/mitel-issues-revised-micollab-hardening.html",
+    "categoria": "Ciberseguridad",
+    "origen": "autonomo",
+    "fuente": "thehackernews.com",
+    "fecha": "2026-12-14"
+  },
+  {
+    "id": "986060653-1797326586",
+    "titulo": "Clarifying random() Cache",
+    "resumen": "\"Cache\" is a loaded dev term and we have to put on a different mental hat to unpack what it means in the context of randomly-returned values in CSS, as opposed to say, serving a cached stylesheet....",
+    "url": "https://css-tricks.com/css-random-cache/",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "css-tricks.com",
     "fecha": "2026-12-14"
   },
   {
@@ -297,6 +667,16 @@
     "categoria": "Ciberseguridad",
     "origen": "autonomo",
     "fuente": "thehackernews.com",
+    "fecha": "2026-12-13"
+  },
+  {
+    "id": "6959559887-1797326584",
+    "titulo": "Qualcomm builds its next flagship phone chip like a laptop processor",
+    "resumen": "Comments",
+    "url": "https://www.notebookcheck.net/Exclusive-Qualcomm-builds-its-next-flagship-phone-chip-like-a-laptop-processor-and-that-is-concerning.1475714.0.html",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "notebookcheck.net",
     "fecha": "2026-12-13"
   },
   {
@@ -577,6 +957,36 @@
     "categoria": "Programación",
     "origen": "autonomo",
     "fuente": "probability.ca",
+    "fecha": "2026-12-12"
+  },
+  {
+    "id": "9513948111-1797326584",
+    "titulo": "Mecari – Japanese pronunciation and pitch accent predictor",
+    "resumen": "Comments",
+    "url": "https://google.github.io/mecari/",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "google.github.io",
+    "fecha": "2026-12-12"
+  },
+  {
+    "id": "6862350394-1797326584",
+    "titulo": "Relativistic Ringworlds (2019)",
+    "resumen": "Comments",
+    "url": "https://oikofuge.com/relativistic-ringworlds/",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "oikofuge.com",
+    "fecha": "2026-12-12"
+  },
+  {
+    "id": "6110097101-1797326584",
+    "titulo": "Go talks catalog: Explore Go conference talks",
+    "resumen": "Comments",
+    "url": "https://talks.antonz.org/",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "talks.antonz.org",
     "fecha": "2026-12-12"
   },
   {
@@ -997,6 +1407,16 @@
     "categoria": "Programación",
     "origen": "autonomo",
     "fuente": "modal.com",
+    "fecha": "2026-12-11"
+  },
+  {
+    "id": "3628391622-1797326584",
+    "titulo": "How to get P-384 certificates from Let's Encrypt",
+    "resumen": "Comments",
+    "url": "https://sslboard.com/blog/p384-certificates-lets-encrypt.md/",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "sslboard.com",
     "fecha": "2026-12-11"
   },
   {

@@ -1,5 +1,85 @@
 [
   {
+    "id": "159935745-1797399013",
+    "titulo": "Rtings discovers TV firmware mentioning their name, used to cheat during testing [video]",
+    "resumen": "Comments",
+    "url": "https://www.youtube.com/watch?v=1Lka-hNXP74",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "youtube.com",
+    "fecha": "2026-12-16"
+  },
+  {
+    "id": "8857795976-1797399013",
+    "titulo": "AI attack tools are making margin calls on tech debt",
+    "resumen": "Comments",
+    "url": "https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/",
+    "categoria": "IA",
+    "origen": "autonomo",
+    "fuente": "krebsonsecurity.com",
+    "fecha": "2026-12-16"
+  },
+  {
+    "id": "6268239640-1797399013",
+    "titulo": "Way faster lossless compression with LLMs",
+    "resumen": "Comments",
+    "url": "https://blog.voyageai.com/2026/12/15/way-faster-lossless-compression-with-llms/",
+    "categoria": "IA",
+    "origen": "autonomo",
+    "fuente": "blog.voyageai.com",
+    "fecha": "2026-12-16"
+  },
+  {
+    "id": "3909383387-1797399013",
+    "titulo": "We call upon Congress to protect open source and open-weight A.I.",
+    "resumen": "Comments",
+    "url": "https://openintelligence.foundation/protect-open-models/",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "openintelligence.foundation",
+    "fecha": "2026-12-16"
+  },
+  {
+    "id": "431469968-1797399013",
+    "titulo": "Hospital closures cut patient mortality by shifting patients to better hospitals",
+    "resumen": "Comments",
+    "url": "https://www.aeaweb.org/articles?id=10.1257/aer.20231366",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "aeaweb.org",
+    "fecha": "2026-12-16"
+  },
+  {
+    "id": "659318974-1797399013",
+    "titulo": "MacKenzie Scott donates $1B to Feeding America",
+    "resumen": "Comments",
+    "url": "https://abcnews.com/GMA/News/mackenzie-scott-donates-1b-feeding-america/story?id=138954756",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "abcnews.com",
+    "fecha": "2026-12-16"
+  },
+  {
+    "id": "2605203008-1797399013",
+    "titulo": "Show HN: Undertone – Offline encrypted messaging using near-ultrasonic sound",
+    "resumen": "Comments",
+    "url": "https://sparkyniner.github.io/undertone/",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "sparkyniner.github.io",
+    "fecha": "2026-12-16"
+  },
+  {
+    "id": "3477020329-1797399013",
+    "titulo": "I Don't Want to Brag but I Solved Cell Phones in the Classroom",
+    "resumen": "Comments",
+    "url": "https://jaywamsted.substack.com/p/i-dont-want-to-brag-but-i-solved",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "jaywamsted.substack.com",
+    "fecha": "2026-12-16"
+  },
+  {
     "id": "396838703-1797326584",
     "titulo": "GPT-6.3 Astra is a beast at video creation and 3D modeling",
     "resumen": "Comments",
@@ -77,6 +157,256 @@
     "categoria": "Programación",
     "origen": "autonomo",
     "fuente": "blog.cloudflare.com",
+    "fecha": "2026-12-15"
+  },
+  {
+    "id": "694116886-1797399013",
+    "titulo": "Researcher releases iOS zero-day after no response from Apple",
+    "resumen": "Comments",
+    "url": "https://github.com/lostfnm/hotd0g",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "github.com",
+    "fecha": "2026-12-15"
+  },
+  {
+    "id": "1684250950-1797399013",
+    "titulo": "OpenPilot 1.0",
+    "resumen": "Comments",
+    "url": "https://blog.comma.ai/openpilot1.0/",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "blog.comma.ai",
+    "fecha": "2026-12-15"
+  },
+  {
+    "id": "7011614287-1797399013",
+    "titulo": "Privacy and Security Notice: Health100 Personal Health Records Privacy Policy",
+    "resumen": "Comments",
+    "url": "https://www.health100.com/phr_privacy_policy",
+    "categoria": "Ciberseguridad",
+    "origen": "autonomo",
+    "fuente": "health100.com",
+    "fecha": "2026-12-15"
+  },
+  {
+    "id": "944776649-1797399013",
+    "titulo": "Gemini Decision 2",
+    "resumen": "Comments",
+    "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "blog.google",
+    "fecha": "2026-12-15"
+  },
+  {
+    "id": "6548865442-1797399013",
+    "titulo": "The 'magical' Shell history: Atuin",
+    "resumen": "Comments",
+    "url": "https://swissmakers.ch/en/shell-history-atuin/",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "swissmakers.ch",
+    "fecha": "2026-12-15"
+  },
+  {
+    "id": "3999862786-1797399013",
+    "titulo": "Go Contributions in the LLM Era",
+    "resumen": "Comments",
+    "url": "https://go.dev/blog/llm-era",
+    "categoria": "IA",
+    "origen": "autonomo",
+    "fuente": "go.dev",
+    "fecha": "2026-12-15"
+  },
+  {
+    "id": "1814282183-1797399013",
+    "titulo": "Show HN: Dedalus Machines – Putting the E back in EC2",
+    "resumen": "Comments",
+    "url": "https://news.ycombinator.com/item?id=50905886",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "news.ycombinator.com",
+    "fecha": "2026-12-15"
+  },
+  {
+    "id": "3554031720-1797399013",
+    "titulo": "The Anthropic and OpenAI SDKs blew up my Go binary size by 75 MB",
+    "resumen": "Comments",
+    "url": "https://jo3-l.dev/posts/chonky-sdk/",
+    "categoria": "IA",
+    "origen": "autonomo",
+    "fuente": "jo3-l.dev",
+    "fecha": "2026-12-15"
+  },
+  {
+    "id": "6941844859-1797399013",
+    "titulo": "ZRuby: A Ruby Implementation in Zig",
+    "resumen": "Comments",
+    "url": "https://github.com/tenderlove/zruby",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "github.com",
+    "fecha": "2026-12-15"
+  },
+  {
+    "id": "2517002162-1797399013",
+    "titulo": "Ask HN: Are you using your co-workers vibecoded tools?",
+    "resumen": "Comments",
+    "url": "https://news.ycombinator.com/item?id=50908326",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "news.ycombinator.com",
+    "fecha": "2026-12-15"
+  },
+  {
+    "id": "586220039-1797399013",
+    "titulo": "Fibmalloc, the new fastest general-purpose memory allocator",
+    "resumen": "Comments",
+    "url": "https://github.com/rfgplk/fibmalloc",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "github.com",
+    "fecha": "2026-12-15"
+  },
+  {
+    "id": "5329518077-1797399013",
+    "titulo": "AI was cheap until we couldn't work without it",
+    "resumen": "Comments",
+    "url": "https://www.thepricer.org/ai-was-cheap-until-we-couldnt-work-without-it/",
+    "categoria": "IA",
+    "origen": "autonomo",
+    "fuente": "thepricer.org",
+    "fecha": "2026-12-15"
+  },
+  {
+    "id": "3391379046-1797399013",
+    "titulo": "Statement on Blacklight Findings",
+    "resumen": "Comments",
+    "url": "https://www.ipd.uw.edu/2026/12/statement-on-this-weeks-blacklight-findings/",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "ipd.uw.edu",
+    "fecha": "2026-12-15"
+  },
+  {
+    "id": "7220606683-1797399013",
+    "titulo": "Lyria 4: Evolving music generation into co-production",
+    "resumen": "Comments",
+    "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/lyria-4/",
+    "categoria": "IA",
+    "origen": "autonomo",
+    "fuente": "blog.google",
+    "fecha": "2026-12-15"
+  },
+  {
+    "id": "6016271867-1797399013",
+    "titulo": "Show HN: AMDA – Run CUDA Binaries on AMD GPUs Without ROCm (10 MB, Pure Rust)",
+    "resumen": "Comments",
+    "url": "https://github.com/cleett/amda",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "github.com",
+    "fecha": "2026-12-15"
+  },
+  {
+    "id": "1951096940-1797399013",
+    "titulo": "Sprites 2",
+    "resumen": "Comments",
+    "url": "https://docs.fly.io/sprites/sprites-2/overview",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "docs.fly.io",
+    "fecha": "2026-12-15"
+  },
+  {
+    "id": "520478350-1797399014",
+    "titulo": "Bex Supply Chain Attack Dumps Production Secrets Into Public GitHub Actions Logs",
+    "resumen": "Cybersecurity researchers have identified a software supply chain attack targeting the \"bex-co/bex\" repository to exfiltrate secrets through GitHub Actions build logs. The malicious commits made to...",
+    "url": "https://thehackernews.com/2026/12/bex-supply-chain-attack-dumps.html",
+    "categoria": "Ciberseguridad",
+    "origen": "autonomo",
+    "fuente": "thehackernews.com",
+    "fecha": "2026-12-15"
+  },
+  {
+    "id": "1281599202-1797399014",
+    "titulo": "Flawed Signatures Let Researchers Recover 678 Bitcoin Taproot Private Keys That Held 103 BTC",
+    "resumen": "Signatures generated by unidentified signing software carried a hidden pattern that allowed researchers to work out 678 Bitcoin Taproot private keys, according to a study dated late last week. Thos...",
+    "url": "https://thehackernews.com/2026/12/flawed-signatures-let-researchers.html",
+    "categoria": "Ciberseguridad",
+    "origen": "autonomo",
+    "fuente": "thehackernews.com",
+    "fecha": "2026-12-15"
+  },
+  {
+    "id": "5689042116-1797399014",
+    "titulo": "Apple iOS 27.3 Brings Back iCloud Private Relay Bug Exposing Real IP Addresses",
+    "resumen": "Apple has reintroduced the iCloud Private Relay IP address leak bug with the latest release of iOS. The iPhone maker, on Monday, shipped iOS 27.3 with numerous security fixes, along with an improve...",
+    "url": "https://thehackernews.com/2026/12/apple-ios-273-brings-back-icloud.html",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "thehackernews.com",
+    "fecha": "2026-12-15"
+  },
+  {
+    "id": "2143614011-1797399014",
+    "titulo": "2026 Cyber Threat Trends No SOC Can Afford to Ignore in 2027",
+    "resumen": "By Q4 2026, EvilTokens and Forg365 accounted for 38.8% of tracked phishing detections in ANY.RUN’s data. Loaders also overtook infostealers in the broader 2026 rankings. For SOC teams, both shifts...",
+    "url": "https://thehackernews.com/2026/12/2026-cyber-threat-trends-no-soc-can.html",
+    "categoria": "Ciberseguridad",
+    "origen": "autonomo",
+    "fuente": "thehackernews.com",
+    "fecha": "2026-12-15"
+  },
+  {
+    "id": "3616433759-1797399014",
+    "titulo": "Suspected AI Agent Exploits Critical Citrix NetScaler Flaw, Steals Configs in Six-Hour Attack",
+    "resumen": "An agentic threat actor is exploiting a newly patched critical security flaw impacting Citrix NetScaler Service Virtual Machine (SVM), according to Defused Cyber. The vulnerability in question is C...",
+    "url": "https://thehackernews.com/2026/12/suspected-ai-agent-exploits-critical.html",
+    "categoria": "Ciberseguridad",
+    "origen": "autonomo",
+    "fuente": "thehackernews.com",
+    "fecha": "2026-12-15"
+  },
+  {
+    "id": "1195823921-1797399014",
+    "titulo": "Citizen Developer Security: Why Every Developer Needs Guardrails as the Credential Layer Expands",
+    "resumen": "TL;DR: The cheapest credential incident never happens: Rotation is slow and risky because nobody is sure what breaks. Catching a credential as it is typed or pasted takes seconds and spares everyon...",
+    "url": "https://thehackernews.com/2026/12/citizen-developer-security-why-every.html",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "thehackernews.com",
+    "fecha": "2026-12-15"
+  },
+  {
+    "id": "3758418037-1797399014",
+    "titulo": "Self-Spreading Worm Exploits Critical ASP.NET RCE Flaw to Infect Microsoft IIS Servers",
+    "resumen": "Cybersecurity researchers have disclosed details of a self-spreading worm that exploits the newly patched critical Microsoft ASP.NET flaw to breach vulnerable servers. The worm, according to ESET,...",
+    "url": "https://thehackernews.com/2026/12/self-spreading-worm-exploits-critical.html",
+    "categoria": "Ciberseguridad",
+    "origen": "autonomo",
+    "fuente": "thehackernews.com",
+    "fecha": "2026-12-15"
+  },
+  {
+    "id": "2326645906-1797399014",
+    "titulo": "19 Malicious Firefox Extensions Target Corporate Banking Passwords, Cookies, and One-Time Codes",
+    "resumen": "Cybersecurity researchers have discovered a set of 19 malicious add-ons for Mozilla Firefox that's designed to steal banking credentials from Banco do Brasil corporate customers. The add-ons, avail...",
+    "url": "https://thehackernews.com/2026/12/19-malicious-firefox-extensions-target.html",
+    "categoria": "Ciberseguridad",
+    "origen": "autonomo",
+    "fuente": "thehackernews.com",
+    "fecha": "2026-12-15"
+  },
+  {
+    "id": "7834207602-1797399015",
+    "titulo": "frame-sizing",
+    "resumen": "The frame-sizing CSS property makes the horizontal or vertical size of an <iframe< that of its embedded document. frame-sizing originally handwritten and published with love on CSS-Tricks . You sho...",
+    "url": "https://css-tricks.com/almanac/properties/f/frame-sizing/",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "css-tricks.com",
     "fecha": "2026-12-15"
   },
   {
@@ -450,6 +780,16 @@
     "fecha": "2026-12-14"
   },
   {
+    "id": "7343437515-1797399013",
+    "titulo": "Understanding the limits of Python function inspection",
+    "resumen": "Comments",
+    "url": "https://dhruvahuja.me/posts/python-function-inspection/",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "dhruvahuja.me",
+    "fecha": "2026-12-14"
+  },
+  {
     "id": "4681790924-1797133706",
     "titulo": "S-Transistors Reports 99.86% Pilot-Line Wafer Yield for Graphene Transistors",
     "resumen": "Comments",
@@ -677,6 +1017,36 @@
     "categoria": "Programación",
     "origen": "autonomo",
     "fuente": "notebookcheck.net",
+    "fecha": "2026-12-13"
+  },
+  {
+    "id": "7340797431-1797399013",
+    "titulo": "Reverse Engineering an USB mouse (2024)",
+    "resumen": "Comments",
+    "url": "https://blog.lx862.com/blog/2024-05-13-reverse-engineering-a-mouse/",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "blog.lx862.com",
+    "fecha": "2026-12-13"
+  },
+  {
+    "id": "5097838301-1797399013",
+    "titulo": "I found a bird in Gaussian primes",
+    "resumen": "Comments",
+    "url": "https://garyrobinson.net/2026/12/09/gaussian-primes-and-the-moat-problem/",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "garyrobinson.net",
+    "fecha": "2026-12-13"
+  },
+  {
+    "id": "7945431061-1797399013",
+    "titulo": "Owl attacks persist outside Boston, despite capture of top suspect",
+    "resumen": "Comments",
+    "url": "https://www.nytimes.com/2026/12/10/us/owl-attacks-brookline-massachusetts.html",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "nytimes.com",
     "fecha": "2026-12-13"
   },
   {
@@ -1417,6 +1787,16 @@
     "categoria": "Programación",
     "origen": "autonomo",
     "fuente": "sslboard.com",
+    "fecha": "2026-12-11"
+  },
+  {
+    "id": "7658590083-1797399013",
+    "titulo": "Grow in the Dark",
+    "resumen": "Comments",
+    "url": "https://ambrook.com/offrange/environment/grow-in-the-dark",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "ambrook.com",
     "fecha": "2026-12-11"
   },
   {

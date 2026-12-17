@@ -1,5 +1,35 @@
 [
   {
+    "id": "5651861078-1797481484",
+    "titulo": "Linux privilege escalation on every kernel from v4.20",
+    "resumen": "Comments",
+    "url": "https://seclists.org/oss-sec/2026/q4/1214",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "seclists.org",
+    "fecha": "2026-12-17"
+  },
+  {
+    "id": "1907415747-1797481484",
+    "titulo": "PgBouncer 1.26.2 fixes 10 CVEs, including login with the password 'MD5'",
+    "resumen": "Comments",
+    "url": "https://www.pgbouncer.org/changelog.html#pgbouncer-126x",
+    "categoria": "Ciberseguridad",
+    "origen": "autonomo",
+    "fuente": "pgbouncer.org",
+    "fecha": "2026-12-17"
+  },
+  {
+    "id": "8150701251-1797481484",
+    "titulo": "A woman buried in France 23k years ago carried Siberian DNA",
+    "resumen": "Comments",
+    "url": "https://theconversation.com/a-woman-buried-in-france-23-000-years-ago-carried-siberian-dna-revealing-long-distance-contacts-during-the-ice-age-298635",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "theconversation.com",
+    "fecha": "2026-12-17"
+  },
+  {
     "id": "159935745-1797399013",
     "titulo": "Rtings discovers TV firmware mentioning their name, used to cheat during testing [video]",
     "resumen": "Comments",
@@ -467,6 +497,76 @@
     "categoria": "Programación",
     "origen": "autonomo",
     "fuente": "css-tricks.com",
+    "fecha": "2026-12-16"
+  },
+  {
+    "id": "7181086386-1797481484",
+    "titulo": "Tell HN: Canada just passed privacy-destroying Bill C-22, companies are leaving",
+    "resumen": "Comments",
+    "url": "https://news.ycombinator.com/item?id=50927980",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "news.ycombinator.com",
+    "fecha": "2026-12-16"
+  },
+  {
+    "id": "8438332077-1797481484",
+    "titulo": "Show HN: I'm 80 and built a wisdom playground with AI",
+    "resumen": "Comments",
+    "url": "https://wisdomtable.ai/",
+    "categoria": "IA",
+    "origen": "autonomo",
+    "fuente": "wisdomtable.ai",
+    "fecha": "2026-12-16"
+  },
+  {
+    "id": "1664026543-1797481484",
+    "titulo": "Windscribe Is Leaving Canada",
+    "resumen": "Comments",
+    "url": "https://windscribe.com/blog/windscribe-is-leaving-canada/",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "windscribe.com",
+    "fecha": "2026-12-16"
+  },
+  {
+    "id": "7574993467-1797481484",
+    "titulo": "Upcoming Critical PHP Security Release",
+    "resumen": "Comments",
+    "url": "https://www.php.net/archive/2026.php",
+    "categoria": "Ciberseguridad",
+    "origen": "autonomo",
+    "fuente": "php.net",
+    "fecha": "2026-12-16"
+  },
+  {
+    "id": "8549031395-1797481484",
+    "titulo": "CU scientists discover first new land mammal from the US in 8 decades",
+    "resumen": "Comments",
+    "url": "https://www.colorado.edu/today/2026/12/15/cu-scientists-discover-first-new-land-mammal-us-8-decades",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "colorado.edu",
+    "fecha": "2026-12-16"
+  },
+  {
+    "id": "7196504787-1797481484",
+    "titulo": "What's using all my System Data on iOS?",
+    "resumen": "Comments",
+    "url": "https://sebastian.io/blog/tracking-ios-storage-system-data",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "sebastian.io",
+    "fecha": "2026-12-16"
+  },
+  {
+    "id": "4636817001-1797481484",
+    "titulo": "I don't want your goddamn Claude output",
+    "resumen": "Comments",
+    "url": "https://news.ycombinator.com/item?id=50927814",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "news.ycombinator.com",
     "fecha": "2026-12-16"
   },
   {
@@ -1210,6 +1310,26 @@
     "fecha": "2026-12-14"
   },
   {
+    "id": "5695577882-1797481484",
+    "titulo": "Pixel Art for an Incompetent Artist",
+    "resumen": "Comments",
+    "url": "https://www.jonashietala.se/blog/2026/12/14/pixel_art_for_an_incompetent_artist/",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "jonashietala.se",
+    "fecha": "2026-12-14"
+  },
+  {
+    "id": "931004192-1797481484",
+    "titulo": "Rilke in Spain and the Spirit World",
+    "resumen": "Comments",
+    "url": "https://publicdomainreview.org/essay/rilke-in-spain-and-the-spirit-world/",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "publicdomainreview.org",
+    "fecha": "2026-12-14"
+  },
+  {
     "id": "4681790924-1797133706",
     "titulo": "S-Transistors Reports 99.86% Pilot-Line Wafer Yield for Graphene Transistors",
     "resumen": "Comments",
@@ -1467,6 +1587,16 @@
     "categoria": "Programación",
     "origen": "autonomo",
     "fuente": "nytimes.com",
+    "fecha": "2026-12-13"
+  },
+  {
+    "id": "7568561254-1797481484",
+    "titulo": "What Is Entropy? A Measure of Just How Little We Know",
+    "resumen": "Comments",
+    "url": "https://www.quantamagazine.org/what-is-entropy-a-measure-of-just-how-little-we-really-know-20241213/",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "quantamagazine.org",
     "fecha": "2026-12-13"
   },
   {
@@ -1787,6 +1917,16 @@
     "categoria": "Programación",
     "origen": "autonomo",
     "fuente": "sushantdhiman.dev",
+    "fecha": "2026-12-12"
+  },
+  {
+    "id": "1177039012-1797481484",
+    "titulo": "One of the Largest Crab Aggregations Ever Recorded [video]",
+    "resumen": "Comments",
+    "url": "https://www.youtube.com/watch?v=LrsSWNXLFyc",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "youtube.com",
     "fecha": "2026-12-12"
   },
   {

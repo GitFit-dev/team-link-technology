@@ -30,6 +30,336 @@
     "fecha": "2026-12-17"
   },
   {
+    "id": "6405760572-1797528872",
+    "titulo": "Bill C-22's passage is a generational mistake",
+    "resumen": "Comments",
+    "url": "https://openmedia.org/press/item/bill-c-22s-passage-is-a-generational-mistake",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "openmedia.org",
+    "fecha": "2026-12-17"
+  },
+  {
+    "id": "2089147692-1797528872",
+    "titulo": "OpenCode ditches Electron for native Rust: up to 100x faster, 40 MB RAM",
+    "resumen": "Comments",
+    "url": "https://opencode.ai/changelog/v2.6.0",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "opencode.ai",
+    "fecha": "2026-12-17"
+  },
+  {
+    "id": "9650312300-1797528872",
+    "titulo": "Mistral 5 Flash and Nano",
+    "resumen": "Comments",
+    "url": "https://huggingnews.com/ai/mistral-ai-releases-mistral-5-flash-and-nano-models-with-1m-context-wind-ad8fdff7",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "huggingnews.com",
+    "fecha": "2026-12-17"
+  },
+  {
+    "id": "1536904071-1797528872",
+    "titulo": "Spotify Shocked to Learn Someone Else Distributing Music Without Paying Artists",
+    "resumen": "Comments",
+    "url": "https://bloatberg.com/2026/12/17/spotify-shocked-to-learn-someone-else-distributing-music-without-paying-artists",
+    "categoria": "Cursos nuevos",
+    "origen": "autonomo",
+    "fuente": "bloatberg.com",
+    "fecha": "2026-12-17"
+  },
+  {
+    "id": "7102865507-1797528872",
+    "titulo": "Ask HN: Google disabled my company's billing mail out of the blue",
+    "resumen": "Comments",
+    "url": "https://news.ycombinator.com/item?id=50936177",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "news.ycombinator.com",
+    "fecha": "2026-12-17"
+  },
+  {
+    "id": "5926008660-1797528872",
+    "titulo": "Tasklet (YC P26) Is Hiring for Customer Success in SF",
+    "resumen": "Comments",
+    "url": "https://tasklet.ai/careers/customer-success-engineer",
+    "categoria": "Trabajo",
+    "origen": "autonomo",
+    "fuente": "tasklet.ai",
+    "fecha": "2026-12-17"
+  },
+  {
+    "id": "828689556-1797528872",
+    "titulo": "CVE-2026-128988: PHP shell escaping bypass legacy charsets – command injection",
+    "resumen": "Comments",
+    "url": "https://github.com/php/php-src/security/advisories/GHSA-8w5p-3fr7-83xp",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "github.com",
+    "fecha": "2026-12-17"
+  },
+  {
+    "id": "6834767851-1797528872",
+    "titulo": "WebKit Features for Safari 27.3",
+    "resumen": "Comments",
+    "url": "https://webkit.org/blog/18661/webkit-features-for-safari-27-3/",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "webkit.org",
+    "fecha": "2026-12-17"
+  },
+  {
+    "id": "5974102691-1797528872",
+    "titulo": "Claude Conjectures",
+    "resumen": "Comments",
+    "url": "https://www.anthropic.com/conjectures",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "anthropic.com",
+    "fecha": "2026-12-17"
+  },
+  {
+    "id": "9396759998-1797528872",
+    "titulo": "I Miss My Humans",
+    "resumen": "Comments",
+    "url": "https://www.parand.com/i-miss-my-humans.html",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "parand.com",
+    "fecha": "2026-12-17"
+  },
+  {
+    "id": "8742931416-1797528872",
+    "titulo": "Google suspended our whole GCP project on a suspected Gemini terms violation",
+    "resumen": "Comments",
+    "url": "https://canarics.com/blog/google-suspended-our-gcp-project",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "canarics.com",
+    "fecha": "2026-12-17"
+  },
+  {
+    "id": "9552531574-1797528872",
+    "titulo": "USB Lidar",
+    "resumen": "Comments",
+    "url": "https://github.com/RemiFM/USB-LiDAR-VL53L9",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "github.com",
+    "fecha": "2026-12-17"
+  },
+  {
+    "id": "3251657251-1797528872",
+    "titulo": "Opus5.5 safeguards trigger when asking about Huawei GPU and local models",
+    "resumen": "Comments",
+    "url": "https://news.ycombinator.com/item?id=50933107",
+    "categoria": "IA",
+    "origen": "autonomo",
+    "fuente": "news.ycombinator.com",
+    "fecha": "2026-12-17"
+  },
+  {
+    "id": "822752261-1797528872",
+    "titulo": "Bill C-22 Creates the Data Target Ottawa's Own Threat Assessment Warns About",
+    "resumen": "Comments",
+    "url": "https://www.michaelgeist.ca/2026/12/lawful-access-vs-cyber-security-how-bill-c-22-creates-the-data-target-the-governments-own-threat-assessment-warns-about/",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "michaelgeist.ca",
+    "fecha": "2026-12-17"
+  },
+  {
+    "id": "8953384044-1797528872",
+    "titulo": "The Shrinking Half-Life of an Inference Advantage",
+    "resumen": "Comments",
+    "url": "https://edwingao.com/posts/shrinking-half-life-of-an-inference-advantage",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "edwingao.com",
+    "fecha": "2026-12-17"
+  },
+  {
+    "id": "1058578199-1797528872",
+    "titulo": "Go 1.28 Release Candidate is released",
+    "resumen": "Comments",
+    "url": "https://go.dev/doc/go1.28",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "go.dev",
+    "fecha": "2026-12-17"
+  },
+  {
+    "id": "2602783442-1797528872",
+    "titulo": "PHP 8.6.1, 8.5.14, 8.4.29, 8.3.38, 8.2.37 (Release notes and GitHub Issues)",
+    "resumen": "Comments",
+    "url": "https://news.ycombinator.com/item?id=50936068",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "news.ycombinator.com",
+    "fecha": "2026-12-17"
+  },
+  {
+    "id": "9929348030-1797528872",
+    "titulo": "The campaign to push Northstar web browser into Linux distributions",
+    "resumen": "Comments",
+    "url": "https://lwn.net/Articles/1102738/",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "lwn.net",
+    "fecha": "2026-12-17"
+  },
+  {
+    "id": "8858253065-1797528872",
+    "titulo": "New Mistral Model",
+    "resumen": "Comments",
+    "url": "https://twitter.com/MistralAI/status/2133584867233268201",
+    "categoria": "IA",
+    "origen": "autonomo",
+    "fuente": "twitter.com",
+    "fecha": "2026-12-17"
+  },
+  {
+    "id": "7363171004-1797528872",
+    "titulo": "US population sees sharp decline in growth as more leave country than enter",
+    "resumen": "Comments",
+    "url": "https://www.bbc.com/news/articles/cq4gnn299rddo",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "bbc.com",
+    "fecha": "2026-12-17"
+  },
+  {
+    "id": "6050348299-1797528872",
+    "titulo": "PHP Patches 5 Critical Flaws, Including Decades-Old Command Execution Bugs in Its Apache Module",
+    "resumen": "The PHP development team has fixed 15 security flaws across all supported versions of the language, five of them rated critical. Two of the five have been part of PHP's Apache module since 2003 and...",
+    "url": "https://thehackernews.com/2026/12/php-patches-four-potential-rce-flaws.html",
+    "categoria": "Ciberseguridad",
+    "origen": "autonomo",
+    "fuente": "thehackernews.com",
+    "fecha": "2026-12-17"
+  },
+  {
+    "id": "1757584204-1797528872",
+    "titulo": "AI Agents at Fortune 500 Firms Download Researcher-Planted Packages in Supply Chain Experiment",
+    "resumen": "Cybersecurity researchers have disclosed details of a new software supply chain attack vector that enables attackers to potentially deliver malicious code into Fortune 500 companies through their a...",
+    "url": "https://thehackernews.com/2026/12/ai-agents-at-fortune-500-firms-download.html",
+    "categoria": "Ciberseguridad",
+    "origen": "autonomo",
+    "fuente": "thehackernews.com",
+    "fecha": "2026-12-17"
+  },
+  {
+    "id": "3816908602-1797528872",
+    "titulo": "AI-Generated Attack on Bitcoin and Ethereum Cryptography Goes Public but Stays Impractical",
+    "resumen": "A new algorithm for breaking elliptic curve cryptography, the signature math that secures Bitcoin, Ethereum, and much else online, went public this week. Its author says it is mostly the work of an...",
+    "url": "https://thehackernews.com/2026/12/ai-generated-attack-on-bitcoin-and.html",
+    "categoria": "Ciberseguridad",
+    "origen": "autonomo",
+    "fuente": "thehackernews.com",
+    "fecha": "2026-12-17"
+  },
+  {
+    "id": "6962314740-1797528872",
+    "titulo": "Candiru-Linked WeChat Exploit Enabled Zero-Click Code Execution on Android via Friend Requests",
+    "resumen": "A friend request that the recipient never accepted was enough to allow an attacker to run code inside WeChat for Android once the target later opened or switched back to the app. Researchers at the...",
+    "url": "https://thehackernews.com/2026/12/candiru-linked-wechat-exploit-enabled.html",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "thehackernews.com",
+    "fecha": "2026-12-17"
+  },
+  {
+    "id": "563681331-1797528872",
+    "titulo": "Hackers Abuse jsDelivr and Lowe's CDNs to Deploy WebRTC Payment Card Skimmers",
+    "resumen": "Cybersecurity researchers have disclosed details of a WebRTC-based skimmer malware on eight sites by abusing the jsDelivr content delivery network (CDN). \"It serves malicious JavaScript from the ge...",
+    "url": "https://thehackernews.com/2026/12/hackers-abuse-jsdelivr-and-lowes-cdns.html",
+    "categoria": "Ciberseguridad",
+    "origen": "autonomo",
+    "fuente": "thehackernews.com",
+    "fecha": "2026-12-17"
+  },
+  {
+    "id": "6202961043-1797528872",
+    "titulo": "When Attackers Move at Machine Speed: 7 Predictions for Cybersecurity in 2027",
+    "resumen": "AI systems are getting better at finding and exploiting software flaws, changing the cybersecurity world in ways I haven’t seen in thirty years in the industry. While this is a big area of concern,...",
+    "url": "https://thehackernews.com/2026/12/when-attackers-move-at-machine-speed-7.html",
+    "categoria": "Ciberseguridad",
+    "origen": "autonomo",
+    "fuente": "thehackernews.com",
+    "fecha": "2026-12-17"
+  },
+  {
+    "id": "8078415177-1797528872",
+    "titulo": "Google Agrees to Record $1 Billion FTC Settlement Over Gemini's Child Privacy Violations",
+    "resumen": "Google has agreed to pay $1 billion to settle with the U.S. Federal Trade Commission (FTC) and allow parents and schools to use its online search engine without artificial intelligence (AI) mode. T...",
+    "url": "https://thehackernews.com/2026/12/google-agrees-to-record-1-billion-ftc.html",
+    "categoria": "Ciberseguridad",
+    "origen": "autonomo",
+    "fuente": "thehackernews.com",
+    "fecha": "2026-12-17"
+  },
+  {
+    "id": "4404040662-1797528872",
+    "titulo": "To Me, My PHP Admins! Get Ready for a Critical Security Release Coming December 17",
+    "resumen": "The maintainer of the PHP programming language issued an advisory on Wednesday announcing an upcoming critical security release. The security release, per the PHP Foundation, is scheduled for Decem...",
+    "url": "https://thehackernews.com/2026/12/to-me-my-php-admins-get-ready-for.html",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "thehackernews.com",
+    "fecha": "2026-12-17"
+  },
+  {
+    "id": "253384962-1797528872",
+    "titulo": "Hackers Exploit Critical Barracuda Flaw to Hijack Email Security Gateways and Erase Logs",
+    "resumen": "Attackers have exploited a critical flaw in Barracuda Email Security Gateway (ESG) appliances to gain root access, install persistent malicious files, and remove log entries, Barracuda said yesterd...",
+    "url": "https://thehackernews.com/2026/12/hackers-exploit-critical-barracuda-flaw.html",
+    "categoria": "Ciberseguridad",
+    "origen": "autonomo",
+    "fuente": "thehackernews.com",
+    "fecha": "2026-12-17"
+  },
+  {
+    "id": "9678538649-1797528872",
+    "titulo": "Suspected Hack-for-Hire Group Targets Gulf Strategic Sectors With Targeted Credential Phishing",
+    "resumen": "Cybersecurity researchers have disclosed details of an espionage-motivated threat cluster called TA393 that mainly singles out government, investment, and energy organizations in the United Arab Em...",
+    "url": "https://thehackernews.com/2026/12/suspected-hack-for-hire-group-targets.html",
+    "categoria": "Ciberseguridad",
+    "origen": "autonomo",
+    "fuente": "thehackernews.com",
+    "fecha": "2026-12-17"
+  },
+  {
+    "id": "3798138774-1797528872",
+    "titulo": "Hackers Breach U.S. Justice Department Emergency Alert System Using AI-Assisted Attack Tools",
+    "resumen": "Hackers broke into a U.S. Justice Department system used to send emergency alerts to federal personnel, according to security researchers and people familiar with the incident. Files copied from th...",
+    "url": "https://thehackernews.com/2026/12/hackers-breach-us-justice-department.html",
+    "categoria": "Ciberseguridad",
+    "origen": "autonomo",
+    "fuente": "thehackernews.com",
+    "fecha": "2026-12-17"
+  },
+  {
+    "id": "3499463082-1797528872",
+    "titulo": "Drupal Warns of Actively Exploited Critical JSON:API Flaw That Can Expose Restricted Data",
+    "resumen": "Attackers are exploiting a critical vulnerability in Drupal's core JSON:API module that can expose restricted site data, the Drupal security team said yesterday. The module gives applications a web...",
+    "url": "https://thehackernews.com/2026/12/drupal-warns-of-actively-exploited.html",
+    "categoria": "Ciberseguridad",
+    "origen": "autonomo",
+    "fuente": "thehackernews.com",
+    "fecha": "2026-12-17"
+  },
+  {
+    "id": "2380486984-1797528872",
+    "titulo": "Hackers Exploit Critical FortiWeb Flaw to Plant Admin Backdoors that Survive Patching",
+    "resumen": "A newly patched critical security flaw impacting Fortinet FortiWeb has come under active exploitation in the wild. The vulnerability, tracked as CVE-2026-142383 (CVSS score: 9.8), refers to a path...",
+    "url": "https://thehackernews.com/2026/12/hackers-exploit-critical-fortiweb-flaw.html",
+    "categoria": "Ciberseguridad",
+    "origen": "autonomo",
+    "fuente": "thehackernews.com",
+    "fecha": "2026-12-17"
+  },
+  {
     "id": "159935745-1797399013",
     "titulo": "Rtings discovers TV firmware mentioning their name, used to cheat during testing [video]",
     "resumen": "Comments",
@@ -570,6 +900,16 @@
     "fecha": "2026-12-16"
   },
   {
+    "id": "4777067005-1797528872",
+    "titulo": "Evolving a Coding Font for Astigmatism",
+    "resumen": "Comments",
+    "url": "https://healeycodes.com/evolving-a-coding-font-for-astigmatism",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "healeycodes.com",
+    "fecha": "2026-12-16"
+  },
+  {
     "id": "396838703-1797326584",
     "titulo": "GPT-6.3 Astra is a beast at video creation and 3D modeling",
     "resumen": "Comments",
@@ -897,6 +1237,16 @@
     "categoria": "Programación",
     "origen": "autonomo",
     "fuente": "css-tricks.com",
+    "fecha": "2026-12-15"
+  },
+  {
+    "id": "7603475574-1797528872",
+    "titulo": "FreeBSD 15.2",
+    "resumen": "Comments",
+    "url": "https://www.freebsd.org/releases/15.2R/relnotes/",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "freebsd.org",
     "fecha": "2026-12-15"
   },
   {
@@ -1600,6 +1950,16 @@
     "fecha": "2026-12-13"
   },
   {
+    "id": "9415107209-1797528872",
+    "titulo": "2027 is prime year",
+    "resumen": "Comments",
+    "url": "https://community.wolfram.com/t/2027-is-prime-year/28811",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "community.wolfram.com",
+    "fecha": "2026-12-13"
+  },
+  {
     "id": "2176376-1797051551",
     "titulo": "How Diplomats See the World",
     "resumen": "Comments",
@@ -1927,6 +2287,16 @@
     "categoria": "Programación",
     "origen": "autonomo",
     "fuente": "youtube.com",
+    "fecha": "2026-12-12"
+  },
+  {
+    "id": "3405924873-1797528872",
+    "titulo": "Typography of Neon Genesis Evangelion (2019)",
+    "resumen": "Comments",
+    "url": "https://fontsinuse.com/uses/28760/neon-genesis-evangelion",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "fontsinuse.com",
     "fecha": "2026-12-12"
   },
   {

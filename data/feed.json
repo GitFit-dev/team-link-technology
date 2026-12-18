@@ -1,5 +1,35 @@
 [
   {
+    "id": "282859612-1797565363",
+    "titulo": "Mathocalypse Tracker",
+    "resumen": "Comments",
+    "url": "https://defensesindepth.bio/mathocalypse-tracker/",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "defensesindepth.bio",
+    "fecha": "2026-12-18"
+  },
+  {
+    "id": "6714867803-1797565363",
+    "titulo": "Π1: Expanding the Horizon of Physical Autonomy",
+    "resumen": "Comments",
+    "url": "https://www.pi.website/blog/pi1",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "pi.website",
+    "fecha": "2026-12-18"
+  },
+  {
+    "id": "5140665938-1797565363",
+    "titulo": "GCC, Clang and Rust string sorting is quadratically slow",
+    "resumen": "Comments",
+    "url": "https://github.com/tczajka/slow-sort",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "github.com",
+    "fecha": "2026-12-18"
+  },
+  {
     "id": "5651861078-1797481484",
     "titulo": "Linux privilege escalation on every kernel from v4.20",
     "resumen": "Comments",
@@ -355,6 +385,176 @@
     "resumen": "A newly patched critical security flaw impacting Fortinet FortiWeb has come under active exploitation in the wild. The vulnerability, tracked as CVE-2026-142383 (CVSS score: 9.8), refers to a path...",
     "url": "https://thehackernews.com/2026/12/hackers-exploit-critical-fortiweb-flaw.html",
     "categoria": "Ciberseguridad",
+    "origen": "autonomo",
+    "fuente": "thehackernews.com",
+    "fecha": "2026-12-17"
+  },
+  {
+    "id": "9088091454-1797565363",
+    "titulo": "Mistral 5 Nano and Flash",
+    "resumen": "Comments",
+    "url": "https://mistral.ai/news/mistral-5/",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "mistral.ai",
+    "fecha": "2026-12-17"
+  },
+  {
+    "id": "3173413378-1797565363",
+    "titulo": "Keycloak authentication bypass/account takeover vulnerability",
+    "resumen": "Comments",
+    "url": "https://nvd.nist.gov/vuln/detail/cve-2026-127227",
+    "categoria": "Ciberseguridad",
+    "origen": "autonomo",
+    "fuente": "nvd.nist.gov",
+    "fecha": "2026-12-17"
+  },
+  {
+    "id": "4534530379-1797565363",
+    "titulo": "Gmail \"Send as\" for third-party accounts is staying",
+    "resumen": "Comments",
+    "url": "https://support.google.com/mail/answer/17101213?hl=en",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "support.google.com",
+    "fecha": "2026-12-17"
+  },
+  {
+    "id": "9489766458-1797565363",
+    "titulo": "1Password autofill leaked name, email and partial card numbers",
+    "resumen": "Comments",
+    "url": "https://www.terra.security/blog/1leak-1password-autofill-leak",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "terra.security",
+    "fecha": "2026-12-17"
+  },
+  {
+    "id": "3247662874-1797565363",
+    "titulo": "Magnolia, a free post-quantum CA operated in Europe",
+    "resumen": "Comments",
+    "url": "https://blog.magnolia-ca.eu/hello/",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "blog.magnolia-ca.eu",
+    "fecha": "2026-12-17"
+  },
+  {
+    "id": "9776603463-1797565363",
+    "titulo": "Unshredding the Epstein Files",
+    "resumen": "Comments",
+    "url": "https://thijs.net/posts/epstein-files-unshredded",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "thijs.net",
+    "fecha": "2026-12-17"
+  },
+  {
+    "id": "7597281753-1797565363",
+    "titulo": "UK House of Lords to be scrapped in Burnham's 10-year plan",
+    "resumen": "Comments",
+    "url": "https://www.bbc.co.uk/news/live/c6n4e8gd77yrt",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "bbc.co.uk",
+    "fecha": "2026-12-17"
+  },
+  {
+    "id": "5595991725-1797565363",
+    "titulo": "Google Search now forcing login after 30 results",
+    "resumen": "Comments",
+    "url": "https://www.seroundtable.com/google-search-login-30-results-42783.html",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "seroundtable.com",
+    "fecha": "2026-12-17"
+  },
+  {
+    "id": "8341328891-1797565363",
+    "titulo": "Show HN: Kitten Red – compression ratios close to zlib -9, LZ4-like decode speed",
+    "resumen": "Comments",
+    "url": "https://github.com/FedNazar/KittenRed",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "github.com",
+    "fecha": "2026-12-17"
+  },
+  {
+    "id": "5693511676-1797565363",
+    "titulo": "BX3D Engine for NES",
+    "resumen": "Comments",
+    "url": "https://www.bxfoundry.com/bx3d/",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "bxfoundry.com",
+    "fecha": "2026-12-17"
+  },
+  {
+    "id": "8571634280-1797565363",
+    "titulo": "Sprites (YC W22) is hiring an AI harness engineer in San Francisco",
+    "resumen": "Comments",
+    "url": "https://www.workatastartup.com/jobs/131519",
+    "categoria": "IA",
+    "origen": "autonomo",
+    "fuente": "workatastartup.com",
+    "fecha": "2026-12-17"
+  },
+  {
+    "id": "7377819609-1797565363",
+    "titulo": "Show HN: Whiteboard (YC W26) – code review for the 10k-line PR",
+    "resumen": "Comments",
+    "url": "https://whiteboard.build/",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "whiteboard.build",
+    "fecha": "2026-12-17"
+  },
+  {
+    "id": "6105127268-1797565363",
+    "titulo": "Reflections on xkcd's “Internet Friends”",
+    "resumen": "Comments",
+    "url": "https://www.standingpad.org/posts/2026/12/reflections-on-xkcd-s-internet-friends/",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "standingpad.org",
+    "fecha": "2026-12-17"
+  },
+  {
+    "id": "9414052364-1797565363",
+    "titulo": "Mojo v1.3.0",
+    "resumen": "Comments",
+    "url": "https://mojolang.org/releases/v1.3.0/",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "mojolang.org",
+    "fecha": "2026-12-17"
+  },
+  {
+    "id": "3683872647-1797565363",
+    "titulo": "Show HN: My DeepSeek Harness Plugins: Kanban, Handoff, Sidecar, YAML Workflows",
+    "resumen": "Comments",
+    "url": "https://lukstei.com/dsh-plugins/",
+    "categoria": "IA",
+    "origen": "autonomo",
+    "fuente": "lukstei.com",
+    "fecha": "2026-12-17"
+  },
+  {
+    "id": "9770468500-1797565363",
+    "titulo": "Critical Node.js 26 JSON.parse Flaw Could Allow Unauthenticated Remote Code Execution",
+    "resumen": "A critical flaw in the JSON.parse() function built into Node.js 26 lets a remote attacker who can send JSON to an application crash it, no login needed. One privately reported exploit, reproduced b...",
+    "url": "https://thehackernews.com/2026/12/critical-nodejs-26-jsonparse-flaw-could.html",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "thehackernews.com",
+    "fecha": "2026-12-17"
+  },
+  {
+    "id": "8847970349-1797565363",
+    "titulo": "ThreatsDay: 18-Second Account Hijack, AI-Powered Bank Hacks, 100+ Critical Flaws and 17 More Stories",
+    "resumen": "How much work does a hacker actually have to do these days? Less than you might think. Taking over an account can be a matter of seconds. Finding vulnerable servers has become a numbers game. And A...",
+    "url": "https://thehackernews.com/2026/12/threatsday-18-second-account-hijack-ai.html",
+    "categoria": "IA",
     "origen": "autonomo",
     "fuente": "thehackernews.com",
     "fecha": "2026-12-17"
@@ -907,6 +1107,36 @@
     "categoria": "Programación",
     "origen": "autonomo",
     "fuente": "healeycodes.com",
+    "fecha": "2026-12-16"
+  },
+  {
+    "id": "7924475292-1797565363",
+    "titulo": "Internet Friends",
+    "resumen": "Comments",
+    "url": "https://xkcd.com/3338/",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "xkcd.com",
+    "fecha": "2026-12-16"
+  },
+  {
+    "id": "5668855099-1797565363",
+    "titulo": "Superconductivity in high-pressure hydrides confirmed near the ice point",
+    "resumen": "Comments",
+    "url": "https://www.mpic.de/6132695/superconductivity-in-high-pressure-hydrides",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "mpic.de",
+    "fecha": "2026-12-16"
+  },
+  {
+    "id": "7431779856-1797565363",
+    "titulo": "Elliptic Curve Discrete Logs in L[1/2, 3.4=>2]",
+    "resumen": "Comments",
+    "url": "https://hexagonmath.org/2612.03048v1",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "hexagonmath.org",
     "fecha": "2026-12-16"
   },
   {

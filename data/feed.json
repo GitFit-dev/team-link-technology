@@ -30,6 +30,316 @@
     "fecha": "2026-12-18"
   },
   {
+    "id": "50271897-1797614261",
+    "titulo": "Long Live Anna's Archive",
+    "resumen": "Comments",
+    "url": "https://murugappan.com/long-live-annas-archive/",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "murugappan.com",
+    "fecha": "2026-12-18"
+  },
+  {
+    "id": "7829934061-1797614261",
+    "titulo": "GPT‑Live‑1.2 with full-duplex video",
+    "resumen": "Comments",
+    "url": "https://openai.com/index/introducing-gpt-live-1-2/",
+    "categoria": "IA",
+    "origen": "autonomo",
+    "fuente": "openai.com",
+    "fecha": "2026-12-18"
+  },
+  {
+    "id": "5733015753-1797614261",
+    "titulo": "Gemini Helium",
+    "resumen": "Comments",
+    "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "blog.google",
+    "fecha": "2026-12-18"
+  },
+  {
+    "id": "4862231861-1797614261",
+    "titulo": "Anthropic's Rattle Language",
+    "resumen": "Comments",
+    "url": "https://github.com/anthropics/rattle",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "github.com",
+    "fecha": "2026-12-18"
+  },
+  {
+    "id": "2374021886-1797614261",
+    "titulo": "Contabo got pwned. How bad is it? They'd like to know too",
+    "resumen": "Comments",
+    "url": "https://chalmovsky.com/posts/contabo",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "chalmovsky.com",
+    "fecha": "2026-12-18"
+  },
+  {
+    "id": "710430427-1797614261",
+    "titulo": "The Future of Libjpeg-Turbo",
+    "resumen": "Comments",
+    "url": "https://github.com/libjpeg-turbo/libjpeg-turbo/discussions/959",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "github.com",
+    "fecha": "2026-12-18"
+  },
+  {
+    "id": "6232762694-1797614261",
+    "titulo": "Lies, Damned Lies, and AI Benchmarks",
+    "resumen": "Comments",
+    "url": "https://hamel.dev/blog/posts/benchmarks/",
+    "categoria": "IA",
+    "origen": "autonomo",
+    "fuente": "hamel.dev",
+    "fecha": "2026-12-18"
+  },
+  {
+    "id": "4836078352-1797614261",
+    "titulo": "The Hacker News community in your city",
+    "resumen": "Comments",
+    "url": "https://meet.hn",
+    "categoria": "Ciberseguridad",
+    "origen": "autonomo",
+    "fuente": "meet.hn",
+    "fecha": "2026-12-18"
+  },
+  {
+    "id": "6003003547-1797614261",
+    "titulo": "Using Apple's foundation models in Wolfram Language sessions",
+    "resumen": "Comments",
+    "url": "https://community.wolfram.com/t/using-apples-foundation-models-in-wolfram-language-sessions/28659",
+    "categoria": "IA",
+    "origen": "autonomo",
+    "fuente": "community.wolfram.com",
+    "fecha": "2026-12-18"
+  },
+  {
+    "id": "9232301327-1797614261",
+    "titulo": "NoModem – LTE on a $5 ESP32-S3: no modem chip, no SIM card",
+    "resumen": "Comments",
+    "url": "https://github.com/jonathanmuller/NoModem",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "github.com",
+    "fecha": "2026-12-18"
+  },
+  {
+    "id": "6641984535-1797614261",
+    "titulo": "IP address retention by ISPs approved in Germany",
+    "resumen": "Comments",
+    "url": "https://www.bundestag.de/dokumente/textarchiv/2026/kw51-de-ip-adressspeicherung-1245328",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "bundestag.de",
+    "fecha": "2026-12-18"
+  },
+  {
+    "id": "9118325532-1797614261",
+    "titulo": "Ask HN: Should HN have its own /meet page?",
+    "resumen": "Comments",
+    "url": "https://news.ycombinator.com/item?id=50950472",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "news.ycombinator.com",
+    "fecha": "2026-12-18"
+  },
+  {
+    "id": "938436757-1797614261",
+    "titulo": "Glasskube (YC S24) Is Hiring a Founding GTM in Chicago",
+    "resumen": "Comments",
+    "url": "https://www.ycombinator.com/companies/glasskube/jobs/RUjNOvW-founding-gtm",
+    "categoria": "Trabajo",
+    "origen": "autonomo",
+    "fuente": "ycombinator.com",
+    "fecha": "2026-12-18"
+  },
+  {
+    "id": "1565637463-1797614261",
+    "titulo": "Run Gemma 4 faster on desktop with new LiteRT accelerators",
+    "resumen": "Comments",
+    "url": "https://developers.googleblog.com/run-gemma-4-faster-on-desktop-with-new-litert-accelerators/",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "developers.googleblog.com",
+    "fecha": "2026-12-18"
+  },
+  {
+    "id": "4391679817-1797614261",
+    "titulo": "Open-source ~30 MB Go alternative to OpenAI Skydive",
+    "resumen": "Comments",
+    "url": "https://github.com/web-casa/divemakeup",
+    "categoria": "IA",
+    "origen": "autonomo",
+    "fuente": "github.com",
+    "fecha": "2026-12-18"
+  },
+  {
+    "id": "3373510502-1797614261",
+    "titulo": "Gemini Helium",
+    "resumen": "Comments",
+    "url": "https://docs.cloud.google.com/gemini/platform/models/gemini/helium",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "docs.cloud.google.com",
+    "fecha": "2026-12-18"
+  },
+  {
+    "id": "3642499262-1797614261",
+    "titulo": "The irony behind Anna's Archive shutdown",
+    "resumen": "Comments",
+    "url": "https://carette.xyz/posts/money_vs_justice/",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "carette.xyz",
+    "fecha": "2026-12-18"
+  },
+  {
+    "id": "2136551230-1797614261",
+    "titulo": "My first hardware project in Shenzhen",
+    "resumen": "Comments",
+    "url": "https://livingmechanisms.com/blog/piaf-in-shenzhen/",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "livingmechanisms.com",
+    "fecha": "2026-12-18"
+  },
+  {
+    "id": "8892209036-1797614261",
+    "titulo": "Nvidia's Smooth Profit Margins Deserve More Scrutiny",
+    "resumen": "Comments",
+    "url": "https://www.wsj.com/finance/investing/nvidias-smooth-profit-margins-deserve-more-scrutiny-3e3d8138",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "wsj.com",
+    "fecha": "2026-12-18"
+  },
+  {
+    "id": "4091541502-1797614261",
+    "titulo": "Formally Verifying Signal's Security at the Machine-Code Level",
+    "resumen": "Comments",
+    "url": "https://arxiv.org/abs/2612.26424",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "arxiv.org",
+    "fecha": "2026-12-18"
+  },
+  {
+    "id": "679616003-1797614262",
+    "titulo": "Critical LiteLLM Proxy Flaws Enable Admin Takeover and AI Provider API Key Theft",
+    "resumen": "Flaws in the LiteLLM proxy could let a caller with any valid key take full administrative control of the gateway and read the secrets it holds, including AI provider keys and its master key, the pr...",
+    "url": "https://thehackernews.com/2026/12/critical-litellm-proxy-flaws-enable.html",
+    "categoria": "IA",
+    "origen": "autonomo",
+    "fuente": "thehackernews.com",
+    "fecha": "2026-12-18"
+  },
+  {
+    "id": "3493168524-1797614262",
+    "titulo": "Suspected Iranian Hackers Use Fake Atlantic Council and CBS News Sites to Deliver Backdoors",
+    "resumen": "A suspected Iranian cyber espionage campaign has leveraged fake Atlantic Council and CBS News pages to host macOS and Windows backdoors, according to new findings from Iru. It's assessed that the g...",
+    "url": "https://thehackernews.com/2026/12/suspected-iranian-hackers-use-fake.html",
+    "categoria": "Ciberseguridad",
+    "origen": "autonomo",
+    "fuente": "thehackernews.com",
+    "fecha": "2026-12-18"
+  },
+  {
+    "id": "7213466167-1797614262",
+    "titulo": "How to Prove Your AI Guardrails Stop Real Attacks",
+    "resumen": "Security teams test their firewalls, EDR systems, and email gateways on a schedule, because experience has taught them that a configured control is not necessarily an effective one. The controls ar...",
+    "url": "https://thehackernews.com/2026/12/how-to-prove-your-ai-guardrails-stop.html",
+    "categoria": "Ciberseguridad",
+    "origen": "autonomo",
+    "fuente": "thehackernews.com",
+    "fecha": "2026-12-18"
+  },
+  {
+    "id": "567544902-1797614262",
+    "titulo": "Apache Traffic Server Patches 39 Vulnerabilities, Including Two CVSS 3.1 Flaws Scoring 10.0",
+    "resumen": "The Apache Software Foundation has fixed 39 security flaws in Apache Traffic Server, an open-source caching proxy that sits in front of websites and content delivery networks. Two of the most serio...",
+    "url": "https://thehackernews.com/2026/12/apache-traffic-server-patches-39.html",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "thehackernews.com",
+    "fecha": "2026-12-18"
+  },
+  {
+    "id": "7089140602-1797614262",
+    "titulo": "CISA Flags 21 Flaws Under Active Attack, Including PingAM, Barracuda ESG, and Drupal",
+    "resumen": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) has added three security flaws impacting Ping Identity PingAM, Barracuda Email Security Gateway (ESG), and Drupal Core to its Known...",
+    "url": "https://thehackernews.com/2026/12/cisa-flags-21-flaws-under-active-attack.html",
+    "categoria": "Ciberseguridad",
+    "origen": "autonomo",
+    "fuente": "thehackernews.com",
+    "fecha": "2026-12-18"
+  },
+  {
+    "id": "729839156-1797614262",
+    "titulo": "1Password Hack Began With a Fake Job Interview and Led to Customer Account Data Theft",
+    "resumen": "An attacker used a stolen developer token to push unreviewed code to one of 1Password's production services and download customer account records before responders rolled the service back, the pass...",
+    "url": "https://thehackernews.com/2026/12/1password-hack-began-with-fake-job.html",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "thehackernews.com",
+    "fecha": "2026-12-18"
+  },
+  {
+    "id": "9067129503-1797614262",
+    "titulo": "Hackers Exploit Two More Acronis Backup Flaws in cPanel Privilege Escalation Attacks",
+    "resumen": "Attackers have used two more flaws in the Acronis Backup plugin for cPanel & WHM in \"limited, targeted attacks,\" Acronis, the backup and data protection company, said this week. Both are high-sever...",
+    "url": "https://thehackernews.com/2026/12/hackers-exploit-two-more-acronis-backup.html",
+    "categoria": "Ciberseguridad",
+    "origen": "autonomo",
+    "fuente": "thehackernews.com",
+    "fecha": "2026-12-18"
+  },
+  {
+    "id": "8838923749-1797614262",
+    "titulo": "Critical ServiceNow AI Platform Bug Exploited in Attacks Allows Unauthenticated Code Execution",
+    "resumen": "ServiceNow has shipped updates to fix three security flaws in the ServiceNow AI Platform, including one critical-rated flaw that could allow arbitrary code execution on an affected instance. Tracke...",
+    "url": "https://thehackernews.com/2026/12/critical-servicenow-ai-platform-bug.html",
+    "categoria": "Ciberseguridad",
+    "origen": "autonomo",
+    "fuente": "thehackernews.com",
+    "fecha": "2026-12-18"
+  },
+  {
+    "id": "6142894607-1797614262",
+    "titulo": "SonicWall Warns of Suspected Exploitation Attempts Targeting Critical SMA 1000 Vulnerability",
+    "resumen": "SonicWall has released security fixes to address a critical vulnerability impacting SMA 1000 Series appliances that's believed to have witnessed exploitation attempts in the wild. The vulnerability...",
+    "url": "https://thehackernews.com/2026/12/sonicwall-warns-of-suspected.html",
+    "categoria": "Ciberseguridad",
+    "origen": "autonomo",
+    "fuente": "thehackernews.com",
+    "fecha": "2026-12-18"
+  },
+  {
+    "id": "5273859401-1797614262",
+    "titulo": "Critical VMware Flaws Could Enable VM Escape and Arbitrary Code Execution on Hosts",
+    "resumen": "Broadcom on Thursday released updates to address 13 security vulnerabilities impacting VMware ESX, vCenter, Workstation, Fusion, and Remote Console, including three critical-severity issues that co...",
+    "url": "https://thehackernews.com/2026/12/four-critical-vmware-flaws-could-enable.html",
+    "categoria": "Ciberseguridad",
+    "origen": "autonomo",
+    "fuente": "thehackernews.com",
+    "fecha": "2026-12-18"
+  },
+  {
+    "id": "8332365875-1797614262",
+    "titulo": "Relentlessly Curious Payments Operations Specialist",
+    "resumen": "About Us We’re YNAB (“why-nab”), a fintech company with a mission: to help people get good at money so they never worry about money again . For over 20 years, YNAB has been changing lives—and peopl...",
+    "url": "https://remotive.com/remote-jobs/finance/relentlessly-curious-payments-operations-specialist-2091220",
+    "categoria": "Trabajo",
+    "origen": "autonomo",
+    "fuente": "remotive.com",
+    "fecha": "2026-12-17T08:53:56"
+  },
+  {
     "id": "5651861078-1797481484",
     "titulo": "Linux privilege escalation on every kernel from v4.20",
     "resumen": "Comments",
@@ -557,6 +867,26 @@
     "categoria": "IA",
     "origen": "autonomo",
     "fuente": "thehackernews.com",
+    "fecha": "2026-12-17"
+  },
+  {
+    "id": "1511894385-1797614261",
+    "titulo": "Trees Before Trees: A Natural History of Billions of Years of Plant Evolution",
+    "resumen": "Comments",
+    "url": "https://lithub.com/trees-before-trees-a-natural-history-of-billions-of-years-of-plant-evolution/",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "lithub.com",
+    "fecha": "2026-12-17"
+  },
+  {
+    "id": "4697196994-1797614261",
+    "titulo": "Surprise find of pristine galaxy promises insights into first star formation",
+    "resumen": "Comments",
+    "url": "https://www.mpia.de/news/science/2026-12-pristine-galaxy",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "mpia.de",
     "fecha": "2026-12-17"
   },
   {

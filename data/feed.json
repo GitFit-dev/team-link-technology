@@ -30,6 +30,136 @@
     "fecha": "2026-12-19"
   },
   {
+    "id": "2452389630-1797697594",
+    "titulo": "Anthropic is becoming one of the greatest threats to scientific freedom",
+    "resumen": "Comments",
+    "url": "https://twitter.com/mark_k/status/2134189805395120497",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "twitter.com",
+    "fecha": "2026-12-19"
+  },
+  {
+    "id": "1992492979-1797697594",
+    "titulo": "The Wastefulness of Tech",
+    "resumen": "Comments",
+    "url": "https://tadaima.bearblog.dev/buy-buy-buy-consume-consume-consume/",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "tadaima.bearblog.dev",
+    "fecha": "2026-12-19"
+  },
+  {
+    "id": "7554165464-1797697594",
+    "titulo": "Wix refunded my com domain transfer, locked my account, and now claims ownership",
+    "resumen": "Comments",
+    "url": "https://news.ycombinator.com/item?id=50962809",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "news.ycombinator.com",
+    "fecha": "2026-12-19"
+  },
+  {
+    "id": "3468666981-1797697594",
+    "titulo": "Former employees say OpenAI and Anthropic prioritized winning over safety",
+    "resumen": "Comments",
+    "url": "https://www.npr.org/2026/12/19/nx-s1-6081685/openai-anthropic-prioritized-winning-over-safety",
+    "categoria": "IA",
+    "origen": "autonomo",
+    "fuente": "npr.org",
+    "fecha": "2026-12-19"
+  },
+  {
+    "id": "7722767321-1797697594",
+    "titulo": "Low Tech Webring Directory",
+    "resumen": "Comments",
+    "url": "https://emreed.net/LowTech_Directory",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "emreed.net",
+    "fecha": "2026-12-19"
+  },
+  {
+    "id": "4886976466-1797697594",
+    "titulo": "Semantic Versioning Is Dead",
+    "resumen": "Comments",
+    "url": "https://mike.daless.io/posts/2026/12/semantic-versioning-is-dead.html",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "mike.daless.io",
+    "fecha": "2026-12-19"
+  },
+  {
+    "id": "3031614063-1797697594",
+    "titulo": "Gitlab.com now supports post-quantum SSH keys",
+    "resumen": "Comments",
+    "url": "https://about.gitlab.com/blog/gitlabcom-now-supports-post-quantum-ssh/",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "about.gitlab.com",
+    "fecha": "2026-12-19"
+  },
+  {
+    "id": "3685709953-1797697594",
+    "titulo": "Self-hosting your own media considered harmful according to YouTube (2025)",
+    "resumen": "Comments",
+    "url": "https://www.jeffgeerling.com/blog/2025/self-hosting-your-own-media-considered-harmful-updated/",
+    "categoria": "IA",
+    "origen": "autonomo",
+    "fuente": "jeffgeerling.com",
+    "fecha": "2026-12-19"
+  },
+  {
+    "id": "4605503113-1797697594",
+    "titulo": "1Password to Ditch Corporate Linux Devices After Fake Job Led to Breach",
+    "resumen": "Comments",
+    "url": "https://m.slashdot.org/story/459730",
+    "categoria": "Trabajo",
+    "origen": "autonomo",
+    "fuente": "m.slashdot.org",
+    "fecha": "2026-12-19"
+  },
+  {
+    "id": "6060252497-1797697594",
+    "titulo": "FUTO",
+    "resumen": "Comments",
+    "url": "https://futo.tech",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "futo.tech",
+    "fecha": "2026-12-19"
+  },
+  {
+    "id": "579078383-1797697595",
+    "titulo": "Google Finds New Way to Trigger Critical Linux Kernel Flaw Without Multipath TCP",
+    "resumen": "A critical flaw in the Linux kernel's TCP code has been triggered over a single ordinary TCP connection, in a lab test that Google Project Zero researcher Jann Horn published yesterday. The result...",
+    "url": "https://thehackernews.com/2026/12/google-finds-new-way-to-trigger.html",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "thehackernews.com",
+    "fecha": "2026-12-19"
+  },
+  {
+    "id": "9192144675-1797697595",
+    "titulo": "Five Fake Meta Muse Apps on Apple's App Store Hijack Facebook Accounts Despite 2FA",
+    "resumen": "Meta is introducing a new optional feature called Interests to its Muse artificial intelligence (AI) agent that lets it share users' interests and shopping preferences with Facebook and Instagram....",
+    "url": "https://thehackernews.com/2026/12/five-fake-meta-muse-apps-on-apples-app.html",
+    "categoria": "IA",
+    "origen": "autonomo",
+    "fuente": "thehackernews.com",
+    "fecha": "2026-12-19"
+  },
+  {
+    "id": "4697939194-1797697595",
+    "titulo": "Hackers Exploit Two Acronis Backup Plugin Flaws Threatening Linux Hosting Servers",
+    "resumen": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA), on Friday, added two high-severity security vulnerabilities impacting impacting Acronis Backup plugin for cPanel and WebHost Manage...",
+    "url": "https://thehackernews.com/2026/12/hackers-exploit-two-acronis-backup.html",
+    "categoria": "Ciberseguridad",
+    "origen": "autonomo",
+    "fuente": "thehackernews.com",
+    "fecha": "2026-12-19"
+  },
+  {
     "id": "282859612-1797565363",
     "titulo": "Mathocalypse Tracker",
     "resumen": "Comments",
@@ -527,6 +657,16 @@
     "categoria": "Ciberseguridad",
     "origen": "autonomo",
     "fuente": "thehackernews.com",
+    "fecha": "2026-12-18"
+  },
+  {
+    "id": "6847922433-1797697594",
+    "titulo": "Lisperati 1000 DIY handheld computer",
+    "resumen": "Comments",
+    "url": "https://github.com/drcode/lisperati-1000-diy",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "github.com",
     "fecha": "2026-12-18"
   },
   {
@@ -1097,6 +1237,26 @@
     "categoria": "Programación",
     "origen": "autonomo",
     "fuente": "apnews.com",
+    "fecha": "2026-12-17"
+  },
+  {
+    "id": "7294868690-1797697594",
+    "titulo": "UWS Woman Still Lives with 2 Turtles She Saved from Soup in 1975",
+    "resumen": "Comments",
+    "url": "https://www.westsiderag.com/2026/12/07/uws-woman-saved-2-turtles-from-becoming-soup-at-citarella-in-1975-51-years-later-they-still-live-with-her",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "westsiderag.com",
+    "fecha": "2026-12-17"
+  },
+  {
+    "id": "8452274629-1797697594",
+    "titulo": "The Interactive Guide to Unicycling",
+    "resumen": "Comments",
+    "url": "https://vale.rocks/posts/unicycle-guide",
+    "categoria": "Tips",
+    "origen": "autonomo",
+    "fuente": "vale.rocks",
     "fecha": "2026-12-17"
   },
   {
@@ -1710,6 +1870,56 @@
     "fecha": "2026-12-16"
   },
   {
+    "id": "3188460547-1797697594",
+    "titulo": "What Happened to 3dfx",
+    "resumen": "Comments",
+    "url": "https://dfarq.homeip.net/why-3dfx-failed-in-the-year-2000/",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "dfarq.homeip.net",
+    "fecha": "2026-12-16"
+  },
+  {
+    "id": "3290141191-1797697594",
+    "titulo": "The Missing IBM Slides",
+    "resumen": "Comments",
+    "url": "https://mylesmarino.com/posts/ibm",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "mylesmarino.com",
+    "fecha": "2026-12-16"
+  },
+  {
+    "id": "8716019927-1797697594",
+    "titulo": "Is This a Pigeon? (×300)",
+    "resumen": "Comments",
+    "url": "https://johnlian.net/posts/wingdex/",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "johnlian.net",
+    "fecha": "2026-12-16"
+  },
+  {
+    "id": "8465209880-1797697594",
+    "titulo": "PureDarwin 2026.12: A Fresh Start",
+    "resumen": "Comments",
+    "url": "https://puredarwin.org/news/PureDarwin-2026-12-A-Fresh-Start.html",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "puredarwin.org",
+    "fecha": "2026-12-16"
+  },
+  {
+    "id": "6321677250-1797697594",
+    "titulo": "Encrypted WebRTC calls can still reveal when you are speaking (RFC 6464)",
+    "resumen": "Comments",
+    "url": "https://github.com/UmberaAPP/UMBERA/tree/main/research/call-pause-leak",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "github.com",
+    "fecha": "2026-12-16"
+  },
+  {
     "id": "396838703-1797326584",
     "titulo": "GPT-6.3 Astra is a beast at video creation and 3D modeling",
     "resumen": "Comments",
@@ -2067,6 +2277,16 @@
     "categoria": "Programación",
     "origen": "autonomo",
     "fuente": "youtube.com",
+    "fecha": "2026-12-15"
+  },
+  {
+    "id": "6278838474-1797697594",
+    "titulo": "Big Boy's eReader on an ESP32",
+    "resumen": "Comments",
+    "url": "https://calmpilot.ink/",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "calmpilot.ink",
     "fecha": "2026-12-15"
   },
   {

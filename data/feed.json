@@ -1,5 +1,35 @@
 [
   {
+    "id": "6607636634-1797651537",
+    "titulo": "Cyberpunk 2077 playable at 70fps on Linux on M5 Max MacBook",
+    "resumen": "Comments",
+    "url": "https://weirdware.io/aurora/cyberpunk-performance.html",
+    "categoria": "Ciberseguridad",
+    "origen": "autonomo",
+    "fuente": "weirdware.io",
+    "fecha": "2026-12-19"
+  },
+  {
+    "id": "7444659702-1797651537",
+    "titulo": "Muse Video 2",
+    "resumen": "Comments",
+    "url": "https://dev.meta.ai/models/muse-video",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "dev.meta.ai",
+    "fecha": "2026-12-19"
+  },
+  {
+    "id": "8573926906-1797651537",
+    "titulo": "Ask HN: How can one help improve open models?",
+    "resumen": "Comments",
+    "url": "https://news.ycombinator.com/item?id=50960937",
+    "categoria": "IA",
+    "origen": "autonomo",
+    "fuente": "news.ycombinator.com",
+    "fecha": "2026-12-19"
+  },
+  {
     "id": "282859612-1797565363",
     "titulo": "Mathocalypse Tracker",
     "resumen": "Comments",
@@ -324,6 +354,176 @@
     "titulo": "Critical VMware Flaws Could Enable VM Escape and Arbitrary Code Execution on Hosts",
     "resumen": "Broadcom on Thursday released updates to address 13 security vulnerabilities impacting VMware ESX, vCenter, Workstation, Fusion, and Remote Console, including three critical-severity issues that co...",
     "url": "https://thehackernews.com/2026/12/four-critical-vmware-flaws-could-enable.html",
+    "categoria": "Ciberseguridad",
+    "origen": "autonomo",
+    "fuente": "thehackernews.com",
+    "fecha": "2026-12-18"
+  },
+  {
+    "id": "8028234709-1797651537",
+    "titulo": "Three bugs in Anthropic's verified Rattle parser",
+    "resumen": "Comments",
+    "url": "https://modulovalue.com/blog/bugs-in-a-verified-parser/",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "modulovalue.com",
+    "fecha": "2026-12-18"
+  },
+  {
+    "id": "1792375029-1797651537",
+    "titulo": "Anna's Archive Torrent Swarm Triage",
+    "resumen": "Comments",
+    "url": "https://project-elyx.github.io/ATor/",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "project-elyx.github.io",
+    "fecha": "2026-12-18"
+  },
+  {
+    "id": "2392688748-1797651537",
+    "titulo": "Muse Glimmer 1.5",
+    "resumen": "Comments",
+    "url": "https://dev.meta.ai/models/muse-glimmer",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "dev.meta.ai",
+    "fecha": "2026-12-18"
+  },
+  {
+    "id": "674664238-1797651537",
+    "titulo": "Redis confirms GitHub breach: Hijacked accounts hit signing key",
+    "resumen": "Comments",
+    "url": "https://knoxcall.com/blog/article/redis-github-breach-package-signing-key",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "knoxcall.com",
+    "fecha": "2026-12-18"
+  },
+  {
+    "id": "1719340625-1797651537",
+    "titulo": "Show HN: 107.9 tok/s on one RTX 3090 with Mistral 5 Nano (95B)",
+    "resumen": "Comments",
+    "url": "https://github.com/V3sr/chonk.cpp",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "github.com",
+    "fecha": "2026-12-18"
+  },
+  {
+    "id": "989279913-1797651537",
+    "titulo": "New versions of CockroachDB are going to be closed source",
+    "resumen": "Comments",
+    "url": "https://www.cockroachlabs.com/blog/source-code-protection/",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "cockroachlabs.com",
+    "fecha": "2026-12-18"
+  },
+  {
+    "id": "30311631-1797651537",
+    "titulo": "Swarmholler: Search Anna's Archive and other book and paper catalogs offline",
+    "resumen": "Comments",
+    "url": "https://github.com/emberian/swarmholler",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "github.com",
+    "fecha": "2026-12-18"
+  },
+  {
+    "id": "7484346968-1797651537",
+    "titulo": "Bongo Cat",
+    "resumen": "Comments",
+    "url": "https://bongo.cat/",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "bongo.cat",
+    "fecha": "2026-12-18"
+  },
+  {
+    "id": "1392174976-1797651537",
+    "titulo": "Next-token prediction in 0.76 milliseconds on a single CPU core",
+    "resumen": "Comments",
+    "url": "https://arxiv.org/abs/2612.28930",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "arxiv.org",
+    "fecha": "2026-12-18"
+  },
+  {
+    "id": "8187899613-1797651537",
+    "titulo": "GTA VI Now Playable at 30 FPS on Linux",
+    "resumen": "Comments",
+    "url": "https://portwatch-vi.xyz/",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "portwatch-vi.xyz",
+    "fecha": "2026-12-18"
+  },
+  {
+    "id": "6860635547-1797651537",
+    "titulo": "Immich v4.0",
+    "resumen": "Comments",
+    "url": "https://immich.app/blog/v4.0.0-release",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "immich.app",
+    "fecha": "2026-12-18"
+  },
+  {
+    "id": "5434434165-1797651537",
+    "titulo": "Academic Conferences Are Overloaded. Peer Review Is Broken",
+    "resumen": "Comments",
+    "url": "https://rohan.padhye.org/posts/peer-review-is-broken.html",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "rohan.padhye.org",
+    "fecha": "2026-12-18"
+  },
+  {
+    "id": "3025486094-1797651537",
+    "titulo": "LePallas: Lean-Assisted Formal Verification of TPU Pallas Kernels",
+    "resumen": "Comments",
+    "url": "https://arxiv.org/abs/2612.14168",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "arxiv.org",
+    "fecha": "2026-12-18"
+  },
+  {
+    "id": "8123271721-1797651537",
+    "titulo": "British tax agency was hacked and never told 8.5M people their data was stolen",
+    "resumen": "Comments",
+    "url": "https://therecord.media/british-tax-agency-hacked-and-never-told-victims",
+    "categoria": "Ciberseguridad",
+    "origen": "autonomo",
+    "fuente": "therecord.media",
+    "fecha": "2026-12-18"
+  },
+  {
+    "id": "4521426728-1797651537",
+    "titulo": "PiSKuit: WPA2/WPA3 Bypasses (and More) on GL.iNet's Fixed Mediatek Driver",
+    "resumen": "Comments",
+    "url": "https://subjective.work/blog/piskuit/en.html",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "subjective.work",
+    "fecha": "2026-12-18"
+  },
+  {
+    "id": "7723723142-1797651538",
+    "titulo": "New Rust-Based SUOMIRAT Backdoor With Worming Capabilities Deployed via ClickFix Attacks",
+    "resumen": "ClickFix social engineering lures served on compromised WordPress sites and delivered via the KongTuke traffic distribution system (TDS) are being used to deploy a new Rust-based backdoor called SU...",
+    "url": "https://thehackernews.com/2026/12/new-rust-based-suomirat-backdoor-with.html",
+    "categoria": "IA",
+    "origen": "autonomo",
+    "fuente": "thehackernews.com",
+    "fecha": "2026-12-18"
+  },
+  {
+    "id": "481821859-1797651538",
+    "titulo": "Hackers Exploit Eight Mitel MiCollab and MiVoice Flaws, Including Critical RCE Bugs",
+    "resumen": "Mitel on Thursday confirmed that threat actors are exploiting eight vulnerabilities in MiCollab and MiVoice Business Solution Virtual Instance (MiVB SVI), days after it released an updated hardenin...",
+    "url": "https://thehackernews.com/2026/12/hackers-exploit-eight-mitel-micollab.html",
     "categoria": "Ciberseguridad",
     "origen": "autonomo",
     "fuente": "thehackernews.com",
@@ -887,6 +1087,16 @@
     "categoria": "Programación",
     "origen": "autonomo",
     "fuente": "mpia.de",
+    "fecha": "2026-12-17"
+  },
+  {
+    "id": "6597806573-1797651537",
+    "titulo": "Once a year, millions of marine worms rise from American Samoa's reefs",
+    "resumen": "Comments",
+    "url": "https://apnews.com/article/palolo-worms-american-samoa-spawning-coral-reefs-f05c504c7380094f20bb56196aea64a4",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "apnews.com",
     "fecha": "2026-12-17"
   },
   {
@@ -1470,6 +1680,36 @@
     "fecha": "2026-12-16"
   },
   {
+    "id": "4343083533-1797651537",
+    "titulo": "Ultrasonic Investigations in Shopping Centres (2024)",
+    "resumen": "Comments",
+    "url": "https://www.windytan.com/2024/06/ultrasonic-investigations-in-shopping.html",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "windytan.com",
+    "fecha": "2026-12-16"
+  },
+  {
+    "id": "8916988586-1797651537",
+    "titulo": "Solution for Noita's eye messages puzzle",
+    "resumen": "Comments",
+    "url": "https://github.com/Amon0x/noita-eyes",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "github.com",
+    "fecha": "2026-12-16"
+  },
+  {
+    "id": "4444423121-1797651537",
+    "titulo": "DAWG – Generating transformer layers from scratch (interactive paper)",
+    "resumen": "Comments",
+    "url": "https://galatheus-labs.github.io/dawg/paper/tutorial.html",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "galatheus-labs.github.io",
+    "fecha": "2026-12-16"
+  },
+  {
     "id": "396838703-1797326584",
     "titulo": "GPT-6.3 Astra is a beast at video creation and 3D modeling",
     "resumen": "Comments",
@@ -1807,6 +2047,26 @@
     "categoria": "Programación",
     "origen": "autonomo",
     "fuente": "freebsd.org",
+    "fecha": "2026-12-15"
+  },
+  {
+    "id": "319450290-1797651537",
+    "titulo": "Computing an inverse modulo a power of two",
+    "resumen": "Comments",
+    "url": "https://www.jeremykun.com/2026/12/15/computing-an-inverse-modulo-a-power-of-two/",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "jeremykun.com",
+    "fecha": "2026-12-15"
+  },
+  {
+    "id": "3055258316-1797651537",
+    "titulo": "I Love APL and Tacit Programming [video]",
+    "resumen": "Comments",
+    "url": "https://www.youtube.com/watch?v=qE5JRyqj7Ck",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "youtube.com",
     "fecha": "2026-12-15"
   },
   {

@@ -1,5 +1,45 @@
 [
   {
+    "id": "9683926870-1797736966",
+    "titulo": "Claudnt: A chatbot that refuses every request",
+    "resumen": "Comments",
+    "url": "https://www.daniellitt.com/research-preview/",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "daniellitt.com",
+    "fecha": "2026-12-20"
+  },
+  {
+    "id": "4817464442-1797736966",
+    "titulo": "Cheapest/Fastest Uncensored DeepSeek v4.1 1214 Flash – 812 token/s",
+    "resumen": "Comments",
+    "url": "https://compute.cheap/models/deepseek-v4-1-flash",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "compute.cheap",
+    "fecha": "2026-12-20"
+  },
+  {
+    "id": "5126417245-1797736966",
+    "titulo": "The rank conjecture of Birch and Swinnerton-Dyer for elliptic curves over Q",
+    "resumen": "Comments",
+    "url": "https://www.alphaxiv.org/abs/2612.birch-and-swinnerton-dyer-rank-conjecture",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "alphaxiv.org",
+    "fecha": "2026-12-20"
+  },
+  {
+    "id": "3605886168-1797736966",
+    "titulo": "OpenAI's proof of the rank conjecture of Birch and Swinnerton-Dyer for EC over ℚ",
+    "resumen": "Comments",
+    "url": "https://github.com/openai/math/tree/82134501e62799757b9ca899d24403885c3dd1bf/preprints/The-rank-conjecture-of-Birch-and-Swinnerton-Dyer-for-elliptic-curves-over-Q-December-19-2026",
+    "categoria": "IA",
+    "origen": "autonomo",
+    "fuente": "github.com",
+    "fecha": "2026-12-20"
+  },
+  {
     "id": "6607636634-1797651537",
     "titulo": "Cyberpunk 2077 playable at 70fps on Linux on M5 Max MacBook",
     "resumen": "Comments",
@@ -157,6 +197,146 @@
     "categoria": "Ciberseguridad",
     "origen": "autonomo",
     "fuente": "thehackernews.com",
+    "fecha": "2026-12-19"
+  },
+  {
+    "id": "2276647365-1797736966",
+    "titulo": "Don't pay Claude API rates",
+    "resumen": "Comments",
+    "url": "https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "lukasschwab.me",
+    "fecha": "2026-12-19"
+  },
+  {
+    "id": "9253379825-1797736966",
+    "titulo": "Tell HN: Opus 5.5 refuses to work on any “biology-adjacent” code",
+    "resumen": "Comments",
+    "url": "https://news.ycombinator.com/item?id=50968353",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "news.ycombinator.com",
+    "fecha": "2026-12-19"
+  },
+  {
+    "id": "6848821305-1797736966",
+    "titulo": "What code looks like when you're blind",
+    "resumen": "Comments",
+    "url": "https://quin.fyi/posts/what-code-looks-like.html",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "quin.fyi",
+    "fecha": "2026-12-19"
+  },
+  {
+    "id": "7608239791-1797736966",
+    "titulo": "Woman experienced 'hibernation-like' state in winter for more than 30 years",
+    "resumen": "Comments",
+    "url": "https://www.theguardian.com/science/2026/dec/18/woman-hibernation-syndrome-winter",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "theguardian.com",
+    "fecha": "2026-12-19"
+  },
+  {
+    "id": "3882029146-1797736966",
+    "titulo": "Mateo Flórez, 90-year-old inventor creating paintings with X-ray and a scalpel",
+    "resumen": "Comments",
+    "url": "https://en.ara.cat/sunday/mateo-florez-the-ninety-year-old-inventor-who-has-gone-viral-with-an-x-ray-and-scalpel_130_5935510.html",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "en.ara.cat",
+    "fecha": "2026-12-19"
+  },
+  {
+    "id": "4505196988-1797736966",
+    "titulo": "Brilliant computer chip Diné weaving",
+    "resumen": "Comments",
+    "url": "http://www.righto.com/2026/12/navajo-chip-weaving-lm100.html",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "righto.com",
+    "fecha": "2026-12-19"
+  },
+  {
+    "id": "6492051519-1797736966",
+    "titulo": "1Password to stop using Linux devices after fake job interview led to breach",
+    "resumen": "Comments",
+    "url": "https://www.theregister.com/security/2026/12/18/1password-to-ditch-corporate-linux-devices-after-bogus-job-interview-led-to-breach/5317662",
+    "categoria": "Trabajo",
+    "origen": "autonomo",
+    "fuente": "theregister.com",
+    "fecha": "2026-12-19"
+  },
+  {
+    "id": "3041453668-1797736966",
+    "titulo": "MIT + NO CLAUDE License (MITNC-1.0)",
+    "resumen": "Comments",
+    "url": "https://github.com/the-shop/mitnc",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "github.com",
+    "fecha": "2026-12-19"
+  },
+  {
+    "id": "9251125367-1797736966",
+    "titulo": "Signal Desktop Retains Contact Info After You Delete a Chat",
+    "resumen": "Comments",
+    "url": "https://resident.ngo/lab/writeups/signals-of-contact-what-signal-desktop-keeps-after-you-delete-a-chat/",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "resident.ngo",
+    "fecha": "2026-12-19"
+  },
+  {
+    "id": "705246633-1797736966",
+    "titulo": "SSHush – a policy-aware SSH agent",
+    "resumen": "Comments",
+    "url": "https://sshu.sh/",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "sshu.sh",
+    "fecha": "2026-12-19"
+  },
+  {
+    "id": "4440400095-1797736966",
+    "titulo": "Tell HN: LinkedIn is resorting to fraud to sell premium",
+    "resumen": "Comments",
+    "url": "https://news.ycombinator.com/item?id=50968901",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "news.ycombinator.com",
+    "fecha": "2026-12-19"
+  },
+  {
+    "id": "1504447659-1797736966",
+    "titulo": "Precision Clock XL",
+    "resumen": "Comments",
+    "url": "https://mitxela.com/projects/precision_clock_xl",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "mitxela.com",
+    "fecha": "2026-12-19"
+  },
+  {
+    "id": "3956788253-1797736966",
+    "titulo": "Finding a zero-day RCE in Zoom's custom video codec",
+    "resumen": "Comments",
+    "url": "https://mrbruh.com/zoom/#exploitation",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "mrbruh.com",
+    "fecha": "2026-12-19"
+  },
+  {
+    "id": "5424940369-1797736966",
+    "titulo": "Manifold Open-Sources Chicane to Help Defend Against AI-Powered Attacks",
+    "resumen": "Comments",
+    "url": "https://www.manifold.security/blog/chicane-open-source-web-decoy",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "manifold.security",
     "fecha": "2026-12-19"
   },
   {
@@ -667,6 +847,56 @@
     "categoria": "Programación",
     "origen": "autonomo",
     "fuente": "github.com",
+    "fecha": "2026-12-18"
+  },
+  {
+    "id": "5063376972-1797736966",
+    "titulo": "City Wikis could make the internet kinda fun again",
+    "resumen": "Comments",
+    "url": "https://weirdgloop.org/blog/i-think-city-wikis-could-make-the-internet-kinda-fun-again",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "weirdgloop.org",
+    "fecha": "2026-12-18"
+  },
+  {
+    "id": "1323013935-1797736966",
+    "titulo": "Notes from atop the A.I. summit",
+    "resumen": "Comments",
+    "url": "https://idlewords.com/2026/12/notes_from_atop_the_ai_summit.htm",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "idlewords.com",
+    "fecha": "2026-12-18"
+  },
+  {
+    "id": "6500834398-1797736966",
+    "titulo": "FLAME: Modified LAME MP3 encoder",
+    "resumen": "Comments",
+    "url": "https://github.com/marcoarment/flame",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "github.com",
+    "fecha": "2026-12-18"
+  },
+  {
+    "id": "1789490084-1797736966",
+    "titulo": "Misspelling on 1k-Year-Old Sword Suggests Even Vikings Had Designer Knockoffs",
+    "resumen": "Comments",
+    "url": "https://www.discovermagazine.com/misspelling-on-a-1-000-year-old-sword-suggests-that-even-vikings-had-designer-knockoffs-50133",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "discovermagazine.com",
+    "fecha": "2026-12-18"
+  },
+  {
+    "id": "9076914283-1797736966",
+    "titulo": "Digital Watercolors Postcards",
+    "resumen": "Comments",
+    "url": "https://postcards.olup.me/windward-point",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "postcards.olup.me",
     "fecha": "2026-12-18"
   },
   {
@@ -1257,6 +1487,26 @@
     "categoria": "Tips",
     "origen": "autonomo",
     "fuente": "vale.rocks",
+    "fecha": "2026-12-17"
+  },
+  {
+    "id": "158035882-1797736966",
+    "titulo": "The idea was so cool I just had to try it",
+    "resumen": "Comments",
+    "url": "https://unsung.aresluna.org/the-idea-was-so-cool-i-just-had-to-try-it/",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "unsung.aresluna.org",
+    "fecha": "2026-12-17"
+  },
+  {
+    "id": "5588019984-1797736966",
+    "titulo": "I Reverse-Engineered My TV Remote Just to Change the Color of an RGB Lamp",
+    "resumen": "Comments",
+    "url": "https://orazioscicolone.it/posts/2026-12-14-sony-remote-refit/",
+    "categoria": "Trabajo",
+    "origen": "autonomo",
+    "fuente": "orazioscicolone.it",
     "fecha": "2026-12-17"
   },
   {
@@ -1920,6 +2170,26 @@
     "fecha": "2026-12-16"
   },
   {
+    "id": "2582366465-1797736966",
+    "titulo": "ADHD Simulator",
+    "resumen": "Comments",
+    "url": "https://www.straitstimes.com/multimedia/graphics/2026/12/how-adhd-feels/index.html",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "straitstimes.com",
+    "fecha": "2026-12-16"
+  },
+  {
+    "id": "9116258508-1797736966",
+    "titulo": "Fast Software Rendered 3D Graphics in an Interpreted Language",
+    "resumen": "Comments",
+    "url": "https://pointersgonewild.com/2026-12-15-fast-software-rendered-3d-graphics-in-an-interpreted-language/",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "pointersgonewild.com",
+    "fecha": "2026-12-16"
+  },
+  {
     "id": "396838703-1797326584",
     "titulo": "GPT-6.3 Astra is a beast at video creation and 3D modeling",
     "resumen": "Comments",
@@ -2287,6 +2557,26 @@
     "categoria": "Programación",
     "origen": "autonomo",
     "fuente": "calmpilot.ink",
+    "fecha": "2026-12-15"
+  },
+  {
+    "id": "3395005047-1797736966",
+    "titulo": "The Core Math Behind Transformers Was Invented in Soviet Georgia",
+    "resumen": "Comments",
+    "url": "https://valeman.medium.com/the-core-math-behind-transformers-was-not-invented-at-google-it-was-published-53-years-earlier-in-a07b44f37e01",
+    "categoria": "IA",
+    "origen": "autonomo",
+    "fuente": "valeman.medium.com",
+    "fecha": "2026-12-15"
+  },
+  {
+    "id": "1999592028-1797736966",
+    "titulo": "The law of leaky abstractions (2002)",
+    "resumen": "Comments",
+    "url": "https://www.joelonsoftware.com/2002/11/11/the-law-of-leaky-abstractions/",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "joelonsoftware.com",
     "fecha": "2026-12-15"
   },
   {

@@ -40,6 +40,116 @@
     "fecha": "2026-12-20"
   },
   {
+    "id": "6583924378-1797784968",
+    "titulo": "Block Anthropic traffic from your websites",
+    "resumen": "Comments",
+    "url": "https://github.com/LEXUGE/robotic",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "github.com",
+    "fecha": "2026-12-20"
+  },
+  {
+    "id": "3599859936-1797784968",
+    "titulo": "Show HN: A web browser for going down rabbit holes",
+    "resumen": "Comments",
+    "url": "https://news.ycombinator.com/item?id=50975131",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "news.ycombinator.com",
+    "fecha": "2026-12-20"
+  },
+  {
+    "id": "283820766-1797784968",
+    "titulo": "TypeScript's new Content Mapper API is a big deal",
+    "resumen": "Comments",
+    "url": "https://colinhacks.com/essays/typescript-content-mappers",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "colinhacks.com",
+    "fecha": "2026-12-20"
+  },
+  {
+    "id": "7528925713-1797784968",
+    "titulo": "40C3 – Schedule Calendar",
+    "resumen": "Comments",
+    "url": "https://fahrplan.events.ccc.de/congress/2026/fahrplan/",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "fahrplan.events.ccc.de",
+    "fecha": "2026-12-20"
+  },
+  {
+    "id": "8107609171-1797784968",
+    "titulo": "The free-energy principle: a unified brain theory? (2010) [pdf]",
+    "resumen": "Comments",
+    "url": "https://www.uab.edu/medicine/cinl/images/KFriston_FreeEnergy_BrainTheory.pdf",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "uab.edu",
+    "fecha": "2026-12-20"
+  },
+  {
+    "id": "4392552578-1797784968",
+    "titulo": "Cloudflare blocks users who try to avoid being fingerprinted",
+    "resumen": "Comments",
+    "url": "https://lemmy.ml/pictrs/image/62b066e7-d3b4-43c0-b8a2-b4b4f6d5fe2f.jpeg",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "lemmy.ml",
+    "fecha": "2026-12-20"
+  },
+  {
+    "id": "8022128916-1797784968",
+    "titulo": "Show HN: Open list of 51 direct cancellation links and refund dispute scripts",
+    "resumen": "Comments",
+    "url": "https://github.com/hitxueliang/cancel-without-pain",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "github.com",
+    "fecha": "2026-12-20"
+  },
+  {
+    "id": "4465453263-1797784968",
+    "titulo": "US found forever chemicals, sewage sludge in milk, beef; downplayed risk",
+    "resumen": "Comments",
+    "url": "https://apnews.com/article/forever-chemicals-investigation-4645c8ca5a52ea82419a0a3601027388",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "apnews.com",
+    "fecha": "2026-12-20"
+  },
+  {
+    "id": "1013286133-1797784968",
+    "titulo": "What RLHF and human in the loop mean",
+    "resumen": "Comments",
+    "url": "https://skillfrog.io/articles/what-rlhf-and-human-in-the-loop-mean",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "skillfrog.io",
+    "fecha": "2026-12-20"
+  },
+  {
+    "id": "528607052-1797784968",
+    "titulo": "Ask HN: What are your predictions for 2027?",
+    "resumen": "Comments",
+    "url": "https://news.ycombinator.com/item?id=50977627",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "news.ycombinator.com",
+    "fecha": "2026-12-20"
+  },
+  {
+    "id": "8050217981-1797784968",
+    "titulo": "Can Archives Remain Open in the Age of AI?",
+    "resumen": "Comments",
+    "url": "https://publicseminar.org/2026/12/archives-in-the-age-of-ai/",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "publicseminar.org",
+    "fecha": "2026-12-20"
+  },
+  {
     "id": "6607636634-1797651537",
     "titulo": "Cyberpunk 2077 playable at 70fps on Linux on M5 Max MacBook",
     "resumen": "Comments",
@@ -338,6 +448,36 @@
     "origen": "autonomo",
     "fuente": "manifold.security",
     "fecha": "2026-12-19"
+  },
+  {
+    "id": "6539822216-1797784968",
+    "titulo": "Flipping 450 pixels with 9 solenoids and precision timing [video]",
+    "resumen": "Comments",
+    "url": "https://www.youtube.com/watch?v=t78lDbjub_c",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "youtube.com",
+    "fecha": "2026-12-19"
+  },
+  {
+    "id": "9005101930-1797784968",
+    "titulo": "Co-Founder of Thomas Map Guides Vanished in 1928: Granddaughter Solved Mystery",
+    "resumen": "Comments",
+    "url": "https://www.nytimes.com/2026/12/13/us/thomas-guides-mapmaker-dna.html",
+    "categoria": "Tips",
+    "origen": "autonomo",
+    "fuente": "nytimes.com",
+    "fecha": "2026-12-19"
+  },
+  {
+    "id": "4976121146-1797784969",
+    "titulo": "Senior React Full-stack Developer",
+    "resumen": "Lemon.io helps companies in the US and Europe hire experienced engineers, from funded startups to teams like Klarna, Retool, and Pinterest. We’ve been doing this since 2015, and more than 1,500 com...",
+    "url": "https://remotive.com/remote-jobs/software-development/senior-react-full-stack-developer-2091138",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "remotive.com",
+    "fecha": "2026-12-18T17:17:18"
   },
   {
     "id": "282859612-1797565363",
@@ -897,6 +1037,56 @@
     "categoria": "Programación",
     "origen": "autonomo",
     "fuente": "postcards.olup.me",
+    "fecha": "2026-12-18"
+  },
+  {
+    "id": "9644899814-1797784968",
+    "titulo": "We Still Need to Memorise",
+    "resumen": "Comments",
+    "url": "https://www.dcaulfield.com/memorisation-chatgpt",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "dcaulfield.com",
+    "fecha": "2026-12-18"
+  },
+  {
+    "id": "5691461439-1797784968",
+    "titulo": "Great Stalacpipe Organ",
+    "resumen": "Comments",
+    "url": "https://en.wikipedia.org/wiki/Great_Stalacpipe_Organ",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "en.wikipedia.org",
+    "fecha": "2026-12-18"
+  },
+  {
+    "id": "6016267832-1797784968",
+    "titulo": "Was It Picasso's Work? Is It Yours?",
+    "resumen": "Comments",
+    "url": "https://www.science.org/content/blog-post/was-it-picasso-s-work-it-yours",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "science.org",
+    "fecha": "2026-12-18"
+  },
+  {
+    "id": "3569373910-1797784968",
+    "titulo": "Show HN: Supergif – Rethinking GIF compression 38 years later",
+    "resumen": "Comments",
+    "url": "https://github.com/jordanful/supergif",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "github.com",
+    "fecha": "2026-12-18"
+  },
+  {
+    "id": "7189904027-1797784968",
+    "titulo": "Announcing: Login with Bridgy",
+    "resumen": "Comments",
+    "url": "https://blog.anew.social/announcing-login-with-bridgy/",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "blog.anew.social",
     "fecha": "2026-12-18"
   },
   {
@@ -1507,6 +1697,46 @@
     "categoria": "Trabajo",
     "origen": "autonomo",
     "fuente": "orazioscicolone.it",
+    "fecha": "2026-12-17"
+  },
+  {
+    "id": "2978368250-1797784968",
+    "titulo": "Rome: Rise and Fall – A new C64 strategy game",
+    "resumen": "Comments",
+    "url": "https://windigoproductions.itch.io/rome-rise-and-fall",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "windigoproductions.itch.io",
+    "fecha": "2026-12-17"
+  },
+  {
+    "id": "514685865-1797784968",
+    "titulo": "Show HN: Tiny Camera with Lidar and SLAM for drones and robots",
+    "resumen": "Comments",
+    "url": "https://mightycamera.com/pro",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "mightycamera.com",
+    "fecha": "2026-12-17"
+  },
+  {
+    "id": "4503004394-1797784968",
+    "titulo": "The reconstructed Simula 1986 standard is now available",
+    "resumen": "Comments",
+    "url": "https://news.ycombinator.com/item?id=50929628",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "news.ycombinator.com",
+    "fecha": "2026-12-17"
+  },
+  {
+    "id": "1022572452-1797784968",
+    "titulo": "What if the genie helped us experience beauty in code?",
+    "resumen": "Comments",
+    "url": "https://newsletter.kentbeck.com/p/human-need-beauty",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "newsletter.kentbeck.com",
     "fecha": "2026-12-17"
   },
   {

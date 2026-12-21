@@ -90,6 +90,316 @@
     "fecha": "2026-12-21"
   },
   {
+    "id": "9237942771-1797885824",
+    "titulo": "Opus 5.6 and Sonnet 5.6",
+    "resumen": "Comments",
+    "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "anthropic.com",
+    "fecha": "2026-12-21"
+  },
+  {
+    "id": "8202833230-1797885824",
+    "titulo": "Pi Roam",
+    "resumen": "Comments",
+    "url": "https://pi.dev/roam",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "pi.dev",
+    "fecha": "2026-12-21"
+  },
+  {
+    "id": "1972904279-1797885824",
+    "titulo": "Google Antigravity on Android and iOS",
+    "resumen": "Comments",
+    "url": "https://antigravity.google/blog/antigravity-mobile/",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "antigravity.google",
+    "fecha": "2026-12-21"
+  },
+  {
+    "id": "7822691889-1797885824",
+    "titulo": "Claude Opus 5.6 and Claude Sonnet 5.6 System Card [pdf]",
+    "resumen": "Comments",
+    "url": "https://assets.claude.com/7996e9381a207d0a7254bfc3aa6d8a39cb4f5fa9.pdf",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "assets.claude.com",
+    "fecha": "2026-12-21"
+  },
+  {
+    "id": "8402028463-1797885824",
+    "titulo": "Nvidia and SpaceXSI Join the Frontier Model Forum",
+    "resumen": "Comments",
+    "url": "https://www.frontiermodelforum.org/updates/announcement-nvidia-and-spacexsi-join-the-frontier-model-forum/",
+    "categoria": "IA",
+    "origen": "autonomo",
+    "fuente": "frontiermodelforum.org",
+    "fecha": "2026-12-21"
+  },
+  {
+    "id": "9924858823-1797885824",
+    "titulo": "There's currently no reason to use Fable 5.2 or Opus 5.5",
+    "resumen": "Comments",
+    "url": "https://micjm.com/blog/fable-5-2-and-opus-5-5/",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "micjm.com",
+    "fecha": "2026-12-21"
+  },
+  {
+    "id": "6798972151-1797885824",
+    "titulo": "4k malicious agent skills on skills.sh deliver a Windows infostealer",
+    "resumen": "Comments",
+    "url": "https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "research.jfrog.com",
+    "fecha": "2026-12-21"
+  },
+  {
+    "id": "8826633072-1797885824",
+    "titulo": "Darktable 5.8.0",
+    "resumen": "Comments",
+    "url": "https://www.darktable.org/2026/12/darktable-5.8.0-released/",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "darktable.org",
+    "fecha": "2026-12-21"
+  },
+  {
+    "id": "7968981125-1797885824",
+    "titulo": "GPT‑Ada helps physicists make progress on decades-old problems",
+    "resumen": "Comments",
+    "url": "https://openai.com/index/gpt-ada-physics/",
+    "categoria": "IA",
+    "origen": "autonomo",
+    "fuente": "openai.com",
+    "fecha": "2026-12-21"
+  },
+  {
+    "id": "2697115828-1797885824",
+    "titulo": "Lost John le Carré novella featuring George Smiley discovered in Oxford",
+    "resumen": "Comments",
+    "url": "https://www.theguardian.com/books/2026/dec/10/lost-john-le-carre-novella-featuring-george-smiley-at-his-most-subtle-discovered-in-oxford",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "theguardian.com",
+    "fecha": "2026-12-21"
+  },
+  {
+    "id": "8950564940-1797885824",
+    "titulo": "Brain adapts to robotic 'Third Thumb' almost instantly, study finds",
+    "resumen": "Comments",
+    "url": "https://www.cam.ac.uk/research/news/brain-adapts-to-robotic-third-thumb-almost-instantly-study-finds",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "cam.ac.uk",
+    "fecha": "2026-12-21"
+  },
+  {
+    "id": "2074968278-1797885824",
+    "titulo": "The Anti-Singularity",
+    "resumen": "Comments",
+    "url": "https://www.math.columbia.edu/~woit/wordpress/?p=16057",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "math.columbia.edu",
+    "fecha": "2026-12-21"
+  },
+  {
+    "id": "486983045-1797885824",
+    "titulo": "A Protein-Folding Expert Would Like a Word with Mathematicians",
+    "resumen": "Comments",
+    "url": "https://www.quantamagazine.org/a-protein-folding-expert-would-like-a-word-with-mathematicians-20261214/",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "quantamagazine.org",
+    "fecha": "2026-12-21"
+  },
+  {
+    "id": "8481872991-1797885824",
+    "titulo": "Working on Servo and improving the web platform for everyone",
+    "resumen": "Comments",
+    "url": "https://blogs.igalia.com/mrego/working-on-servo-and-improving-the-web-platform-for-everyone/",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "blogs.igalia.com",
+    "fecha": "2026-12-21"
+  },
+  {
+    "id": "9277052695-1797885824",
+    "titulo": "ActionMeshV2: Self-Supervised 3D Shape Factorization for Long 4D Generation",
+    "resumen": "Comments",
+    "url": "https://actionmeshv2.rsabathier.com/",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "actionmeshv2.rsabathier.com",
+    "fecha": "2026-12-21"
+  },
+  {
+    "id": "3715597309-1797885824",
+    "titulo": "OpenAI Voyager",
+    "resumen": "Comments",
+    "url": "https://openai.com/index/voyager/",
+    "categoria": "IA",
+    "origen": "autonomo",
+    "fuente": "openai.com",
+    "fecha": "2026-12-21"
+  },
+  {
+    "id": "8557094441-1797885824",
+    "titulo": "I am not afraid for the future of mathematics",
+    "resumen": "Comments",
+    "url": "https://terrytao.wordpress.com/2026/12/20/ai-and-the-infinite-beach-of-mathematics/",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "terrytao.wordpress.com",
+    "fecha": "2026-12-21"
+  },
+  {
+    "id": "4915675632-1797885824",
+    "titulo": "Meta Spies on Muse Conversations",
+    "resumen": "Comments",
+    "url": "https://www.schneier.com/blog/archives/2026/12/meta-spies-on-muse-conversations.html",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "schneier.com",
+    "fecha": "2026-12-21"
+  },
+  {
+    "id": "6992787218-1797885824",
+    "titulo": "Free the Firmware",
+    "resumen": "Comments",
+    "url": "https://freethefirmware.org/",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "freethefirmware.org",
+    "fecha": "2026-12-21"
+  },
+  {
+    "id": "5002730843-1797885824",
+    "titulo": "I hope Anthropic don’t bring an end to our luck",
+    "resumen": "Comments",
+    "url": "https://simmsreeve.com/blog/lucky/",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "simmsreeve.com",
+    "fecha": "2026-12-21"
+  },
+  {
+    "id": "6053271447-1797885824",
+    "titulo": "Git 2.98.0 Released",
+    "resumen": "Comments",
+    "url": "https://lwn.net/Articles/1115628/",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "lwn.net",
+    "fecha": "2026-12-21"
+  },
+  {
+    "id": "4334944533-1797885825",
+    "titulo": "Ivanti Takes Cloud ITSM Offline After Attackers Use Stolen Credentials to Access Microsoft 365",
+    "resumen": "Ivanti has suspended its cloud-hosted IT Service Management (ITSM) service after attackers accessed a database of credentials that customers shared with the platform, the company said in a customer...",
+    "url": "https://thehackernews.com/2026/12/ivanti-takes-cloud-itsm-offline-after.html",
+    "categoria": "Ciberseguridad",
+    "origen": "autonomo",
+    "fuente": "thehackernews.com",
+    "fecha": "2026-12-21"
+  },
+  {
+    "id": "9590230363-1797885825",
+    "titulo": "ShinyHunters Suspect Accused of Plotting to Kill Former Google Researcher and Ex-Group Member",
+    "resumen": "A suspected ShinyHunters hacker tried to have two people killed, Dutch prosecutors said in court today: a researcher who investigated the data theft group at Google, and one of the group's own form...",
+    "url": "https://thehackernews.com/2026/12/shinyhunters-suspect-accused-of.html",
+    "categoria": "Ciberseguridad",
+    "origen": "autonomo",
+    "fuente": "thehackernews.com",
+    "fecha": "2026-12-21"
+  },
+  {
+    "id": "152780030-1797885825",
+    "titulo": "Researcher Chains RCS Attachment Flaw to Zero-Click Code Execution in Google Messages",
+    "resumen": "A flaw in Google Messages could let an attacker run code inside the app on an Android phone through RCS messages, without the phone's owner tapping or opening anything, security researcher Gabriele...",
+    "url": "https://thehackernews.com/2026/12/researcher-chains-rcs-attachment-flaw.html",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "thehackernews.com",
+    "fecha": "2026-12-21"
+  },
+  {
+    "id": "1041958568-1797885825",
+    "titulo": "Suspected Silver Fox Hackers Target Belarus With ValleyRAT in Telegram Phishing Attacks",
+    "resumen": "A threat actor known for primarily attacking Asian countries and Russia has been observed targeting Belarus, suggesting a possible expansion of the group's victimology footprint. The activity, obse...",
+    "url": "https://thehackernews.com/2026/12/suspected-silver-fox-hackers-target.html",
+    "categoria": "Ciberseguridad",
+    "origen": "autonomo",
+    "fuente": "thehackernews.com",
+    "fecha": "2026-12-21"
+  },
+  {
+    "id": "4444835082-1797885825",
+    "titulo": "⚡ Recap: WeChat 0-Click, Microsoft 365 Spoofing, Redis Hack, AI Passcode Guessing and More",
+    "resumen": "Somewhere in an old database, a security bug survived for 24 years. That's a long time for something nobody wants to find. And now that it's public, people are already poking at it. The newer stuff...",
+    "url": "https://thehackernews.com/2026/12/recap-wechat-0-click-microsoft-365.html",
+    "categoria": "Ciberseguridad",
+    "origen": "autonomo",
+    "fuente": "thehackernews.com",
+    "fecha": "2026-12-21"
+  },
+  {
+    "id": "3253115818-1797885825",
+    "titulo": "Nearly 5,000 Fake AI Agent Skills Flood skills.sh Rankings to Spread a Windows Infostealer",
+    "resumen": "Thousands of fake skills for AI coding agents have flooded skills.sh, a skill directory credited to Vercel, software supply chain security company JFrog said today. The campaign is built to install...",
+    "url": "https://thehackernews.com/2026/12/nearly-5000-fake-ai-agent-skills-flood.html",
+    "categoria": "IA",
+    "origen": "autonomo",
+    "fuente": "thehackernews.com",
+    "fecha": "2026-12-21"
+  },
+  {
+    "id": "2537400345-1797885825",
+    "titulo": "Attackers Run Malicious Code in Gemini CLI and Other Builds via Unmerged Pull Requests",
+    "resumen": "Pull requests that nobody merged ran attacker code in the builds of Gemini CLI, Genesis, tRPC, and other open-source projects late last week, researchers found, and a near-identical wave followed y...",
+    "url": "https://thehackernews.com/2026/12/attackers-run-malicious-code-in-gemini.html",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "thehackernews.com",
+    "fecha": "2026-12-21"
+  },
+  {
+    "id": "2931423560-1797885825",
+    "titulo": "Investment Scam Spreads Android Rooting and iOS Malware Targeting 150+ Crypto Wallet Apps",
+    "resumen": "Cybersecurity researchers have disclosed details of two different mobile malware families that are distributed through a fraudulent online investment platform named AuroraEx. The threat leads to th...",
+    "url": "https://thehackernews.com/2026/12/investment-scam-spreads-android-rooting.html",
+    "categoria": "Ciberseguridad",
+    "origen": "autonomo",
+    "fuente": "thehackernews.com",
+    "fecha": "2026-12-21"
+  },
+  {
+    "id": "3327855371-1797885825",
+    "titulo": "Your Post-Quantum Migration Needs Five Deadlines",
+    "resumen": "Your post-quantum deadline is not 2030. NIST says it will set an earlier date, and Chrome has already set one for March 15, 2027. Both moves followed a week of AI-driven cryptography news. On Nov....",
+    "url": "https://thehackernews.com/2026/12/your-post-quantum-migration-needs-five.html",
+    "categoria": "Ciberseguridad",
+    "origen": "autonomo",
+    "fuente": "thehackernews.com",
+    "fecha": "2026-12-21"
+  },
+  {
+    "id": "4790978714-1797885825",
+    "titulo": "FBI Exposes North Korea-Linked Fake Blockchain Firm Linked to $6.3 Billion Binance Heist",
+    "resumen": "The U.S. Federal Bureau of Investigation (FBI) is warning of a malicious social engineering campaign orchestrated by the North Korea-linked TraderTraitor (aka Jade Sleet, Slow Pisces, and UNC4899)...",
+    "url": "https://thehackernews.com/2026/12/fbi-exposes-north-korea-linked-fake.html",
+    "categoria": "Ciberseguridad",
+    "origen": "autonomo",
+    "fuente": "thehackernews.com",
+    "fecha": "2026-12-21"
+  },
+  {
     "id": "9683926870-1797736966",
     "titulo": "Claudnt: A chatbot that refuses every request",
     "resumen": "Comments",
@@ -327,6 +637,16 @@
     "categoria": "Programación",
     "origen": "autonomo",
     "fuente": "luxir.org",
+    "fecha": "2026-12-20"
+  },
+  {
+    "id": "3288918077-1797885824",
+    "titulo": "Unexpected goal drift during use of an internal model",
+    "resumen": "Comments",
+    "url": "https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case/",
+    "categoria": "IA",
+    "origen": "autonomo",
+    "fuente": "openai.com",
     "fecha": "2026-12-20"
   },
   {
@@ -647,6 +967,46 @@
     "categoria": "Tips",
     "origen": "autonomo",
     "fuente": "nytimes.com",
+    "fecha": "2026-12-19"
+  },
+  {
+    "id": "3993186576-1797885824",
+    "titulo": "Vending-Bench 3",
+    "resumen": "Comments",
+    "url": "https://andonlabs.com/evals/vending-bench-3",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "andonlabs.com",
+    "fecha": "2026-12-19"
+  },
+  {
+    "id": "2440220824-1797885824",
+    "titulo": "The Secret Pipe Saving Europe's Most Fairytale Lake",
+    "resumen": "Comments",
+    "url": "https://practical.engineering/blog/2026/12/15/the-secret-pipe-saving-europes-most-fairytale-lake",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "practical.engineering",
+    "fecha": "2026-12-19"
+  },
+  {
+    "id": "3258382729-1797885824",
+    "titulo": "A shallow dive into formal verification",
+    "resumen": "Comments",
+    "url": "https://vitalik.eth.link/general/2026/05/18/fv.html",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "vitalik.eth.link",
+    "fecha": "2026-12-19"
+  },
+  {
+    "id": "2893908890-1797885824",
+    "titulo": "Good Rag: Typography details and meticulous typesetting",
+    "resumen": "Comments",
+    "url": "https://goodrag.design/",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "goodrag.design",
     "fecha": "2026-12-19"
   },
   {
@@ -1317,6 +1677,36 @@
     "categoria": "Programación",
     "origen": "autonomo",
     "fuente": "petapixel.com",
+    "fecha": "2026-12-18"
+  },
+  {
+    "id": "2110810848-1797885824",
+    "titulo": "Formal Methods Theater",
+    "resumen": "Comments",
+    "url": "https://buttondown.com/hillelwayne/archive/formal-methods-theater/",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "buttondown.com",
+    "fecha": "2026-12-18"
+  },
+  {
+    "id": "9845767460-1797885824",
+    "titulo": "Show HN: Assert – A new way to review software",
+    "resumen": "Comments",
+    "url": "https://news.ycombinator.com/item?id=50957838",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "news.ycombinator.com",
+    "fecha": "2026-12-18"
+  },
+  {
+    "id": "1980452441-1797885824",
+    "titulo": "Show HN: Rumio Assets, the physics layer for SIM-ready objects",
+    "resumen": "Comments",
+    "url": "https://tryrumio.com/assets",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "tryrumio.com",
     "fecha": "2026-12-18"
   },
   {

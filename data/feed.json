@@ -1,5 +1,95 @@
 [
   {
+    "id": "7849389252-1797824598",
+    "titulo": "Anthropic's Endgame: AI Guardrails Enforced by Law, Verified by Cryptography",
+    "resumen": "Comments",
+    "url": "https://danclark.org/blog/anthropic-verified-ai-guardrails",
+    "categoria": "IA",
+    "origen": "autonomo",
+    "fuente": "danclark.org",
+    "fecha": "2026-12-21"
+  },
+  {
+    "id": "414543864-1797824598",
+    "titulo": "EY study: 58% employees say checking the output of AI agents takes more effort",
+    "resumen": "Comments",
+    "url": "https://www.ey.com/en_gl/newsroom/2026/12/ey-study-finds-ai-is-everywhere-but-value-is-lost-where-work-hasnt-been-redesigned",
+    "categoria": "IA",
+    "origen": "autonomo",
+    "fuente": "ey.com",
+    "fecha": "2026-12-21"
+  },
+  {
+    "id": "6468256331-1797824598",
+    "titulo": "Japan's smartphone act at one year: app fees fall, 4% switched browser or search",
+    "resumen": "Comments",
+    "url": "https://tokyobrief.com/articles/japan-smartphone-act-one-year-app-fees-choice-screens",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "tokyobrief.com",
+    "fecha": "2026-12-21"
+  },
+  {
+    "id": "3992533569-1797824598",
+    "titulo": "Multiple Bangladeshi banks suspend digital services to address cyberattack risks",
+    "resumen": "Comments",
+    "url": "https://www.tbsnews.net/economy/banking/multiple-banks-suspend-digital-services-address-cyberattack-risks-1638661",
+    "categoria": "Ciberseguridad",
+    "origen": "autonomo",
+    "fuente": "tbsnews.net",
+    "fecha": "2026-12-21"
+  },
+  {
+    "id": "5733389465-1797824598",
+    "titulo": "Anthropic to block Claude from being used to pretrain new AI models",
+    "resumen": "Comments",
+    "url": "https://www.cnbc.com/2026/12/20/anthropic-ai-claude.html",
+    "categoria": "IA",
+    "origen": "autonomo",
+    "fuente": "cnbc.com",
+    "fecha": "2026-12-21"
+  },
+  {
+    "id": "7373751863-1797824598",
+    "titulo": "Anthropic's developer backlash has officially broken a GitHub record",
+    "resumen": "Comments",
+    "url": "https://twitter.com/hanoverr56/status/2134663585133412667",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "twitter.com",
+    "fecha": "2026-12-21"
+  },
+  {
+    "id": "4283906679-1797824598",
+    "titulo": "Anthropic designed Rattle to prevent ML research",
+    "resumen": "Comments",
+    "url": "https://twitter.com/macintogdev/status/2134722652149358923",
+    "categoria": "IA",
+    "origen": "autonomo",
+    "fuente": "twitter.com",
+    "fecha": "2026-12-21"
+  },
+  {
+    "id": "7521809921-1797824598",
+    "titulo": "Undocumented credits Easter egg in Windows NT 4.0's AVI driver (mciavi32.dll)",
+    "resumen": "Comments",
+    "url": "https://news.ycombinator.com/item?id=50983558",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "news.ycombinator.com",
+    "fecha": "2026-12-21"
+  },
+  {
+    "id": "3330014977-1797824598",
+    "titulo": "OpenAI halts AI experiment after agents begin pursuing own goals",
+    "resumen": "Comments",
+    "url": "https://www.reuters.com/business/openai-halts-ai-experiment-after-agents-begin-pursuing-own-goals-2026-12-21/",
+    "categoria": "IA",
+    "origen": "autonomo",
+    "fuente": "reuters.com",
+    "fecha": "2026-12-21"
+  },
+  {
     "id": "9683926870-1797736966",
     "titulo": "Claudnt: A chatbot that refuses every request",
     "resumen": "Comments",
@@ -147,6 +237,96 @@
     "categoria": "Programación",
     "origen": "autonomo",
     "fuente": "publicseminar.org",
+    "fecha": "2026-12-20"
+  },
+  {
+    "id": "6731624447-1797824598",
+    "titulo": "Goodbye, Anthropic",
+    "resumen": "Comments",
+    "url": "https://verne.sh/goodbye-anthropic/",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "verne.sh",
+    "fecha": "2026-12-20"
+  },
+  {
+    "id": "8938533193-1797824598",
+    "titulo": "I got a live feed of everyone's Gemini chat titles",
+    "resumen": "Comments",
+    "url": "https://paul.koeck.dev/writeups/gemini-chat-titles",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "paul.koeck.dev",
+    "fecha": "2026-12-20"
+  },
+  {
+    "id": "7933167870-1797824598",
+    "titulo": "Mixture-of-Loops Transformer",
+    "resumen": "Comments",
+    "url": "https://arxiv.org/abs/2611.34923",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "arxiv.org",
+    "fecha": "2026-12-20"
+  },
+  {
+    "id": "1177231242-1797824598",
+    "titulo": "Hacks went exponential in 2026 – CVEs hit a 32x pace",
+    "resumen": "Comments",
+    "url": "https://www.petervijeh.com/projects/hacks-and-outages",
+    "categoria": "Ciberseguridad",
+    "origen": "autonomo",
+    "fuente": "petervijeh.com",
+    "fecha": "2026-12-20"
+  },
+  {
+    "id": "6967280148-1797824598",
+    "titulo": "A 17 year old macOS bug",
+    "resumen": "Comments",
+    "url": "https://blog.yossarian.net/2026/12/20/a-17-year-old-macos-bug",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "blog.yossarian.net",
+    "fecha": "2026-12-20"
+  },
+  {
+    "id": "5774954324-1797824598",
+    "titulo": "Iskierka – programming language for synthetic data generation",
+    "resumen": "Comments",
+    "url": "https://github.com/wojfil/iskierka",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "github.com",
+    "fecha": "2026-12-20"
+  },
+  {
+    "id": "6721037522-1797824598",
+    "titulo": "Lode Runner 2099 (now with online vs/coop play)",
+    "resumen": "Comments",
+    "url": "https://loderunner2099.techpique.com",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "loderunner2099.techpique.com",
+    "fecha": "2026-12-20"
+  },
+  {
+    "id": "1470364474-1797824598",
+    "titulo": "3FS: High Performance Distributed Filesystem",
+    "resumen": "Comments",
+    "url": "https://github.com/deepseek-ai/3fs",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "github.com",
+    "fecha": "2026-12-20"
+  },
+  {
+    "id": "5368134210-1797824598",
+    "titulo": "Luxir: Open-source, Full-text, vector and faceted search with analytics engine",
+    "resumen": "Comments",
+    "url": "https://luxir.org/",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "luxir.org",
     "fecha": "2026-12-20"
   },
   {
@@ -1090,6 +1270,56 @@
     "fecha": "2026-12-18"
   },
   {
+    "id": "2966810296-1797824598",
+    "titulo": "Mistral 5 Architecture Notes",
+    "resumen": "Comments",
+    "url": "https://sebastianraschka.com/blog/2026/mistral-5-architecture-notes.html",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "sebastianraschka.com",
+    "fecha": "2026-12-18"
+  },
+  {
+    "id": "2791178048-1797824598",
+    "titulo": "It took me 13 years to build a successor to Excel VBA",
+    "resumen": "Comments",
+    "url": "https://www.xlwings.org/blog/it-took-me-13-years-to-build-a-vba-successor",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "xlwings.org",
+    "fecha": "2026-12-18"
+  },
+  {
+    "id": "1234758396-1797824598",
+    "titulo": "The rise and fall of hallucinated citations",
+    "resumen": "Comments",
+    "url": "https://paperpile.com/blog/rise-and-fall-hallucinations/",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "paperpile.com",
+    "fecha": "2026-12-18"
+  },
+  {
+    "id": "2541210430-1797824598",
+    "titulo": "Pattern Matching for C++29",
+    "resumen": "Comments",
+    "url": "https://mpark.github.io/programming/2026/11/30/pattern-matching-for-cpp29/",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "mpark.github.io",
+    "fecha": "2026-12-18"
+  },
+  {
+    "id": "853528859-1797824598",
+    "titulo": "What Cosmic Ray Damage Does to Cameras in Space",
+    "resumen": "Comments",
+    "url": "https://petapixel.com/2026/12/15/this-is-what-cosmic-ray-damage-does-to-cameras-in-space/",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "petapixel.com",
+    "fecha": "2026-12-18"
+  },
+  {
     "id": "8332365875-1797614262",
     "titulo": "Relentlessly Curious Payments Operations Specialist",
     "resumen": "About Us We’re YNAB (“why-nab”), a fintech company with a mission: to help people get good at money so they never worry about money again . For over 20 years, YNAB has been changing lives—and peopl...",
@@ -1737,6 +1967,16 @@
     "categoria": "Programación",
     "origen": "autonomo",
     "fuente": "newsletter.kentbeck.com",
+    "fecha": "2026-12-17"
+  },
+  {
+    "id": "1718415932-1797824598",
+    "titulo": "The Load Choker: An Australian Invention That Makes Tie-Down Faster and Safer",
+    "resumen": "Comments",
+    "url": "https://www.core77.com/posts/145995/The-Load-Choker-An-Australian-Invention-That-Makes-Tie-Down-Faster-and-Safer",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "core77.com",
     "fecha": "2026-12-17"
   },
   {

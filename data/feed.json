@@ -100,6 +100,276 @@
     "fecha": "2026-12-22"
   },
   {
+    "id": "5547050488-1797964814",
+    "titulo": "Mistral Discovery: Frontier AI in the hands of scientists",
+    "resumen": "Comments",
+    "url": "https://mistral.ai/news/mistral-discovery/",
+    "categoria": "IA",
+    "origen": "autonomo",
+    "fuente": "mistral.ai",
+    "fecha": "2026-12-22"
+  },
+  {
+    "id": "3461536346-1797964814",
+    "titulo": "Rattle, Anthropic's new language: 70% from open source, under 6% net-new code?",
+    "resumen": "Comments",
+    "url": "https://www.garygitton.com/notes/rattle-lineage-audit",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "garygitton.com",
+    "fecha": "2026-12-22"
+  },
+  {
+    "id": "6339431087-1797964814",
+    "titulo": "Endometriosis: A cancer-like phenomenon",
+    "resumen": "Comments",
+    "url": "https://www.intechopen.com/chapters/1241764",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "intechopen.com",
+    "fecha": "2026-12-22"
+  },
+  {
+    "id": "5529391631-1797964814",
+    "titulo": "Claude won't finish an XSS audit on my own website without “Defense Access”",
+    "resumen": "Comments",
+    "url": "https://www.comentr.com/aiml/01MAE52ZVHW781P059B8JC3B27",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "comentr.com",
+    "fecha": "2026-12-22"
+  },
+  {
+    "id": "8015160079-1797964814",
+    "titulo": "Linux on Apple Silicon M1-M6",
+    "resumen": "Comments",
+    "url": "https://aurorasilicon.org/",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "aurorasilicon.org",
+    "fecha": "2026-12-22"
+  },
+  {
+    "id": "9575949683-1797964814",
+    "titulo": "Bosch launches official heat pump APIs for local and remote access",
+    "resumen": "Comments",
+    "url": "https://developer.bosch-homecomfortgroup.com/",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "developer.bosch-homecomfortgroup.com",
+    "fecha": "2026-12-22"
+  },
+  {
+    "id": "4770514722-1797964814",
+    "titulo": "Claude Opus 5.6 requires data retention by default",
+    "resumen": "Comments",
+    "url": "https://claude.com/changelog/claude-opus-5-6-data-retention",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "claude.com",
+    "fecha": "2026-12-22"
+  },
+  {
+    "id": "9569329450-1797964814",
+    "titulo": "Cyberattack Forces Japan's Suntory to Halt Alcohol, Food Shipments",
+    "resumen": "Comments",
+    "url": "https://japannews.yomiuri.co.jp/business/companies/20261211-363556/",
+    "categoria": "Ciberseguridad",
+    "origen": "autonomo",
+    "fuente": "japannews.yomiuri.co.jp",
+    "fecha": "2026-12-22"
+  },
+  {
+    "id": "3066559285-1797964814",
+    "titulo": "W3C Security incident of 19–20 December 2026",
+    "resumen": "Comments",
+    "url": "https://www.w3.org/blog/2026/security-incident-of-19-20-december-2026/",
+    "categoria": "Ciberseguridad",
+    "origen": "autonomo",
+    "fuente": "w3.org",
+    "fecha": "2026-12-22"
+  },
+  {
+    "id": "4005142940-1797964814",
+    "titulo": "OpenWrt 25.12.7 fixes critical vulnerability",
+    "resumen": "Comments",
+    "url": "https://lwn.net/Articles/1115634/",
+    "categoria": "Ciberseguridad",
+    "origen": "autonomo",
+    "fuente": "lwn.net",
+    "fecha": "2026-12-22"
+  },
+  {
+    "id": "1355219039-1797964814",
+    "titulo": "Show HN: Native macOS Immich App",
+    "resumen": "Comments",
+    "url": "https://semblense.ricobeck.de",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "semblense.ricobeck.de",
+    "fecha": "2026-12-22"
+  },
+  {
+    "id": "5776924277-1797964814",
+    "titulo": "You probably want to train your own decision model",
+    "resumen": "Comments",
+    "url": "https://www.gradiated.com/library/train-your-own-decision-model/",
+    "categoria": "IA",
+    "origen": "autonomo",
+    "fuente": "gradiated.com",
+    "fecha": "2026-12-22"
+  },
+  {
+    "id": "6423543575-1797964814",
+    "titulo": "Ask HN: Where did you move to from Claude Code",
+    "resumen": "Comments",
+    "url": "https://news.ycombinator.com/item?id=51002896",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "news.ycombinator.com",
+    "fecha": "2026-12-22"
+  },
+  {
+    "id": "7802369555-1797964814",
+    "titulo": "Show HN: Paraph – Self-hosted Google Docs-style collaboration for Markdown",
+    "resumen": "Comments",
+    "url": "https://github.com/mr-karan/paraph",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "github.com",
+    "fecha": "2026-12-22"
+  },
+  {
+    "id": "4347070944-1797964814",
+    "titulo": "Show HN: Endless focus music mixed with voices from Apollo 11 Mission Control",
+    "resumen": "Comments",
+    "url": "https://apollo.rokas.dev/",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "apollo.rokas.dev",
+    "fecha": "2026-12-22"
+  },
+  {
+    "id": "7937885040-1797964814",
+    "titulo": "A simple shot shows promise to reverse osteoarthritis within weeks",
+    "resumen": "Comments",
+    "url": "https://www.colorado.edu/today/2026/04/06/simple-shot-shows-promise-reverse-osteoarthritis-within-weeks",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "colorado.edu",
+    "fecha": "2026-12-22"
+  },
+  {
+    "id": "2190870408-1797964814",
+    "titulo": "Ask HN: Any way we could have an additional, non-AI frontpage?",
+    "resumen": "Comments",
+    "url": "https://news.ycombinator.com/item?id=51004044",
+    "categoria": "IA",
+    "origen": "autonomo",
+    "fuente": "news.ycombinator.com",
+    "fecha": "2026-12-22"
+  },
+  {
+    "id": "888346875-1797964814",
+    "titulo": "A Language Model Built by Hand",
+    "resumen": "Comments",
+    "url": "https://www.vals.ai/research/hand-built-language-model",
+    "categoria": "IA",
+    "origen": "autonomo",
+    "fuente": "vals.ai",
+    "fecha": "2026-12-22"
+  },
+  {
+    "id": "4272812087-1797964814",
+    "titulo": "A map of almost 40k places in the US that have been renamed",
+    "resumen": "Comments",
+    "url": "https://www.beautifulpublicdata.com/places-renamed/",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "beautifulpublicdata.com",
+    "fecha": "2026-12-22"
+  },
+  {
+    "id": "6864562510-1797964814",
+    "titulo": "A Little Gift: Inboxctl",
+    "resumen": "Comments",
+    "url": "https://xlii.space/eng/little-gift-inboxctl/",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "xlii.space",
+    "fecha": "2026-12-22"
+  },
+  {
+    "id": "2672698833-1797964814",
+    "titulo": "Hacker Breaches W3C via Critical HTML Validator Flaw, Steals Account Password Hashes",
+    "resumen": "The World Wide Web Consortium (W3C), the web standards organization, has reset every account password after an attacker broke into its network through its public HTML validator and copied its store...",
+    "url": "https://thehackernews.com/2026/12/hacker-breaches-w3c-via-critical-html.html",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "thehackernews.com",
+    "fecha": "2026-12-22"
+  },
+  {
+    "id": "291363729-1797964814",
+    "titulo": "New Demon Cookies Phishing Kit Enables Microsoft 365 Account Takeover Despite MFA",
+    "resumen": "Cybersecurity researchers have disclosed details of a previously unreported adversary-in-the-middle (AitM) phishing kit called Demon Cookies that's used to steal access to Microsoft 365 accounts ev...",
+    "url": "https://thehackernews.com/2026/12/new-demon-cookies-phishing-kit-enables.html",
+    "categoria": "Ciberseguridad",
+    "origen": "autonomo",
+    "fuente": "thehackernews.com",
+    "fecha": "2026-12-22"
+  },
+  {
+    "id": "2086626552-1797964814",
+    "titulo": "Hackers Abuse PyMilvus Release Pipeline to Target Cloud and AI Developer Credentials",
+    "resumen": "Cybersecurity researchers have disclosed a software supply chain attack targeting PyMilvus, the official Python SDK for Zilliz's open-source Milvus vector database. According to reports from Aikido...",
+    "url": "https://thehackernews.com/2026/12/hackers-abuse-pymilvus-release-pipeline.html",
+    "categoria": "Ciberseguridad",
+    "origen": "autonomo",
+    "fuente": "thehackernews.com",
+    "fecha": "2026-12-22"
+  },
+  {
+    "id": "7245964189-1797964814",
+    "titulo": "Anthropic and OpenAI Launch New AI Models With Stronger Offensive Cyber Capabilities",
+    "resumen": "Anthropic and OpenAI unveiled new artificial intelligence (AI) models with strong cybersecurity capabilities, days after Google released Gemini Titanium, its new frontier cybersecurity model. Anthr...",
+    "url": "https://thehackernews.com/2026/12/anthropic-and-openai-launch-new-ai.html",
+    "categoria": "IA",
+    "origen": "autonomo",
+    "fuente": "thehackernews.com",
+    "fecha": "2026-12-22"
+  },
+  {
+    "id": "3918355731-1797964814",
+    "titulo": "Tophant's MopMonk Security LLM Lifts DeepSeek Score by 58% on ExploitGym",
+    "resumen": "Shanghai-based cybersecurity and AI security firm Tophant Technology has detailed the technical architecture and dual-use safeguards behind MopMonk-DS-1.0-Preview—a domain-specific large language m...",
+    "url": "https://thehackernews.com/2026/12/tophants-mopmonk-security-llm-lifts.html",
+    "categoria": "Ciberseguridad",
+    "origen": "autonomo",
+    "fuente": "thehackernews.com",
+    "fecha": "2026-12-22"
+  },
+  {
+    "id": "4148638193-1797964814",
+    "titulo": "OpenWrt Patches 13-Year-Old Router Web Interface Flaw That Can Give Attackers Root Access",
+    "resumen": "OpenWrt released version 25.12.7 this week to fix a critical flaw that lets anyone able to reach a router's web interface run commands as root without logging in, the project said. The flaw is in u...",
+    "url": "https://thehackernews.com/2026/12/openwrt-patches-13-year-old-router-web.html",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "thehackernews.com",
+    "fecha": "2026-12-22"
+  },
+  {
+    "id": "883913357-1797964814",
+    "titulo": "U.S. Unseals ShinyHunters Indictment Over Alleged Hacks of More Than 60 Companies",
+    "resumen": "The U.S. Department of Justice (DoJ) on Monday unsealed an indictment revealing the identities of two members of the notorious ShinyHunters hacking and extortion group. The indictment, originally r...",
+    "url": "https://thehackernews.com/2026/12/us-unseals-shinyhunters-indictment-over.html",
+    "categoria": "Ciberseguridad",
+    "origen": "autonomo",
+    "fuente": "thehackernews.com",
+    "fecha": "2026-12-22"
+  },
+  {
     "id": "7849389252-1797824598",
     "titulo": "Anthropic's Endgame: AI Guardrails Enforced by Law, Verified by Cryptography",
     "resumen": "Comments",
@@ -590,6 +860,26 @@
     "fecha": "2026-12-21"
   },
   {
+    "id": "4294392443-1797964814",
+    "titulo": "Quantifier Elimination",
+    "resumen": "Comments",
+    "url": "https://www.strandmark.net/noquant.html",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "strandmark.net",
+    "fecha": "2026-12-21"
+  },
+  {
+    "id": "7318505465-1797964814",
+    "titulo": "Simulated Violin",
+    "resumen": "Comments",
+    "url": "https://www.virtu.is/p/simulated-violin",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "virtu.is",
+    "fecha": "2026-12-21"
+  },
+  {
     "id": "9683926870-1797736966",
     "titulo": "Claudnt: A chatbot that refuses every request",
     "resumen": "Comments",
@@ -857,6 +1147,26 @@
     "categoria": "Programación",
     "origen": "autonomo",
     "fuente": "quanta.moonlabs.one",
+    "fecha": "2026-12-20"
+  },
+  {
+    "id": "4523503307-1797964814",
+    "titulo": "Ruby 4.1 is the most memory efficient version of Ruby",
+    "resumen": "Comments",
+    "url": "https://railsatscale.com/2026-12-19-ruby-4-1-is-the-most-memory-efficient-version-of-ruby/",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "railsatscale.com",
+    "fecha": "2026-12-20"
+  },
+  {
+    "id": "9250436234-1797964814",
+    "titulo": "Typeface choice affects how quickly, accurately drivers read in-car screens",
+    "resumen": "Comments",
+    "url": "https://www.ucf.edu/news/typeface-choice-affects-how-quickly-accurately-drivers-read-in-car-screens/",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "ucf.edu",
     "fecha": "2026-12-20"
   },
   {
@@ -1217,6 +1527,26 @@
     "categoria": "Programación",
     "origen": "autonomo",
     "fuente": "goodrag.design",
+    "fecha": "2026-12-19"
+  },
+  {
+    "id": "8205606735-1797964814",
+    "titulo": "Daniel64/lspf: Linux version of the IBM mainframe z/OS ISPF Dialogue Manager",
+    "resumen": "Comments",
+    "url": "https://github.com/daniel64/lspf",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "github.com",
+    "fecha": "2026-12-19"
+  },
+  {
+    "id": "9967934235-1797964814",
+    "titulo": "The Sword Polisher Who Chooses Not to Finish",
+    "resumen": "Comments",
+    "url": "https://masters.bespoke-discovery.com/interviews/the-sword-polisher-who-chooses-not-to-finish",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "masters.bespoke-discovery.com",
     "fecha": "2026-12-19"
   },
   {

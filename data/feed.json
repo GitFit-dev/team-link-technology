@@ -100,6 +100,366 @@
     "fecha": "2026-12-23"
   },
   {
+    "id": "4179611035-1798050923",
+    "titulo": "Shellvetica",
+    "resumen": "Comments",
+    "url": "https://eieio.games/shellvetica/",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "eieio.games",
+    "fecha": "2026-12-23"
+  },
+  {
+    "id": "3128707622-1798050923",
+    "titulo": "Beating optimized CUDA with ordinary Rust",
+    "resumen": "Comments",
+    "url": "https://www.vectorware.com/blog/beating-cuda-with-ordinary-rust/",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "vectorware.com",
+    "fecha": "2026-12-23"
+  },
+  {
+    "id": "5631575872-1798050923",
+    "titulo": "Show HN: Inferrax – Rust and Metal 4.1 LLM engine running 95B MoE in 23 GiB",
+    "resumen": "Comments",
+    "url": "https://github.com/erfanzar/inferrex",
+    "categoria": "IA",
+    "origen": "autonomo",
+    "fuente": "github.com",
+    "fecha": "2026-12-23"
+  },
+  {
+    "id": "461251861-1798050923",
+    "titulo": "Show HN: Tracking HN sentiment on AI labs and their models",
+    "resumen": "Comments",
+    "url": "https://www.adriankrebs.ch/hn-lab-sentiment/",
+    "categoria": "IA",
+    "origen": "autonomo",
+    "fuente": "adriankrebs.ch",
+    "fecha": "2026-12-23"
+  },
+  {
+    "id": "559746321-1798050923",
+    "titulo": "Tell HN: Claude Is Stopping My Everything",
+    "resumen": "Comments",
+    "url": "https://news.ycombinator.com/item?id=51019938",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "news.ycombinator.com",
+    "fecha": "2026-12-23"
+  },
+  {
+    "id": "1196018517-1798050923",
+    "titulo": "Inference Engineering for Decision Models",
+    "resumen": "Comments",
+    "url": "https://www.baseten.co/blog/inference-engineering-for-decision-models/",
+    "categoria": "IA",
+    "origen": "autonomo",
+    "fuente": "baseten.co",
+    "fecha": "2026-12-23"
+  },
+  {
+    "id": "3917546068-1798050923",
+    "titulo": "Anthropic doesn't need you forever",
+    "resumen": "Comments",
+    "url": "https://news.ycombinator.com/item?id=51025030",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "news.ycombinator.com",
+    "fecha": "2026-12-23"
+  },
+  {
+    "id": "6843912023-1798050923",
+    "titulo": "Claude 5.6 kills guaranteed JSON outputs and bills you when it fails",
+    "resumen": "Comments",
+    "url": "https://www.notebookcheck.net/Anthropic-announces-Claude-5-6-kills-guaranteed-JSON-outputs-and-bills-you-when-it-fails.1485918.0.html",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "notebookcheck.net",
+    "fecha": "2026-12-23"
+  },
+  {
+    "id": "7297858305-1798050923",
+    "titulo": "Undocumented Hacker News Features",
+    "resumen": "Comments",
+    "url": "https://github.com/minimaxir/hacker-news-undocumented",
+    "categoria": "Ciberseguridad",
+    "origen": "autonomo",
+    "fuente": "github.com",
+    "fecha": "2026-12-23"
+  },
+  {
+    "id": "7229223985-1798050923",
+    "titulo": "The UK Web Archive: continuing our work behind the scenes",
+    "resumen": "Comments",
+    "url": "https://www.bl.uk/stories/blogs/posts/the-uk-web-archive-continuing-our-work-behind-the-scenes",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "bl.uk",
+    "fecha": "2026-12-23"
+  },
+  {
+    "id": "9302529228-1798050923",
+    "titulo": "What the hell happened to SkyMall's IP addresses?",
+    "resumen": "Comments",
+    "url": "https://quin.fyi/posts/skymall.html",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "quin.fyi",
+    "fecha": "2026-12-23"
+  },
+  {
+    "id": "9685681614-1798050923",
+    "titulo": "Companies Race to Make Their Cochlear Implants Invisible",
+    "resumen": "Comments",
+    "url": "https://spectrum.ieee.org/fully-implantable-cochlear-implant-device",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "spectrum.ieee.org",
+    "fecha": "2026-12-23"
+  },
+  {
+    "id": "1073641173-1798050923",
+    "titulo": "Moonshot Kimi 3.2 Flash",
+    "resumen": "Comments",
+    "url": "https://platform.kimi.ai/docs/guide/kimi-k3-2-flash-quickstart",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "platform.kimi.ai",
+    "fecha": "2026-12-23"
+  },
+  {
+    "id": "4294806544-1798050923",
+    "titulo": "Ask HN: Will \"AI Safety and Guardrails\" ultimately lead us to a dystopia?",
+    "resumen": "Comments",
+    "url": "https://news.ycombinator.com/item?id=51020354",
+    "categoria": "IA",
+    "origen": "autonomo",
+    "fuente": "news.ycombinator.com",
+    "fecha": "2026-12-23"
+  },
+  {
+    "id": "8982881067-1798050923",
+    "titulo": "OSS Scanner: Early results and updates",
+    "resumen": "Comments",
+    "url": "https://www.anthropic.com/research/oss-scanner-dec-2026",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "anthropic.com",
+    "fecha": "2026-12-23"
+  },
+  {
+    "id": "4483701419-1798050923",
+    "titulo": "Baldur's Gate II",
+    "resumen": "Comments",
+    "url": "https://www.filfre.net/2026/12/baldurs-gate-ii/",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "filfre.net",
+    "fecha": "2026-12-23"
+  },
+  {
+    "id": "7607447651-1798050923",
+    "titulo": "UTM 5 brings snapshots and disposable VMs to Apple Virtualization",
+    "resumen": "Comments",
+    "url": "https://github.com/utmapp/UTM/releases/tag/v5.0.8",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "github.com",
+    "fecha": "2026-12-23"
+  },
+  {
+    "id": "738469562-1798050923",
+    "titulo": "Air Force shoots down probable drone suspected of violating Finnish airspace",
+    "resumen": "Comments",
+    "url": "https://yle.fi/a/74-20263893",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "yle.fi",
+    "fecha": "2026-12-23"
+  },
+  {
+    "id": "8462291413-1798050923",
+    "titulo": "Calgary Compression Challenge",
+    "resumen": "Comments",
+    "url": "https://mattmahoney.net/dc/calgary.html",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "mattmahoney.net",
+    "fecha": "2026-12-23"
+  },
+  {
+    "id": "3687132334-1798050923",
+    "titulo": "Ask HN: What is your experience with DeepSeek harness?",
+    "resumen": "Comments",
+    "url": "https://news.ycombinator.com/item?id=51021542",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "news.ycombinator.com",
+    "fecha": "2026-12-23"
+  },
+  {
+    "id": "7648976829-1798050923",
+    "titulo": "Microsoft's 1.4B Buildings",
+    "resumen": "Comments",
+    "url": "https://tech.marksblogg.com/ms-buildings-2026-11.html",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "tech.marksblogg.com",
+    "fecha": "2026-12-23"
+  },
+  {
+    "id": "2317217895-1798050923",
+    "titulo": "Walkable Library of Alexandria (48 BC) in 154 KB of Procedural Three.js",
+    "resumen": "Comments",
+    "url": "https://sunfield.dev/alexandria",
+    "categoria": "IA",
+    "origen": "autonomo",
+    "fuente": "sunfield.dev",
+    "fecha": "2026-12-23"
+  },
+  {
+    "id": "8646038044-1798050923",
+    "titulo": "The Langlands Lab",
+    "resumen": "Comments",
+    "url": "https://xenaproject.wordpress.com/2026/12/22/the-langlands-lab/",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "xenaproject.wordpress.com",
+    "fecha": "2026-12-23"
+  },
+  {
+    "id": "4576374429-1798050923",
+    "titulo": "Using GitHub from IPv6-only hosts",
+    "resumen": "Comments",
+    "url": "https://bitblueten.de/posts/2026-01-24-github-ipv6/",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "bitblueten.de",
+    "fecha": "2026-12-23"
+  },
+  {
+    "id": "3570091803-1798050924",
+    "titulo": "New WA Sync Malware Steals WhatsApp Web Sessions, Browser Cookies, and Saved Passwords",
+    "resumen": "Cybersecurity researchers have disclosed details of a large WhatsApp account-theft operation targeting small and medium businesses in the Asia-Pacific region, particularly in Southeast Asia. \"Via a...",
+    "url": "https://thehackernews.com/2026/12/new-wa-sync-malware-steals-whatsapp-web.html",
+    "categoria": "Ciberseguridad",
+    "origen": "autonomo",
+    "fuente": "thehackernews.com",
+    "fecha": "2026-12-23"
+  },
+  {
+    "id": "5309495097-1798050924",
+    "titulo": "Critical MongoDB Ops Manager Flaw Lets Unauthenticated Attackers Reset Admin Passwords",
+    "resumen": "A critical flaw in MongoDB Ops Manager lets an attacker without a login set the password of another local user account, including the Global Owner, the management console's most privileged account....",
+    "url": "https://thehackernews.com/2026/12/critical-mongodb-ops-manager-flaw-lets.html",
+    "categoria": "Ciberseguridad",
+    "origen": "autonomo",
+    "fuente": "thehackernews.com",
+    "fecha": "2026-12-23"
+  },
+  {
+    "id": "2069905427-1798050924",
+    "titulo": "Grafana Patches Critical SQL Expressions Flaw That Could Let Viewers Execute Arbitrary Code",
+    "resumen": "Grafana Labs has patched a critical vulnerability in Grafana, its monitoring and dashboard software, that could crash a server and \"could be used to execute arbitrary code as the Grafana process,\"...",
+    "url": "https://thehackernews.com/2026/12/grafana-patches-critical-sql.html",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "thehackernews.com",
+    "fecha": "2026-12-23"
+  },
+  {
+    "id": "5594469329-1798050924",
+    "titulo": "Attacker Uses AI to Hijack Five Gaming and Software Download Sites to Spread Windows Malware",
+    "resumen": "Cybersecurity researchers have disclosed details of a campaign in which a Russian-language operator used an artificial intelligence (AI)-powered penetration testing tool to compromise five gaming a...",
+    "url": "https://thehackernews.com/2026/12/attacker-uses-ai-to-hijack-five-gaming.html",
+    "categoria": "Ciberseguridad",
+    "origen": "autonomo",
+    "fuente": "thehackernews.com",
+    "fecha": "2026-12-23"
+  },
+  {
+    "id": "4746380113-1798050924",
+    "titulo": "DNSSEC Flaw Let Attackers Trick Major DNS Resolvers Into Authenticating Forged Answers",
+    "resumen": "A flaw in DNSSEC validation allowed three widely used DNS resolvers, BIND, Knot Resolver, and PowerDNS Recursor, to return forged addresses for nonexistent names and mark the answers as authenticat...",
+    "url": "https://thehackernews.com/2026/12/dnssec-flaw-let-attackers-trick-major.html",
+    "categoria": "Cursos nuevos",
+    "origen": "autonomo",
+    "fuente": "thehackernews.com",
+    "fecha": "2026-12-23"
+  },
+  {
+    "id": "4362607852-1798050924",
+    "titulo": "548 Linux Kernel CVEs Land in One Day, Led by 14-Year-Old Local Kernel Memory Read Vulnerability",
+    "resumen": "The Linux kernel project announced 548 CVEs in a single day yesterday, 71% more than in the previous two weeks combined. Among them is a 14-year-old flaw in the TUN network driver that allows an un...",
+    "url": "https://thehackernews.com/2026/12/548-linux-kernel-cves-land-in-one-day.html",
+    "categoria": "Ciberseguridad",
+    "origen": "autonomo",
+    "fuente": "thehackernews.com",
+    "fecha": "2026-12-23"
+  },
+  {
+    "id": "9601516902-1798050924",
+    "titulo": "Redis Confirms Stolen Credentials Were Used to Gain Unauthorized Access After Breach",
+    "resumen": "Credentials exposed in last week's breach of Redis's development systems have been used to gain unauthorized access, the company said yesterday. It has restricted the access it found, is still seei...",
+    "url": "https://thehackernews.com/2026/12/redis-confirms-stolen-credentials-were.html",
+    "categoria": "Ciberseguridad",
+    "origen": "autonomo",
+    "fuente": "thehackernews.com",
+    "fecha": "2026-12-23"
+  },
+  {
+    "id": "9482867369-1798050924",
+    "titulo": "Why Helpdesk Verification Has to Work Both Ways",
+    "resumen": "A Teams message arrives from \"IT Service Desk.\" Teams marks the sender as external, but the request sounds routine. There's a problem with the employee's mailbox, and IT needs a quick remote sessio...",
+    "url": "https://thehackernews.com/2026/12/why-helpdesk-verification-has-to-work.html",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "thehackernews.com",
+    "fecha": "2026-12-23"
+  },
+  {
+    "id": "570833582-1798050924",
+    "titulo": "Hackers Deploy DarkSword on News Sites to Steal iPhone Passwords, Messages and Crypto Wallets",
+    "resumen": "A cluster of nine news sites in the U.A.E., Turkey, Argentina, Venezuela, Nigeria, and Georgia has been observed serving the Coruna and DarkSword exploit chains. This includes the website of Khalee...",
+    "url": "https://thehackernews.com/2026/12/hackers-deploy-darksword-on-news-sites.html",
+    "categoria": "Ciberseguridad",
+    "origen": "autonomo",
+    "fuente": "thehackernews.com",
+    "fecha": "2026-12-23"
+  },
+  {
+    "id": "7480342564-1798050924",
+    "titulo": "Scylla Attacker Got Back In Using Stolen Credentials ScyllaDB Had Already Deleted From Jenkins",
+    "resumen": "The attacker who broke into Scylla Cloud last week got back in on Saturday, using stolen credentials that ScyllaDB had already deleted from its Jenkins build server, according to NebuSec, the incid...",
+    "url": "https://thehackernews.com/2026/12/scylla-attacker-got-back-in-using.html",
+    "categoria": "Ciberseguridad",
+    "origen": "autonomo",
+    "fuente": "thehackernews.com",
+    "fecha": "2026-12-23"
+  },
+  {
+    "id": "4953322955-1798050924",
+    "titulo": "WhatsApp Begins Rolling Out Hybrid Post-Quantum Encryption for One-on-One Chats",
+    "resumen": "WhatsApp has begun rolling out hybrid post-quantum protection for the end-to-end encryption of one-on-one chats on mobile and the web, parent company Meta said on Monday. The upgrade pairs the exis...",
+    "url": "https://thehackernews.com/2026/12/whatsapp-begins-rolling-out-hybrid-post.html",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "thehackernews.com",
+    "fecha": "2026-12-23"
+  },
+  {
+    "id": "9765224881-1798050924",
+    "titulo": "Hackers Behind Ivanti Breach Signed In to Microsoft Tenants Using App Secrets They Created",
+    "resumen": "Attackers who gained access to customers' Microsoft environments using credentials stolen from Ivanti's cloud service desk created their own secrets for other applications there and signed in with...",
+    "url": "https://thehackernews.com/2026/12/hackers-behind-ivanti-breach-signed-in.html",
+    "categoria": "Ciberseguridad",
+    "origen": "autonomo",
+    "fuente": "thehackernews.com",
+    "fecha": "2026-12-23"
+  },
+  {
     "id": "7805682631-1797916608",
     "titulo": "Kimi K3.2 Flash",
     "resumen": "Comments",
@@ -617,6 +977,46 @@
     "categoria": "Programación",
     "origen": "autonomo",
     "fuente": "css-tricks.com",
+    "fecha": "2026-12-22"
+  },
+  {
+    "id": "8221294296-1798050923",
+    "titulo": "The vet who bought a field near Mantua and turned it into a haven for waterbirds",
+    "resumen": "Comments",
+    "url": "https://www.repubblica.it/en/europe/people/2026/12/22/news/mantua_veterinarian_creates_valle_limosa_waterbird_sanctuary-425815685/",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "repubblica.it",
+    "fecha": "2026-12-22"
+  },
+  {
+    "id": "2322201787-1798050923",
+    "titulo": "C Appreciation: Curl",
+    "resumen": "Comments",
+    "url": "https://aartaka.me/curl.html",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "aartaka.me",
+    "fecha": "2026-12-22"
+  },
+  {
+    "id": "1880975259-1798050923",
+    "titulo": "Rust Tokio Mutex vs. Std Mutex",
+    "resumen": "Comments",
+    "url": "https://pdiffley.dev/blog/rust_tokio_vs_std_mutex",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "pdiffley.dev",
+    "fecha": "2026-12-22"
+  },
+  {
+    "id": "9833460004-1798050923",
+    "titulo": "Learn You Galois Fields for Great Good",
+    "resumen": "Comments",
+    "url": "https://xorvoid.com/galois_fields_for_great_good_00.html",
+    "categoria": "Cursos nuevos",
+    "origen": "autonomo",
+    "fuente": "xorvoid.com",
     "fecha": "2026-12-22"
   },
   {
@@ -3877,6 +4277,16 @@
     "categoria": "Programación",
     "origen": "autonomo",
     "fuente": "espn.com",
+    "fecha": "2026-12-16"
+  },
+  {
+    "id": "6604740193-1798050923",
+    "titulo": "Finding Shakespeare in a Haystack",
+    "resumen": "Comments",
+    "url": "https://resobscura.substack.com/p/finding-shakespeare-in-a-haystack",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "resobscura.substack.com",
     "fecha": "2026-12-16"
   },
   {

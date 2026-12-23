@@ -1,5 +1,105 @@
 [
   {
+    "id": "1528917533-1798000396",
+    "titulo": "Cloudflare's Responsible AI page stops saying they don't train LLMs on your data",
+    "resumen": "Comments",
+    "url": "https://news.ycombinator.com/item?id=51016411",
+    "categoria": "IA",
+    "origen": "autonomo",
+    "fuente": "news.ycombinator.com",
+    "fecha": "2026-12-23"
+  },
+  {
+    "id": "3480143422-1798000396",
+    "titulo": "Clint Eastwood Dead at 96",
+    "resumen": "Comments",
+    "url": "https://www.nytimes.com/2026/12/22/movies/clint-eastwood-dead.html",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "nytimes.com",
+    "fecha": "2026-12-23"
+  },
+  {
+    "id": "2439261861-1798000396",
+    "titulo": "A woman who mapped the moon",
+    "resumen": "Comments",
+    "url": "https://www.themarginalian.org/2026/12/20/annabel-olson-usgs/",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "themarginalian.org",
+    "fecha": "2026-12-23"
+  },
+  {
+    "id": "2505645896-1798000396",
+    "titulo": "Tiny Hat Linux – the new distro for old computers",
+    "resumen": "Comments",
+    "url": "https://github.com/xyproto/tinyhat",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "github.com",
+    "fecha": "2026-12-23"
+  },
+  {
+    "id": "5982487701-1798000396",
+    "titulo": "Can decoding dog DNA explain how genes influence personality?",
+    "resumen": "Comments",
+    "url": "https://news.arizona.edu/news/can-decoding-doggie-dna-explain-how-genes-influence-personality",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "news.arizona.edu",
+    "fecha": "2026-12-23"
+  },
+  {
+    "id": "3839913486-1798000396",
+    "titulo": "2027 will be a pivotal year for Rust",
+    "resumen": "Comments",
+    "url": "https://smallcultfollowing.com/babysteps/blog/2026/12/21/reflecting-on-2026/",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "smallcultfollowing.com",
+    "fecha": "2026-12-23"
+  },
+  {
+    "id": "4246105674-1798000396",
+    "titulo": "Ask HN: AI Labs, are there adults in the room?",
+    "resumen": "Comments",
+    "url": "https://news.ycombinator.com/item?id=51017485",
+    "categoria": "IA",
+    "origen": "autonomo",
+    "fuente": "news.ycombinator.com",
+    "fecha": "2026-12-23"
+  },
+  {
+    "id": "3734470193-1798000396",
+    "titulo": "The bitter lesson is still upon us",
+    "resumen": "Comments",
+    "url": "https://plicara.ai/essays/bitter-lesson-still-upon-us/",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "plicara.ai",
+    "fecha": "2026-12-23"
+  },
+  {
+    "id": "4856219495-1798000396",
+    "titulo": "I love you, William Morris",
+    "resumen": "Comments",
+    "url": "https://www.deadlanguagesociety.com/p/i-love-you-william-morris",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "deadlanguagesociety.com",
+    "fecha": "2026-12-23"
+  },
+  {
+    "id": "3567658710-1798000396",
+    "titulo": "What made Bell Labs special? (2012) [pdf]",
+    "resumen": "Comments",
+    "url": "https://sites.stat.columbia.edu/gelman/research/published/bell.pdf",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "sites.stat.columbia.edu",
+    "fecha": "2026-12-23"
+  },
+  {
     "id": "7805682631-1797916608",
     "titulo": "Kimi K3.2 Flash",
     "resumen": "Comments",
@@ -367,6 +467,156 @@
     "categoria": "Ciberseguridad",
     "origen": "autonomo",
     "fuente": "thehackernews.com",
+    "fecha": "2026-12-22"
+  },
+  {
+    "id": "4228958011-1798000396",
+    "titulo": "Starship Caught",
+    "resumen": "Comments",
+    "url": "https://www.space.com/news/live/spacex-starship-flight-16-live-updates-december-22-2026-starship-launch-double-landing-attempt",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "space.com",
+    "fecha": "2026-12-22"
+  },
+  {
+    "id": "1528039459-1798000396",
+    "titulo": "Tell HN: Upvote interesting stories on /newest",
+    "resumen": "Comments",
+    "url": "https://news.ycombinator.com/item?id=51008888",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "news.ycombinator.com",
+    "fecha": "2026-12-22"
+  },
+  {
+    "id": "1534420656-1798000396",
+    "titulo": "OpenRouter Introduces \"Verified ZDR\"",
+    "resumen": "Comments",
+    "url": "https://openrouter.ai/blog/announcements/verified-zdr/",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "openrouter.ai",
+    "fecha": "2026-12-22"
+  },
+  {
+    "id": "2578452847-1798000396",
+    "titulo": "Mistral launching new Max-Tier: $1.8k in Vibe usage",
+    "resumen": "Comments",
+    "url": "https://mistral.ai/pricing/",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "mistral.ai",
+    "fecha": "2026-12-22"
+  },
+  {
+    "id": "4003258878-1798000396",
+    "titulo": "Google got Gemini back to the frontier",
+    "resumen": "Comments",
+    "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-post-training-qa-melvin-johnson/",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "blog.google",
+    "fecha": "2026-12-22"
+  },
+  {
+    "id": "8952299928-1798000396",
+    "titulo": "The Blood programming language",
+    "resumen": "Comments",
+    "url": "https://github.com/anomalyco/blood",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "github.com",
+    "fecha": "2026-12-22"
+  },
+  {
+    "id": "5834842285-1798000396",
+    "titulo": "VioletOS: Smartphone operating system built on the seL4 microkernel",
+    "resumen": "Comments",
+    "url": "https://tellviolet.com/",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "tellviolet.com",
+    "fecha": "2026-12-22"
+  },
+  {
+    "id": "5275600831-1798000396",
+    "titulo": "Ask HN: Best book you read in 2026?",
+    "resumen": "Comments",
+    "url": "https://news.ycombinator.com/item?id=51008021",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "news.ycombinator.com",
+    "fecha": "2026-12-22"
+  },
+  {
+    "id": "6083719326-1798000396",
+    "titulo": "BOOX Picco",
+    "resumen": "Comments",
+    "url": "https://shop.boox.com/products/picco",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "shop.boox.com",
+    "fecha": "2026-12-22"
+  },
+  {
+    "id": "3758600555-1798000396",
+    "titulo": "We have Antithesis at home: testing a Raft implementation in Haskell",
+    "resumen": "Comments",
+    "url": "https://laurentrdc.xyz/posts/antithesis-at-home.html",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "laurentrdc.xyz",
+    "fecha": "2026-12-22"
+  },
+  {
+    "id": "3507445120-1798000396",
+    "titulo": "Anthropic's Crypto-Notes",
+    "resumen": "Comments",
+    "url": "https://github.com/anthropics/crypto-notes",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "github.com",
+    "fecha": "2026-12-22"
+  },
+  {
+    "id": "3078892231-1798000396",
+    "titulo": "Forgejo source repository compromised by disgruntled contributor",
+    "resumen": "Comments",
+    "url": "https://social.anoxinon.de/@Codeberg/117831508891479730",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "social.anoxinon.de",
+    "fecha": "2026-12-22"
+  },
+  {
+    "id": "541678799-1798000396",
+    "titulo": "An update on OpenAI's approach to safety cases",
+    "resumen": "Comments",
+    "url": "https://openai.com/index/openai-safety-cases-update/",
+    "categoria": "IA",
+    "origen": "autonomo",
+    "fuente": "openai.com",
+    "fecha": "2026-12-22"
+  },
+  {
+    "id": "2491588191-1798000396",
+    "titulo": "My challenge to everyone making TLA+ model checkers",
+    "resumen": "Comments",
+    "url": "https://buttondown.com/hillelwayne/archive/my-challenge-to-everyone-making-tla-model-checkers/",
+    "categoria": "IA",
+    "origen": "autonomo",
+    "fuente": "buttondown.com",
+    "fecha": "2026-12-22"
+  },
+  {
+    "id": "413308486-1798000397",
+    "titulo": "What’s !important Newsletter #24",
+    "resumen": "This is it — the last issue of the year! Honestly, I’m surprised at the amount of CSS content out there at this time of year. Like the last issue, this one is absolutely packed. What a great way to...",
+    "url": "https://css-tricks.com/newsletter/whats-important-24/",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "css-tricks.com",
     "fecha": "2026-12-22"
   },
   {
@@ -877,6 +1127,36 @@
     "categoria": "Programación",
     "origen": "autonomo",
     "fuente": "virtu.is",
+    "fecha": "2026-12-21"
+  },
+  {
+    "id": "4571207659-1798000396",
+    "titulo": "New York governor vetoes threat to the open web",
+    "resumen": "Comments",
+    "url": "https://www.eff.org/deeplinks/2026/12/victory-ny-gov-hochul-vetoes-threat-open-web",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "eff.org",
+    "fecha": "2026-12-21"
+  },
+  {
+    "id": "8170897331-1798000396",
+    "titulo": "Next.js now supports Go route handlers",
+    "resumen": "Comments",
+    "url": "https://nextjs.org/docs/app/api-reference/file-conventions/route-go",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "nextjs.org",
+    "fecha": "2026-12-21"
+  },
+  {
+    "id": "2154188398-1798000396",
+    "titulo": "A reconstruction of the 1980s \"Rekursiv\" object-oriented computer, in FPGA",
+    "resumen": "Comments",
+    "url": "https://github.com/rdaum/rekursiv",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "github.com",
     "fecha": "2026-12-21"
   },
   {

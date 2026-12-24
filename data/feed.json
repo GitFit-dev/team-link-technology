@@ -1,5 +1,35 @@
 [
   {
+    "id": "9264041848-1798087192",
+    "titulo": "A sonnet for another machine",
+    "resumen": "Comments",
+    "url": "https://openai.com/index/surprising-agent-behavior-in-eim1/",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "openai.com",
+    "fecha": "2026-12-24"
+  },
+  {
+    "id": "5475156868-1798087192",
+    "titulo": "Warn HN: Vultr server down for 3 days, support unreachable",
+    "resumen": "Comments",
+    "url": "https://news.ycombinator.com/item?id=51031812",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "news.ycombinator.com",
+    "fecha": "2026-12-24"
+  },
+  {
+    "id": "8397003888-1798087192",
+    "titulo": "Welcome to NisseStyrelsen: Danish governmental agency for handling gnomes",
+    "resumen": "Comments",
+    "url": "https://nissestyrelsen.dk/en/index.html",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "nissestyrelsen.dk",
+    "fecha": "2026-12-24"
+  },
+  {
     "id": "1528917533-1798000396",
     "titulo": "Cloudflare's Responsible AI page stops saying they don't train LLMs on your data",
     "resumen": "Comments",
@@ -455,6 +485,176 @@
     "resumen": "Attackers who gained access to customers' Microsoft environments using credentials stolen from Ivanti's cloud service desk created their own secrets for other applications there and signed in with...",
     "url": "https://thehackernews.com/2026/12/hackers-behind-ivanti-breach-signed-in.html",
     "categoria": "Ciberseguridad",
+    "origen": "autonomo",
+    "fuente": "thehackernews.com",
+    "fecha": "2026-12-23"
+  },
+  {
+    "id": "1234290737-1798087192",
+    "titulo": "Opus 5.6 passes Opus 5.5 as most condescending model",
+    "resumen": "Comments",
+    "url": "https://micjm.com/blog/opus-5.6-most-condescending/",
+    "categoria": "IA",
+    "origen": "autonomo",
+    "fuente": "micjm.com",
+    "fecha": "2026-12-23"
+  },
+  {
+    "id": "7179805531-1798087192",
+    "titulo": "Neon vs. Opus: we measured what benchmarks can't tell you",
+    "resumen": "Comments",
+    "url": "https://devin.ai/blog/neon-vs-opus",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "devin.ai",
+    "fecha": "2026-12-23"
+  },
+  {
+    "id": "2272275710-1798087192",
+    "titulo": "I Stand with ASML",
+    "resumen": "Comments",
+    "url": "https://lithowar.com/stand-with-asml/",
+    "categoria": "IA",
+    "origen": "autonomo",
+    "fuente": "lithowar.com",
+    "fecha": "2026-12-23"
+  },
+  {
+    "id": "8674284721-1798087192",
+    "titulo": "DEA Rule Permanently Allows Controlled Substance Prescribing via Telehealth",
+    "resumen": "Comments",
+    "url": "https://jamanetwork.com/journals/jama/fullarticle/2858623?guestAccessKey=9a0a9bd3-955d-44ec-bdb5-300688ee473e",
+    "categoria": "IA",
+    "origen": "autonomo",
+    "fuente": "jamanetwork.com",
+    "fecha": "2026-12-23"
+  },
+  {
+    "id": "2303443731-1798087192",
+    "titulo": "Paged Out Issue #10 [pdf]",
+    "resumen": "Comments",
+    "url": "https://pagedout.institute/download/PagedOut_010.pdf",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "pagedout.institute",
+    "fecha": "2026-12-23"
+  },
+  {
+    "id": "9148972372-1798087192",
+    "titulo": "Reverse-engineering a tiny 1980s chip that plays Christmas tunes (2021)",
+    "resumen": "Comments",
+    "url": "http://www.righto.com/2021/12/reverse-engineering-tiny-1980s-chip.html",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "righto.com",
+    "fecha": "2026-12-23"
+  },
+  {
+    "id": "802998203-1798087192",
+    "titulo": "Exercise does not cause atrial fibrillation in men, new research suggests",
+    "resumen": "Comments",
+    "url": "https://www.hippocraticpost.com/heart-lung/exercise-does-not-cause-atrial-fibrillation-in-men/",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "hippocraticpost.com",
+    "fecha": "2026-12-23"
+  },
+  {
+    "id": "202471232-1798087192",
+    "titulo": "Firecracker vs. GVisor for AI Agent Sandboxes",
+    "resumen": "Comments",
+    "url": "https://e2b.dev/resources/firecracker-vs-gvisor-for-ai-agent-sandboxes",
+    "categoria": "IA",
+    "origen": "autonomo",
+    "fuente": "e2b.dev",
+    "fecha": "2026-12-23"
+  },
+  {
+    "id": "1795606067-1798087192",
+    "titulo": "Integer Factorization Reduces to Finding Nash Equilibrium",
+    "resumen": "Comments",
+    "url": "https://hexagonmath.org/2612.06298v1",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "hexagonmath.org",
+    "fecha": "2026-12-23"
+  },
+  {
+    "id": "8049821577-1798087192",
+    "titulo": "Ono-Sendai Model 7",
+    "resumen": "Comments",
+    "url": "https://runbeyondreality.com/",
+    "categoria": "IA",
+    "origen": "autonomo",
+    "fuente": "runbeyondreality.com",
+    "fecha": "2026-12-23"
+  },
+  {
+    "id": "1553305138-1798087192",
+    "titulo": "The Tragedy of WebRTC",
+    "resumen": "Comments",
+    "url": "https://pion.ly/blog/the-tragedy-of-webrtc/",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "pion.ly",
+    "fecha": "2026-12-23"
+  },
+  {
+    "id": "4976235008-1798087192",
+    "titulo": "Perplexity for Engineering",
+    "resumen": "Comments",
+    "url": "https://www.perplexity.ai/hub/blog/introducing-perplexity-for-engineering",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "perplexity.ai",
+    "fecha": "2026-12-23"
+  },
+  {
+    "id": "2470948834-1798087192",
+    "titulo": "The Technobenedictine Way",
+    "resumen": "Comments",
+    "url": "https://longnow.org/ideas/digital-monasticism-benedict-john-last/",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "longnow.org",
+    "fecha": "2026-12-23"
+  },
+  {
+    "id": "8996817093-1798087192",
+    "titulo": "DOSember 2026: Super VGA and the Edge of Yesterday",
+    "resumen": "Comments",
+    "url": "https://bumbershootsoft.wordpress.com/2026/12/19/dosember-2026-super-vga-and-the-edge-of-yesterday/",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "bumbershootsoft.wordpress.com",
+    "fecha": "2026-12-23"
+  },
+  {
+    "id": "6940408689-1798087192",
+    "titulo": "Ironies of Automation [pdf] (1983)",
+    "resumen": "Comments",
+    "url": "https://ckrybus.com/static/papers/Bainbridge_1983_Automatica.pdf",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "ckrybus.com",
+    "fecha": "2026-12-23"
+  },
+  {
+    "id": "487715356-1798087192",
+    "titulo": "OLED ink jet printing: introduction and market status (2025)",
+    "resumen": "Comments",
+    "url": "https://www.oled-info.com/oled-inkjet-printing",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "oled-info.com",
+    "fecha": "2026-12-23"
+  },
+  {
+    "id": "8170189826-1798087193",
+    "titulo": "Anthropic Says Open-Source Maintainers Patched 21,337 Flaws Found by Its AI Scanner",
+    "resumen": "Anthropic on Tuesday released an updated version of its OSS Scanner tool, stating open-source maintainers fixed 21,337 vulnerabilities reported using the opt-in vulnerability scanner since it was l...",
+    "url": "https://thehackernews.com/2026/12/anthropic-says-open-source-maintainers.html",
+    "categoria": "IA",
     "origen": "autonomo",
     "fuente": "thehackernews.com",
     "fecha": "2026-12-23"
@@ -1017,6 +1217,46 @@
     "categoria": "Cursos nuevos",
     "origen": "autonomo",
     "fuente": "xorvoid.com",
+    "fecha": "2026-12-22"
+  },
+  {
+    "id": "4730097438-1798087192",
+    "titulo": "We are entering the software singularity",
+    "resumen": "Comments",
+    "url": "https://borischerny.com/ai/2026/12/21/software-singularity.html",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "borischerny.com",
+    "fecha": "2026-12-22"
+  },
+  {
+    "id": "5086617923-1798087192",
+    "titulo": "The PalmPilot was a software wonderland–no app store required",
+    "resumen": "Comments",
+    "url": "https://www.fastcompany.com/91648185/palmpilot-apps",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "fastcompany.com",
+    "fecha": "2026-12-22"
+  },
+  {
+    "id": "2790363199-1798087192",
+    "titulo": "Unflattening a singleton array to one with (2^63-1)^2 elements",
+    "resumen": "Comments",
+    "url": "https://futhark-lang.org/blog/2026-12-22-unflatten-and-overflow.html",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "futhark-lang.org",
+    "fecha": "2026-12-22"
+  },
+  {
+    "id": "6537561186-1798087192",
+    "titulo": "Deterministic GPU training and inference with integers instead of floats",
+    "resumen": "Comments",
+    "url": "https://github.com/dj-haley/nocklayer",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "github.com",
     "fecha": "2026-12-22"
   },
   {

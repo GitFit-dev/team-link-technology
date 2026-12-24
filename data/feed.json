@@ -30,6 +30,216 @@
     "fecha": "2026-12-24"
   },
   {
+    "id": "1473391532-1798136030",
+    "titulo": "An Arm Hackintosh with a Metal driver for AMD RDNA3 GPUs",
+    "resumen": "Comments",
+    "url": "https://www.jeffgeerling.com/blog/2026/thelio-astra-hackintosh-with-amd-gpu/",
+    "categoria": "Ciberseguridad",
+    "origen": "autonomo",
+    "fuente": "jeffgeerling.com",
+    "fecha": "2026-12-24"
+  },
+  {
+    "id": "5537722964-1798136030",
+    "titulo": "The CIA Station in Mexico: The Last JFK Assassination Records Secrets",
+    "resumen": "Comments",
+    "url": "https://nsarchive.gwu.edu/briefing-book/intelligence-mexico/2026-10-01/cia-station-mexico-last-jfk-assassination-records",
+    "categoria": "IA",
+    "origen": "autonomo",
+    "fuente": "nsarchive.gwu.edu",
+    "fecha": "2026-12-24"
+  },
+  {
+    "id": "9427739586-1798136030",
+    "titulo": "Dutch court orders Meta to halt sales of smart glasses in the Netherlands",
+    "resumen": "Comments",
+    "url": "https://www.reuters.com/world/dutch-court-orders-meta-halt-sales-smart-glasses-netherlands-2026-12-24/",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "reuters.com",
+    "fecha": "2026-12-24"
+  },
+  {
+    "id": "1704296991-1798136030",
+    "titulo": "Jensen Huang says Nvidia will now be a frontier AI model company",
+    "resumen": "Comments",
+    "url": "https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda",
+    "categoria": "IA",
+    "origen": "autonomo",
+    "fuente": "vectorwire.ai",
+    "fecha": "2026-12-24"
+  },
+  {
+    "id": "2351813818-1798136030",
+    "titulo": "Tell HN: Merry Christmas",
+    "resumen": "Comments",
+    "url": "https://news.ycombinator.com/item?id=51039205",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "news.ycombinator.com",
+    "fecha": "2026-12-24"
+  },
+  {
+    "id": "5237706546-1798136030",
+    "titulo": "New technology can diagnose four deadly diseases in an hour with little blood",
+    "resumen": "Comments",
+    "url": "https://conductorshare.nd.edu/news/new-technology-can-diagnose-four-deadly-diseases-in-an-hour/",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "conductorshare.nd.edu",
+    "fecha": "2026-12-24"
+  },
+  {
+    "id": "2004390630-1798136030",
+    "titulo": "Show HN: I rebuilt 5.3 km of the Berlin Wall in 3D, with its 1984 graffiti",
+    "resumen": "Comments",
+    "url": "https://mackgrenfell.com/berlin-wall",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "mackgrenfell.com",
+    "fecha": "2026-12-24"
+  },
+  {
+    "id": "1777019728-1798136030",
+    "titulo": "Show HN: BUSE – Block Devices in Userspace",
+    "resumen": "Comments",
+    "url": "https://github.com/guilt/buse",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "github.com",
+    "fecha": "2026-12-24"
+  },
+  {
+    "id": "1720408422-1798136030",
+    "titulo": "Neutrino-2: Frontier 26B Reasoning in 4.8 GB",
+    "resumen": "Comments",
+    "url": "https://www.fermionresearch.com/research/neutrino-2/",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "fermionresearch.com",
+    "fecha": "2026-12-24"
+  },
+  {
+    "id": "2982432909-1798136030",
+    "titulo": "Rust 1.101.0",
+    "resumen": "Comments",
+    "url": "https://blog.rust-lang.org/2026/12/24/Rust-1.101.0/",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "blog.rust-lang.org",
+    "fecha": "2026-12-24"
+  },
+  {
+    "id": "3342335495-1798136030",
+    "titulo": "Samsung moves SmartThings API access behind paywall",
+    "resumen": "Comments",
+    "url": "https://community.smartthings.com/t/changes-to-the-smartthings-integration-for-home-assistant-what-s-happening-and-what-you-need-to-do/311942",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "community.smartthings.com",
+    "fecha": "2026-12-24"
+  },
+  {
+    "id": "7619606576-1798136030",
+    "titulo": "OneText (YC W23) Is Hiring an Engineering Leader (Remote or SF Bay Area)",
+    "resumen": "Comments",
+    "url": "https://gist.github.com/bluepnume/2be1e766a043093833e3caed026f569c",
+    "categoria": "Trabajo",
+    "origen": "autonomo",
+    "fuente": "gist.github.com",
+    "fecha": "2026-12-24"
+  },
+  {
+    "id": "5686437957-1798136030",
+    "titulo": "Ask HN: Is leasing Apple Studio M5 Ultra 256GB RAM the best AI subscription?",
+    "resumen": "Comments",
+    "url": "https://news.ycombinator.com/item?id=51039208",
+    "categoria": "IA",
+    "origen": "autonomo",
+    "fuente": "news.ycombinator.com",
+    "fecha": "2026-12-24"
+  },
+  {
+    "id": "7951000669-1798136030",
+    "titulo": "Derek Lowe: A Clinical Trial Nightmare",
+    "resumen": "Comments",
+    "url": "https://www.science.org/content/blog-post/clinical-trial-nightmare",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "science.org",
+    "fecha": "2026-12-24"
+  },
+  {
+    "id": "7583923965-1798136031",
+    "titulo": "PaperCut Warns of AI-Generated Attacks Targeting Internet-Facing NG/MF Servers",
+    "resumen": "PaperCut has issued an advance warning that threat actors are using artificial intelligence (AI) tools to devise sophisticated attacks against internet-exposed PaperCut NG/MF servers. The software...",
+    "url": "https://thehackernews.com/2026/12/papercut-warns-of-ai-generated-attacks.html",
+    "categoria": "Ciberseguridad",
+    "origen": "autonomo",
+    "fuente": "thehackernews.com",
+    "fecha": "2026-12-24"
+  },
+  {
+    "id": "901917054-1798136031",
+    "titulo": "Hackers Plant Card-Skimming Loaders on 300+ Payment Pages, Including Tax and Social Security Portals",
+    "resumen": "The card stealer that was discovered last month on dozens of U.S. newspaper checkout pages has been identified as a single deployment that's part of a much broader operation that spans more than 30...",
+    "url": "https://thehackernews.com/2026/12/hackers-plant-card-skimming-loaders-on.html",
+    "categoria": "Ciberseguridad",
+    "origen": "autonomo",
+    "fuente": "thehackernews.com",
+    "fecha": "2026-12-24"
+  },
+  {
+    "id": "4778829453-1798136031",
+    "titulo": "ThreatsDay: Signal Tip Line Hijack, Malicious AI Model Repo, 83-Country Botnet and 17 More Stories",
+    "resumen": "A few government websites in Australia are getting Christmas off. Some even have a date and time to be back at work. The people suspected of hijacking a newsroom's confidential tip line seem to hav...",
+    "url": "https://thehackernews.com/2026/12/threatsday-signal-tip-line-hijack.html",
+    "categoria": "IA",
+    "origen": "autonomo",
+    "fuente": "thehackernews.com",
+    "fecha": "2026-12-24"
+  },
+  {
+    "id": "3104604389-1798136031",
+    "titulo": "Researchers Uncover 40+ Hugging Face Repositories Used to Test Attacks on AI Infrastructure",
+    "resumen": "Cybersecurity researchers have disclosed details of a coordinated campaign that's abusing Hugging Face repositories to devise various ways to target artificial intelligence (AI) model infrastructur...",
+    "url": "https://thehackernews.com/2026/12/researchers-uncover-40-hugging-face.html",
+    "categoria": "IA",
+    "origen": "autonomo",
+    "fuente": "thehackernews.com",
+    "fecha": "2026-12-24"
+  },
+  {
+    "id": "6562869460-1798136031",
+    "titulo": "Attackers Exploit 3 Critical Trellix HX Flaws, Including a CVSS 10.0 Command Execution Flaw",
+    "resumen": "Multiple security vulnerabilities impacting Trellix HX appliances have come under active exploitation, European cybersecurity agencies have warned. The three critical-severity security flaws are li...",
+    "url": "https://thehackernews.com/2026/12/attackers-exploit-3-critical-trellix-hx.html",
+    "categoria": "Ciberseguridad",
+    "origen": "autonomo",
+    "fuente": "thehackernews.com",
+    "fecha": "2026-12-24"
+  },
+  {
+    "id": "7818344898-1798136031",
+    "titulo": "Microsoft Warns of Unpatched SMB Flaw That Defeats Signing in Windows 11 and Windows Server",
+    "resumen": "Windows 11 and Windows Server carry an unpatched flaw in SMB signing, the protection meant to stop file-sharing traffic from being tampered with in transit, Microsoft warned yesterday. An attacker...",
+    "url": "https://thehackernews.com/2026/12/microsoft-warns-of-unpatched-smb-flaw.html",
+    "categoria": "Ciberseguridad",
+    "origen": "autonomo",
+    "fuente": "thehackernews.com",
+    "fecha": "2026-12-24"
+  },
+  {
+    "id": "4362483159-1798136031",
+    "titulo": "Hackers Exploit Two Quantum CatDV Zero-Days to Create Admin Accounts and Write Files",
+    "resumen": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Wednesday added four vulnerabilities impacting Six Apart Movable Type and Quantum CatDV Server to its Known Exploited Vulnerabili...",
+    "url": "https://thehackernews.com/2026/12/hackers-exploit-two-quantum-catdv-zero.html",
+    "categoria": "Ciberseguridad",
+    "origen": "autonomo",
+    "fuente": "thehackernews.com",
+    "fecha": "2026-12-24"
+  },
+  {
     "id": "1528917533-1798000396",
     "titulo": "Cloudflare's Responsible AI page stops saying they don't train LLMs on your data",
     "resumen": "Comments",
@@ -660,6 +870,46 @@
     "fecha": "2026-12-23"
   },
   {
+    "id": "9257130615-1798136030",
+    "titulo": "Community Sans: an average of crowdsourced handwriting",
+    "resumen": "Comments",
+    "url": "https://communitysans.com/",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "communitysans.com",
+    "fecha": "2026-12-23"
+  },
+  {
+    "id": "6548508558-1798136030",
+    "titulo": "Gorilla Arm Syndrome (2022)",
+    "resumen": "Comments",
+    "url": "https://tiller.fyi/gorilla-arms/",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "tiller.fyi",
+    "fecha": "2026-12-23"
+  },
+  {
+    "id": "5958237341-1798136030",
+    "titulo": "Ask HN: Anyone here run A/B tests in physical stores?",
+    "resumen": "Comments",
+    "url": "https://news.ycombinator.com/item?id=51018893",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "news.ycombinator.com",
+    "fecha": "2026-12-23"
+  },
+  {
+    "id": "7375390453-1798136030",
+    "titulo": "Show HN: Rarewords – How rare is your voacbulary?",
+    "resumen": "Comments",
+    "url": "https://pzlgames.com/games/rarewords/",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "pzlgames.com",
+    "fecha": "2026-12-23"
+  },
+  {
     "id": "7805682631-1797916608",
     "titulo": "Kimi K3.2 Flash",
     "resumen": "Comments",
@@ -1257,6 +1507,46 @@
     "categoria": "Programación",
     "origen": "autonomo",
     "fuente": "github.com",
+    "fecha": "2026-12-22"
+  },
+  {
+    "id": "503792403-1798136030",
+    "titulo": "Anatomy of a Shakespeare Discovery",
+    "resumen": "Comments",
+    "url": "https://www.folger.edu/blogs/shakespeare-and-beyond/anatomy-of-a-shakespeare-discovery/",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "folger.edu",
+    "fecha": "2026-12-22"
+  },
+  {
+    "id": "3445590328-1798136030",
+    "titulo": "White-tailed deer glow under UV light, generating photoluminescence",
+    "resumen": "Comments",
+    "url": "https://news.uga.edu/glowing-deer/",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "news.uga.edu",
+    "fecha": "2026-12-22"
+  },
+  {
+    "id": "8946432690-1798136030",
+    "titulo": "New Inkling Interaction Model",
+    "resumen": "Comments",
+    "url": "https://thinkingmachines.ai/news/inkling-interaction/",
+    "categoria": "IA",
+    "origen": "autonomo",
+    "fuente": "thinkingmachines.ai",
+    "fecha": "2026-12-22"
+  },
+  {
+    "id": "6287451939-1798136030",
+    "titulo": "Ugly (but fast) dot product",
+    "resumen": "Comments",
+    "url": "https://fedemagnani.github.io/llm/2026/12/07/ugly-but-fast-dot-product.html",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "fedemagnani.github.io",
     "fecha": "2026-12-22"
   },
   {

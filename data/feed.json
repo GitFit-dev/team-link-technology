@@ -30,6 +30,306 @@
     "fecha": "2026-12-25"
   },
   {
+    "id": "6554260169-1798222488",
+    "titulo": "Found a backdoor on my NixOS laptop",
+    "resumen": "Comments",
+    "url": "https://discourse.nixos.org/t/found-a-backdoor-on-my-nixos-laptop-disguised-as-a-nix-update-service/80793",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "discourse.nixos.org",
+    "fecha": "2026-12-25"
+  },
+  {
+    "id": "7946964932-1798222488",
+    "titulo": "Inference Cooperative is AI under users' control",
+    "resumen": "Comments",
+    "url": "https://docs.inference.coop/",
+    "categoria": "IA",
+    "origen": "autonomo",
+    "fuente": "docs.inference.coop",
+    "fecha": "2026-12-25"
+  },
+  {
+    "id": "411869037-1798222488",
+    "titulo": "The Grug Brained Developer (2022)",
+    "resumen": "Comments",
+    "url": "https://grugbrain.dev/",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "grugbrain.dev",
+    "fecha": "2026-12-25"
+  },
+  {
+    "id": "460550823-1798222488",
+    "titulo": "Ask HN: Does Anthropic use opted-out Claude traces to build RL environments?",
+    "resumen": "Comments",
+    "url": "https://news.ycombinator.com/item?id=51050528",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "news.ycombinator.com",
+    "fecha": "2026-12-25"
+  },
+  {
+    "id": "5560564247-1798222488",
+    "titulo": "KFC Japan breach exposes up to 17.45M app accounts",
+    "resumen": "Comments",
+    "url": "https://japan.kfc.co.jp/news_release/8208",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "japan.kfc.co.jp",
+    "fecha": "2026-12-25"
+  },
+  {
+    "id": "7531563027-1798222488",
+    "titulo": "Show HN: Kiri – macOS text editor with SSH, GB files, and live Markdown preview",
+    "resumen": "Comments",
+    "url": "https://github.com/ErikHellman/kiri/",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "github.com",
+    "fecha": "2026-12-25"
+  },
+  {
+    "id": "7115202406-1798222488",
+    "titulo": "France suspends online fine payments after ANSSI confirms compromise",
+    "resumen": "Comments",
+    "url": "https://hol.org/blog/france-antai-amendes-fine-payment-suspended",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "hol.org",
+    "fecha": "2026-12-25"
+  },
+  {
+    "id": "7674339213-1798222488",
+    "titulo": "Opus disagreed with my decisions changed my project and lied about it",
+    "resumen": "Comments",
+    "url": "https://twitter.com/ky__zo/status/2136193907243286847",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "twitter.com",
+    "fecha": "2026-12-25"
+  },
+  {
+    "id": "4725445024-1798222488",
+    "titulo": "Christmas HN Edition?",
+    "resumen": "Comments",
+    "url": "https://news.ycombinator.com/item?id=51050983",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "news.ycombinator.com",
+    "fecha": "2026-12-25"
+  },
+  {
+    "id": "9139201696-1798222488",
+    "titulo": "What's New in Ruby 4.1, Compared with Ruby 4.0 and 3.4",
+    "resumen": "Comments",
+    "url": "https://codewithrails.com/blog/ruby-4-1-whats-new/",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "codewithrails.com",
+    "fecha": "2026-12-25"
+  },
+  {
+    "id": "2578405084-1798222488",
+    "titulo": "Ladybird 2026.52.0 (alpha); password manager improvements, among others",
+    "resumen": "Comments",
+    "url": "https://github.com/LadybirdBrowser/ladybird/releases/tag/2026.52.0",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "github.com",
+    "fecha": "2026-12-25"
+  },
+  {
+    "id": "6742271582-1798222488",
+    "titulo": "Coinbase Hack – $80M+ Stolen",
+    "resumen": "Comments",
+    "url": "https://crypto.news/coinbase-confirms-corporate-funds-theft/",
+    "categoria": "Ciberseguridad",
+    "origen": "autonomo",
+    "fuente": "crypto.news",
+    "fecha": "2026-12-25"
+  },
+  {
+    "id": "1741616591-1798222488",
+    "titulo": "Show HN: Microsprite – Pixel art editor with Godot/Phaser export and MCP",
+    "resumen": "Comments",
+    "url": "https://microsprite.com/",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "microsprite.com",
+    "fecha": "2026-12-25"
+  },
+  {
+    "id": "6317959261-1798222488",
+    "titulo": "Ask HN: Cyberattacks and data breaches – what do you do?",
+    "resumen": "Comments",
+    "url": "https://news.ycombinator.com/item?id=51050386",
+    "categoria": "Ciberseguridad",
+    "origen": "autonomo",
+    "fuente": "news.ycombinator.com",
+    "fecha": "2026-12-25"
+  },
+  {
+    "id": "4624843445-1798222488",
+    "titulo": "Opus had silently removed full protein sequences from our mutation SFT data",
+    "resumen": "Comments",
+    "url": "https://twitter.com/wufang40615703/status/2136311263143874671",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "twitter.com",
+    "fecha": "2026-12-25"
+  },
+  {
+    "id": "8102945318-1798222488",
+    "titulo": "Tell HN: Bitbucket deleted my years old repositories without warning",
+    "resumen": "Comments",
+    "url": "https://news.ycombinator.com/item?id=51048950",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "news.ycombinator.com",
+    "fecha": "2026-12-25"
+  },
+  {
+    "id": "870198195-1798222488",
+    "titulo": "The Grug Brained AI-Developer: An LLM Appendix (2025)",
+    "resumen": "Comments",
+    "url": "https://blog.remote-mcp.com/p/the-grug-brained-ai-developer-an-e3a",
+    "categoria": "IA",
+    "origen": "autonomo",
+    "fuente": "blog.remote-mcp.com",
+    "fecha": "2026-12-25"
+  },
+  {
+    "id": "9174783819-1798222488",
+    "titulo": "Show HN: Rejigged - New Designs from Technic sets you already own",
+    "resumen": "Comments",
+    "url": "https://rejigged.app/",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "rejigged.app",
+    "fecha": "2026-12-25"
+  },
+  {
+    "id": "3149742811-1798222488",
+    "titulo": "Show HN: Swift Native – iOS and Android apps in Swift with hot reload",
+    "resumen": "Comments",
+    "url": "https://github.com/cl3m/swift-native",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "github.com",
+    "fecha": "2026-12-25"
+  },
+  {
+    "id": "1030189688-1798222488",
+    "titulo": "Anacron was backdoored, what now",
+    "resumen": "Comments",
+    "url": "https://codon.org.uk/~mjg59/blog/p/anacron-was-backdoored-what-now/",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "codon.org.uk",
+    "fecha": "2026-12-25"
+  },
+  {
+    "id": "40103497-1798222488",
+    "titulo": "CollectWise (YC F24) Is Hiring",
+    "resumen": "Comments",
+    "url": "https://www.ycombinator.com/companies/collectwise/jobs/uKvLGxS-senior-software-engineer-machine-learning-infrastructure",
+    "categoria": "Trabajo",
+    "origen": "autonomo",
+    "fuente": "ycombinator.com",
+    "fecha": "2026-12-25"
+  },
+  {
+    "id": "4421940501-1798222488",
+    "titulo": "How Perplexity made sessions faster",
+    "resumen": "Comments",
+    "url": "https://www.perplexity.ai/hub/blog/how-perplexity-made-sessions-faster",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "perplexity.ai",
+    "fecha": "2026-12-25"
+  },
+  {
+    "id": "8341982056-1798222488",
+    "titulo": "Series of failures caused measles epidemic, killed more than 1400 in Bangladesh",
+    "resumen": "Comments",
+    "url": "https://www.science.org/content/article/series-failures-caused-measles-epidemic-killed-more-1400-children-bangladesh",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "science.org",
+    "fecha": "2026-12-25"
+  },
+  {
+    "id": "1269277383-1798222488",
+    "titulo": "Hackers Exploit Coinbase Deposit Processing Bug to Steal Corporate Funds",
+    "resumen": "Attackers exploited a bug in Coinbase's deposit processing today to steal the cryptocurrency exchange's own money, the company said. It called the loss \"a small amount\" of corporate cash and said t...",
+    "url": "https://thehackernews.com/2026/12/hackers-exploit-coinbase-deposit.html",
+    "categoria": "Ciberseguridad",
+    "origen": "autonomo",
+    "fuente": "thehackernews.com",
+    "fecha": "2026-12-25"
+  },
+  {
+    "id": "9847957711-1798222488",
+    "titulo": "Adminer Fixes Critical Pre-Auth RCE Flaw, But Official Docker Image Still Ships Vulnerable Version",
+    "resumen": "Adminer has released version 6.3.4 to close a critical flaw that allowed a visitor without an account to run code on the web server via the login page. The attack goes through the database manageme...",
+    "url": "https://thehackernews.com/2026/12/adminer-fixes-critical-pre-auth-rce.html",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "thehackernews.com",
+    "fecha": "2026-12-25"
+  },
+  {
+    "id": "969723462-1798222488",
+    "titulo": "Lazarus Deploys Rewritten BLINDINGCAN With Tools to Decrypt Chrome and Edge Passwords",
+    "resumen": "Cybersecurity researchers have identified a new generation of a backdoor called BLINDINGCAN that has been put to use by the North Korea-linked Lazarus Group (aka Hidden Cobra), targeting a machine...",
+    "url": "https://thehackernews.com/2026/12/lazarus-deploys-rewritten-blindingcan.html",
+    "categoria": "Ciberseguridad",
+    "origen": "autonomo",
+    "fuente": "thehackernews.com",
+    "fecha": "2026-12-25"
+  },
+  {
+    "id": "1522709155-1798222488",
+    "titulo": "Researcher Finds 3 wolfSSL Client Certificate Bypasses, All Patched With No CVEs to Track",
+    "resumen": "An nginx server that rejected a client's certificate accepted the same client's next request, because the failed first attempt had changed which certificate authorities the server trusted. The resu...",
+    "url": "https://thehackernews.com/2026/12/researcher-finds-3-wolfssl-client.html",
+    "categoria": "Ciberseguridad",
+    "origen": "autonomo",
+    "fuente": "thehackernews.com",
+    "fecha": "2026-12-25"
+  },
+  {
+    "id": "4127552423-1798222488",
+    "titulo": "iOS Certificate Flaw Could Let Nearby Attackers Force iPhones to Open AirDrop PDFs Without a Tap",
+    "resumen": "A certificate flaw in iOS let a nearby attacker pose as an iPhone's owner via AirDrop and push a file that opened without a tap, even on phones set to receive only from contacts, security firm Cali...",
+    "url": "https://thehackernews.com/2026/12/researchers-exploit-ios-certificate.html",
+    "categoria": "Ciberseguridad",
+    "origen": "autonomo",
+    "fuente": "thehackernews.com",
+    "fecha": "2026-12-25"
+  },
+  {
+    "id": "6405998245-1798222488",
+    "titulo": "Leaked Adoptium Key Used to Sign Temurin 17 Marketplace Listing with Altered Download URL",
+    "resumen": "A bot account belonging to Eclipse Adoptium pointed the marketplace download link for a Linux build of Eclipse Temurin 17, the project's widely used free Java development kit, at an outside web hos...",
+    "url": "https://thehackernews.com/2026/12/leaked-adoptium-key-used-to-sign.html",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "thehackernews.com",
+    "fecha": "2026-12-25"
+  },
+  {
+    "id": "8944217309-1798222488",
+    "titulo": "Google Uncovers Linux Backdoor Hidden in Anacron Package Shipped with Ubuntu and Debian",
+    "resumen": "Cybersecurity researchers have disclosed details of a backdoor inserted into Debian's anacron that's capable of running a small, preselected payload with root privileges. The modification, which or...",
+    "url": "https://thehackernews.com/2026/12/google-uncovers-linux-backdoor-hidden.html",
+    "categoria": "Ciberseguridad",
+    "origen": "autonomo",
+    "fuente": "thehackernews.com",
+    "fecha": "2026-12-25"
+  },
+  {
     "id": "9264041848-1798087192",
     "titulo": "A sonnet for another machine",
     "resumen": "Comments",

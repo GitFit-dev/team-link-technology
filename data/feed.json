@@ -1,5 +1,35 @@
 [
   {
+    "id": "1940157116-1798172465",
+    "titulo": "What's New in Ruby 4.1",
+    "resumen": "Comments",
+    "url": "https://nithinbekal.com/posts/ruby-4-1/",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "nithinbekal.com",
+    "fecha": "2026-12-25"
+  },
+  {
+    "id": "1053077825-1798172465",
+    "titulo": "Zerotier Data Security Incident",
+    "resumen": "Comments",
+    "url": "https://status.zerotier.com/posts/details/PEAUZTB",
+    "categoria": "Ciberseguridad",
+    "origen": "autonomo",
+    "fuente": "status.zerotier.com",
+    "fecha": "2026-12-25"
+  },
+  {
+    "id": "7063777922-1798172465",
+    "titulo": "Meta's legal exposure for spammy ads isn't going away quickly",
+    "resumen": "Comments",
+    "url": "https://blog.ericgoldman.org/archives/2026/12/metas-legal-exposure-for-spammy-ads-isnt-going-away-quickly.htm",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "blog.ericgoldman.org",
+    "fecha": "2026-12-25"
+  },
+  {
     "id": "9264041848-1798087192",
     "titulo": "A sonnet for another machine",
     "resumen": "Comments",
@@ -237,6 +267,96 @@
     "categoria": "Ciberseguridad",
     "origen": "autonomo",
     "fuente": "thehackernews.com",
+    "fecha": "2026-12-24"
+  },
+  {
+    "id": "1636942505-1798172465",
+    "titulo": "Backdoor in upstream anacron since Dec 2025",
+    "resumen": "Comments",
+    "url": "https://www.openwall.com/lists/oss-security/2026/12/24/12",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "openwall.com",
+    "fecha": "2026-12-24"
+  },
+  {
+    "id": "3549150283-1798172465",
+    "titulo": "A full 0-click AirDrop chain from a TLS bug",
+    "resumen": "Comments",
+    "url": "https://calif.io/research/airdrop",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "calif.io",
+    "fecha": "2026-12-24"
+  },
+  {
+    "id": "2010636575-1798172465",
+    "titulo": "Roc is sans-io",
+    "resumen": "Comments",
+    "url": "https://arjunbajaj.com/roc-is-sans-io/",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "arjunbajaj.com",
+    "fecha": "2026-12-24"
+  },
+  {
+    "id": "3135036171-1798172465",
+    "titulo": "An Ode to Header Files (2025)",
+    "resumen": "Comments",
+    "url": "https://blog.reverberate.org/2025/01/27/an-ode-to-header-files.html",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "blog.reverberate.org",
+    "fecha": "2026-12-24"
+  },
+  {
+    "id": "4077951155-1798172465",
+    "titulo": "The IBM mainframe: How it runs and why it survives (2023)",
+    "resumen": "Comments",
+    "url": "https://arstechnica.com/information-technology/2023/07/the-ibm-mainframe-how-it-runs-and-why-it-survives/",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "arstechnica.com",
+    "fecha": "2026-12-24"
+  },
+  {
+    "id": "8612441688-1798172465",
+    "titulo": "I built a live commentator for my kids' table hockey game",
+    "resumen": "Comments",
+    "url": "https://simedw.com/2026/12/23/tinyrink-ice-hockey/",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "simedw.com",
+    "fecha": "2026-12-24"
+  },
+  {
+    "id": "489125848-1798172465",
+    "titulo": "The App Store and the end of software scarcity",
+    "resumen": "Comments",
+    "url": "https://www.manton.org/2026/12/24/the-app-store-and-the.html",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "manton.org",
+    "fecha": "2026-12-24"
+  },
+  {
+    "id": "368492907-1798172465",
+    "titulo": "Amazon Makes Its Pregnant Workers Hoist, Haul, and Strain in Violation",
+    "resumen": "Comments",
+    "url": "https://rewirenewsgroup.com/2026/12/23/amazon-pregnant-workers-lawsuit/",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "rewirenewsgroup.com",
+    "fecha": "2026-12-24"
+  },
+  {
+    "id": "2789104597-1798172465",
+    "titulo": "Show HN: Wikimile: Pokémon Go for Wikipedia",
+    "resumen": "Comments",
+    "url": "https://wikimile.com/",
+    "categoria": "IA",
+    "origen": "autonomo",
+    "fuente": "wikimile.com",
     "fecha": "2026-12-24"
   },
   {
@@ -907,6 +1027,76 @@
     "categoria": "Programación",
     "origen": "autonomo",
     "fuente": "pzlgames.com",
+    "fecha": "2026-12-23"
+  },
+  {
+    "id": "39269167-1798172465",
+    "titulo": "Open-source AI backers are organizing for a Washington fight",
+    "resumen": "Comments",
+    "url": "https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight",
+    "categoria": "IA",
+    "origen": "autonomo",
+    "fuente": "semafor.com",
+    "fecha": "2026-12-23"
+  },
+  {
+    "id": "4297916262-1798172465",
+    "titulo": "The hard problem of consciousness doesn't correlate with anything",
+    "resumen": "Comments",
+    "url": "https://www.astralcodexten.com/p/the-hard-problem-of-consciousness",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "astralcodexten.com",
+    "fecha": "2026-12-23"
+  },
+  {
+    "id": "5532502911-1798172465",
+    "titulo": "Show HN: Say Sans – see how English sounds",
+    "resumen": "Comments",
+    "url": "https://adam.am/saysans/",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "adam.am",
+    "fecha": "2026-12-23"
+  },
+  {
+    "id": "6432206524-1798172465",
+    "titulo": "For decades, he unclogged Mexico City's sewers. No one wants to replace him",
+    "resumen": "Comments",
+    "url": "https://www.nytimes.com/2026/12/23/world/americas/mexico-city-sewer-drains-diver.html",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "nytimes.com",
+    "fecha": "2026-12-23"
+  },
+  {
+    "id": "8033333066-1798172465",
+    "titulo": "I spent three months investigating Pangram's false positives",
+    "resumen": "Comments",
+    "url": "https://www.xda-developers.com/spent-three-months-investigating-pangram-building-own-ai-detector/",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "xda-developers.com",
+    "fecha": "2026-12-23"
+  },
+  {
+    "id": "6629114813-1798172465",
+    "titulo": "Cutting files is a broken abstraction",
+    "resumen": "Comments",
+    "url": "https://whynothugo.nl/journal/2026/10/04/cutting-files-is-a-broken-abstraction/",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "whynothugo.nl",
+    "fecha": "2026-12-23"
+  },
+  {
+    "id": "9218306187-1798172465",
+    "titulo": "Validating UTF-8 and UTF-16 at SIMD speed with rogue-unit",
+    "resumen": "Comments",
+    "url": "https://www.yagiz.co/validating-utf8-and-utf16-with-rogue-unit",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "yagiz.co",
     "fecha": "2026-12-23"
   },
   {
@@ -2087,6 +2277,16 @@
     "categoria": "Programación",
     "origen": "autonomo",
     "fuente": "github.com",
+    "fecha": "2026-12-21"
+  },
+  {
+    "id": "5290042672-1798172465",
+    "titulo": "Getting Started with Open Models",
+    "resumen": "Comments",
+    "url": "https://gist.github.com/abalashov/8d0dcc9f036381b235c0e229541b78c0",
+    "categoria": "IA",
+    "origen": "autonomo",
+    "fuente": "gist.github.com",
     "fecha": "2026-12-21"
   },
   {

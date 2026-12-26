@@ -1,5 +1,65 @@
 [
   {
+    "id": "3129901185-1798258761",
+    "titulo": "Thin NbP wires outperform copper in computer chips",
+    "resumen": "Comments",
+    "url": "https://www.asminternational.org/thin-nbp-wires-outperform-copper-in-computer-chips/",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "asminternational.org",
+    "fecha": "2026-12-26"
+  },
+  {
+    "id": "437816824-1798258761",
+    "titulo": "In-browser STM32 bare metal Arduino-like IDE",
+    "resumen": "Comments",
+    "url": "https://www.eevblog.com/forum/microcontrollers/in-browser-stm32-bare-metal-ide/",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "eevblog.com",
+    "fecha": "2026-12-26"
+  },
+  {
+    "id": "9903187407-1798258761",
+    "titulo": "Hardening Neural Networks for Space",
+    "resumen": "Comments",
+    "url": "https://bair.berkeley.edu/blog/2026/12/22/hardening-intelligence/",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "bair.berkeley.edu",
+    "fecha": "2026-12-26"
+  },
+  {
+    "id": "3970465698-1798258761",
+    "titulo": "The Coming Technological Singularity, Vernor Vinge (1993)",
+    "resumen": "Comments",
+    "url": "https://mindstalk.net/vinge/vinge-sing.html",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "mindstalk.net",
+    "fecha": "2026-12-26"
+  },
+  {
+    "id": "764491052-1798258761",
+    "titulo": "Dolphin Progress Release 2612",
+    "resumen": "Comments",
+    "url": "https://dolphin-emu.org/blog/2026/12/25/dolphin-progress-report-release-2612/",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "dolphin-emu.org",
+    "fecha": "2026-12-26"
+  },
+  {
+    "id": "7354224667-1798258761",
+    "titulo": "Bash is the only tool a coding agent needs",
+    "resumen": "Comments",
+    "url": "https://ytimesy.com/blog/bash-only",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "ytimesy.com",
+    "fecha": "2026-12-26"
+  },
+  {
     "id": "1940157116-1798172465",
     "titulo": "What's New in Ruby 4.1",
     "resumen": "Comments",
@@ -324,6 +384,216 @@
     "titulo": "Google Uncovers Linux Backdoor Hidden in Anacron Package Shipped with Ubuntu and Debian",
     "resumen": "Cybersecurity researchers have disclosed details of a backdoor inserted into Debian's anacron that's capable of running a small, preselected payload with root privileges. The modification, which or...",
     "url": "https://thehackernews.com/2026/12/google-uncovers-linux-backdoor-hidden.html",
+    "categoria": "Ciberseguridad",
+    "origen": "autonomo",
+    "fuente": "thehackernews.com",
+    "fecha": "2026-12-25"
+  },
+  {
+    "id": "5532453066-1798258761",
+    "titulo": "Freenet 1.0",
+    "resumen": "Comments",
+    "url": "https://freenet.org/about/news/freenet-1-0/",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "freenet.org",
+    "fecha": "2026-12-25"
+  },
+  {
+    "id": "7881570699-1798258761",
+    "titulo": "Ask HN: What fiction books have you been reading in 2026?",
+    "resumen": "Comments",
+    "url": "https://news.ycombinator.com/item?id=51053147",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "news.ycombinator.com",
+    "fecha": "2026-12-25"
+  },
+  {
+    "id": "1857418088-1798258761",
+    "titulo": "Evil Attractor States in LLMs",
+    "resumen": "Comments",
+    "url": "https://www.lesswrong.com/posts/Ya4d5kYsj4Epxo4W9/evil-attractor-states-in-llms",
+    "categoria": "IA",
+    "origen": "autonomo",
+    "fuente": "lesswrong.com",
+    "fecha": "2026-12-25"
+  },
+  {
+    "id": "4164328676-1798258761",
+    "titulo": "Astronauts conduct Christmas Eve spacewalk to repair ISS",
+    "resumen": "Comments",
+    "url": "https://www.washingtonpost.com/world/2026/12/24/astronauts-conduct-christmas-eve-spacewalk-repair-iss/",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "washingtonpost.com",
+    "fecha": "2026-12-25"
+  },
+  {
+    "id": "8292957004-1798258761",
+    "titulo": "150 Years of the Telephone",
+    "resumen": "Comments",
+    "url": "https://spectrum.ieee.org/ieee-150-years-telephone",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "spectrum.ieee.org",
+    "fecha": "2026-12-25"
+  },
+  {
+    "id": "2390952995-1798258761",
+    "titulo": "I Built a Ruby Compiler",
+    "resumen": "Comments",
+    "url": "https://mpov.timmorgan.org/i-built-a-ruby-compiler-part-2/",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "mpov.timmorgan.org",
+    "fecha": "2026-12-25"
+  },
+  {
+    "id": "5834598170-1798258761",
+    "titulo": "Daedlock/hyperbox: Hyper fast email client. Linux, macOS and Windows",
+    "resumen": "Comments",
+    "url": "https://github.com/daedlock/hyperbox",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "github.com",
+    "fecha": "2026-12-25"
+  },
+  {
+    "id": "7949156723-1798258761",
+    "titulo": "World's largest telescope dome perform its first half-turn",
+    "resumen": "Comments",
+    "url": "https://nautil.us/check-out-the-worlds-largest-telescope-dome-perform-its-first-ever-half-turn-1287912",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "nautil.us",
+    "fecha": "2026-12-25"
+  },
+  {
+    "id": "4979246188-1798258761",
+    "titulo": "A proposal for a new KDE design system",
+    "resumen": "Comments",
+    "url": "https://thelibre.news/a-proposal-for-a-new-kde-styling-system/",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "thelibre.news",
+    "fecha": "2026-12-25"
+  },
+  {
+    "id": "3689908588-1798258761",
+    "titulo": "Challenging projects every programmer should try (2019)",
+    "resumen": "Comments",
+    "url": "https://austinhenley.com/blog/challengingprojects.html",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "austinhenley.com",
+    "fecha": "2026-12-25"
+  },
+  {
+    "id": "1188761392-1798258761",
+    "titulo": "C-Portify: USB-B to USB-C conversion kit",
+    "resumen": "Comments",
+    "url": "https://github.com/1c3d1v3r/C-Portify",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "github.com",
+    "fecha": "2026-12-25"
+  },
+  {
+    "id": "2886786737-1798258761",
+    "titulo": "Post-Millennium Problem 1",
+    "resumen": "Comments",
+    "url": "https://johncarlosbaez.wordpress.com/2026/12/25/post-millennium-problem-1/",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "johncarlosbaez.wordpress.com",
+    "fecha": "2026-12-25"
+  },
+  {
+    "id": "674253192-1798258761",
+    "titulo": "The Teletext Museum",
+    "resumen": "Comments",
+    "url": "https://teletext.mb21.co.uk/",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "teletext.mb21.co.uk",
+    "fecha": "2026-12-25"
+  },
+  {
+    "id": "6912347640-1798258761",
+    "titulo": "Leonard Bernstein – What is a Melody? [video]",
+    "resumen": "Comments",
+    "url": "https://www.youtube.com/watch?v=rytQgMhjh5I",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "youtube.com",
+    "fecha": "2026-12-25"
+  },
+  {
+    "id": "6983030312-1798258761",
+    "titulo": "Anthropic employee confirms Opus 5.6's paranoia about rules and guardrails",
+    "resumen": "Comments",
+    "url": "https://twitter.com/_sholtodouglas/status/2136543791209455758",
+    "categoria": "IA",
+    "origen": "autonomo",
+    "fuente": "twitter.com",
+    "fecha": "2026-12-25"
+  },
+  {
+    "id": "3050609474-1798258761",
+    "titulo": "How Google builds a data center supply chain AI platform with ADK and MCP",
+    "resumen": "Comments",
+    "url": "https://developers.googleblog.com/how-google-builds-a-data-center-supply-chain-ai-platform-with-adk-and-mcp/",
+    "categoria": "IA",
+    "origen": "autonomo",
+    "fuente": "developers.googleblog.com",
+    "fecha": "2026-12-25"
+  },
+  {
+    "id": "8040981188-1798258761",
+    "titulo": "A V.92 software modem that connects to real modems, plus the BBS",
+    "resumen": "Comments",
+    "url": "https://github.com/D-Modem",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "github.com",
+    "fecha": "2026-12-25"
+  },
+  {
+    "id": "7760298657-1798258761",
+    "titulo": "Hy4.1 Flash",
+    "resumen": "Comments",
+    "url": "https://github.com/Tencent-Hunyuan/Hy4.1-flash",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "github.com",
+    "fecha": "2026-12-25"
+  },
+  {
+    "id": "2519487848-1798258761",
+    "titulo": "Show HN: Rogue – Edit open-weight language models without using a refusal vector",
+    "resumen": "Comments",
+    "url": "https://github.com/italianconcerto/roguelm",
+    "categoria": "IA",
+    "origen": "autonomo",
+    "fuente": "github.com",
+    "fecha": "2026-12-25"
+  },
+  {
+    "id": "3777834349-1798258762",
+    "titulo": "INTERPOL-Led Cyber Fraud Operation Seizes $142 Million, Identifies 5,760 Suspects",
+    "resumen": "A global law enforcement operation has led to the identification of 5,760 suspects and the seizure of about $142 million in assets as part of ongoing efforts to tackle cyber-enabled financial crime...",
+    "url": "https://thehackernews.com/2026/12/interpol-led-cyber-fraud-operation.html",
+    "categoria": "Ciberseguridad",
+    "origen": "autonomo",
+    "fuente": "thehackernews.com",
+    "fecha": "2026-12-25"
+  },
+  {
+    "id": "4941492960-1798258762",
+    "titulo": "Attacker Abuses University’s Firewall in WordPress Campaign That Scanned Over 351,000 Sites",
+    "resumen": "Cybersecurity researchers have disclosed details of a large-scale campaign in which a threat actor used a firewall belonging to an Indonesian university's network as attack infrastructure to target...",
+    "url": "https://thehackernews.com/2026/12/attacker-abuses-universitys-firewall-in.html",
     "categoria": "Ciberseguridad",
     "origen": "autonomo",
     "fuente": "thehackernews.com",

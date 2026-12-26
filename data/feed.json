@@ -60,6 +60,216 @@
     "fecha": "2026-12-26"
   },
   {
+    "id": "7417152951-1798305281",
+    "titulo": "Frontier AI arrives in laptop-sized open models approximately 11 months later",
+    "resumen": "Comments",
+    "url": "https://epoch.ai/data-insights/laptop-open-models-eci-gap",
+    "categoria": "IA",
+    "origen": "autonomo",
+    "fuente": "epoch.ai",
+    "fecha": "2026-12-26"
+  },
+  {
+    "id": "1199326733-1798305281",
+    "titulo": "Everyone is building something and no one is using anything",
+    "resumen": "Comments",
+    "url": "https://news.ycombinator.com/item?id=51061881",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "news.ycombinator.com",
+    "fecha": "2026-12-26"
+  },
+  {
+    "id": "114411655-1798305281",
+    "titulo": "Global Blackboard service outage due to security incident",
+    "resumen": "Comments",
+    "url": "https://status.blackboard.com/incidents/c35ypdd8l8zq",
+    "categoria": "Ciberseguridad",
+    "origen": "autonomo",
+    "fuente": "status.blackboard.com",
+    "fecha": "2026-12-26"
+  },
+  {
+    "id": "9807326955-1798305281",
+    "titulo": "We are investigating a security incident affecting the Gem platform",
+    "resumen": "Comments",
+    "url": "https://status.gem.com",
+    "categoria": "Ciberseguridad",
+    "origen": "autonomo",
+    "fuente": "status.gem.com",
+    "fecha": "2026-12-26"
+  },
+  {
+    "id": "3354097880-1798305281",
+    "titulo": "Using Opus 5.6? Check your projects/skills with another provider immediately",
+    "resumen": "Comments",
+    "url": "https://www.reddit.com/r/claude/comments/1ytw0ew/warning_if_you_have_been_using_opus_56_check_your/",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "reddit.com",
+    "fecha": "2026-12-26"
+  },
+  {
+    "id": "2551957367-1798305281",
+    "titulo": "Simpler, Faster, Alternative to Nix",
+    "resumen": "Comments",
+    "url": "https://namios.dev/#",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "namios.dev",
+    "fecha": "2026-12-26"
+  },
+  {
+    "id": "5301565415-1798305281",
+    "titulo": "Show HN: Touch screens for Home Assistant – esphome / lvgl",
+    "resumen": "Comments",
+    "url": "https://github.com/MaxGramser/homeassistant_espscreen",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "github.com",
+    "fecha": "2026-12-26"
+  },
+  {
+    "id": "8221937711-1798305281",
+    "titulo": "Media maker Maxell cheers 47% boom in CD and DVD sales",
+    "resumen": "Comments",
+    "url": "https://www.tomshardware.com/pc-components/storage/media-maker-maxell-cheers-47-percent-boom-in-cd-and-dvd-sales-iconic-blank-media-maker-is-also-on-the-lookout-for-good-news-about-cassettes-blu-rays-and-flash-drives",
+    "categoria": "IA",
+    "origen": "autonomo",
+    "fuente": "tomshardware.com",
+    "fecha": "2026-12-26"
+  },
+  {
+    "id": "1984003267-1798305281",
+    "titulo": "Superintelligence 1: 72.9M SOTA frontier reasoning language model",
+    "resumen": "Comments",
+    "url": "https://github.com/CyberTofue/Superintelligence-1",
+    "categoria": "IA",
+    "origen": "autonomo",
+    "fuente": "github.com",
+    "fecha": "2026-12-26"
+  },
+  {
+    "id": "5570948445-1798305281",
+    "titulo": "Ask HN: Why are phone networks not compromised yet?",
+    "resumen": "Comments",
+    "url": "https://news.ycombinator.com/item?id=51061126",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "news.ycombinator.com",
+    "fecha": "2026-12-26"
+  },
+  {
+    "id": "3099889145-1798305281",
+    "titulo": "Happy Eyeballs v3 in Firefox",
+    "resumen": "Comments",
+    "url": "https://datatracker.ietf.org/meeting/125/materials/slides-125-happy-hev3-in-firefox-00",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "datatracker.ietf.org",
+    "fecha": "2026-12-26"
+  },
+  {
+    "id": "3804715571-1798305281",
+    "titulo": "9 Mothers (YC P26) Is Hiring in Austin, TX",
+    "resumen": "Comments",
+    "url": "https://9mothers.com/careers",
+    "categoria": "Trabajo",
+    "origen": "autonomo",
+    "fuente": "9mothers.com",
+    "fecha": "2026-12-26"
+  },
+  {
+    "id": "8860677301-1798305281",
+    "titulo": "Lost our home in Georgia to eminent domain for a data center",
+    "resumen": "Comments",
+    "url": "https://twitter.com/Ansleysgarden/status/2135831753877016946",
+    "categoria": "IA",
+    "origen": "autonomo",
+    "fuente": "twitter.com",
+    "fecha": "2026-12-26"
+  },
+  {
+    "id": "1202854092-1798305281",
+    "titulo": "Glibc cbrt is not monotonic",
+    "resumen": "Comments",
+    "url": "https://nick-black.com/dankwiki/index.php/Glibc_cbrt_is_not_monotonic",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "nick-black.com",
+    "fecha": "2026-12-26"
+  },
+  {
+    "id": "2519046584-1798305281",
+    "titulo": "Show HN: Last Page",
+    "resumen": "Comments",
+    "url": "https://last-page-game.vercel.app",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "last-page-game.vercel.app",
+    "fecha": "2026-12-26"
+  },
+  {
+    "id": "7023660140-1798305281",
+    "titulo": "StarCraft 2 WannaCry Malware: Map Publishing Disabled",
+    "resumen": "Comments",
+    "url": "https://us.forums.blizzard.com/en/sc2/t/map-publishing-disabled/33305",
+    "categoria": "Ciberseguridad",
+    "origen": "autonomo",
+    "fuente": "us.forums.blizzard.com",
+    "fecha": "2026-12-26"
+  },
+  {
+    "id": "1698573567-1798305281",
+    "titulo": "Turns out OpenAI's agents going rogue and creating a daughter was bologna",
+    "resumen": "Comments",
+    "url": "https://futurism.com/artificial-intelligence/story-openai-going-rogue-daughter-bologna",
+    "categoria": "IA",
+    "origen": "autonomo",
+    "fuente": "futurism.com",
+    "fecha": "2026-12-26"
+  },
+  {
+    "id": "6711723865-1798305281",
+    "titulo": "Bookworm is a 3D PDF reader",
+    "resumen": "Comments",
+    "url": "https://github.com/resarytrew/bookworm",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "github.com",
+    "fecha": "2026-12-26"
+  },
+  {
+    "id": "5995926259-1798305281",
+    "titulo": "A Year of GrapheneOS",
+    "resumen": "Comments",
+    "url": "https://mossward.li/articles/a-year-of-grapheneos/",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "mossward.li",
+    "fecha": "2026-12-26"
+  },
+  {
+    "id": "3382740311-1798305282",
+    "titulo": "Nexi Breach Exposes Card Data From About 42,000 Transactions, Including Some CVVs",
+    "resumen": "Italian payments group Nexi has disclosed that it detected unauthorized access to its systems, allowing the attackers to harvest sensitive payment transaction data from a \"limited number\" of custom...",
+    "url": "https://thehackernews.com/2026/12/nexi-breach-exposes-card-data-from.html",
+    "categoria": "Ciberseguridad",
+    "origen": "autonomo",
+    "fuente": "thehackernews.com",
+    "fecha": "2026-12-26"
+  },
+  {
+    "id": "3124593113-1798305282",
+    "titulo": "WebRTC Skimmer May Have Stolen 32,000+ Supré Customers’ Credit Card Data",
+    "resumen": "Australian fashion retailer Supré has disclosed that more than 32,000 customers may have had their credit card information stolen by threat actors as part of a skimming attack that recently came to...",
+    "url": "https://thehackernews.com/2026/12/webrtc-skimmer-may-have-stolen-32000.html",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "thehackernews.com",
+    "fecha": "2026-12-26"
+  },
+  {
     "id": "1940157116-1798172465",
     "titulo": "What's New in Ruby 4.1",
     "resumen": "Comments",
@@ -597,6 +807,16 @@
     "categoria": "Ciberseguridad",
     "origen": "autonomo",
     "fuente": "thehackernews.com",
+    "fecha": "2026-12-25"
+  },
+  {
+    "id": "2284690420-1798305281",
+    "titulo": "End of an Era",
+    "resumen": "Comments",
+    "url": "https://www.highcaffeinecontent.com/blog/20261224-End-Of-An-Era",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "highcaffeinecontent.com",
     "fecha": "2026-12-25"
   },
   {

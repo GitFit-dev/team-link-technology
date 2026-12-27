@@ -50,6 +50,176 @@
     "fecha": "2026-12-27"
   },
   {
+    "id": "7953106205-1798393434",
+    "titulo": "Nvidia's AI chips use 6–9% of world EUV capacity, up from 1% in 2023",
+    "resumen": "Comments",
+    "url": "https://epoch.ai/data-insights/nvidia-euv-capacity-share",
+    "categoria": "IA",
+    "origen": "autonomo",
+    "fuente": "epoch.ai",
+    "fecha": "2026-12-27"
+  },
+  {
+    "id": "8333231760-1798393434",
+    "titulo": "New Collision Attacks on SHA-512 (37- and 38-step practical collisions)",
+    "resumen": "Comments",
+    "url": "https://eprint.iacr.org/2026/3595",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "eprint.iacr.org",
+    "fecha": "2026-12-27"
+  },
+  {
+    "id": "6778554868-1798393434",
+    "titulo": "Tinyapps.org: catalog of <1.44MB software for Windows and Mac",
+    "resumen": "Comments",
+    "url": "https://tinyapps.org/",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "tinyapps.org",
+    "fecha": "2026-12-27"
+  },
+  {
+    "id": "9053940130-1798393434",
+    "titulo": "Model_Citizens: 40th Chaos Communication Congress",
+    "resumen": "Comments",
+    "url": "https://events.ccc.de/congress/2026/infos/startpage.html",
+    "categoria": "IA",
+    "origen": "autonomo",
+    "fuente": "events.ccc.de",
+    "fecha": "2026-12-27"
+  },
+  {
+    "id": "349369762-1798393434",
+    "titulo": "Pulling Up the Ladder, Locking Down the Future",
+    "resumen": "Comments",
+    "url": "https://joshstrange.com/2026/12/27/pulling-up-the-ladder-locking-down-the-future/",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "joshstrange.com",
+    "fecha": "2026-12-27"
+  },
+  {
+    "id": "9530063209-1798393434",
+    "titulo": "JSON Huang: an algorithm for parsing JSON on GPUs",
+    "resumen": "Comments",
+    "url": "http://chunkofcoal.com/posts/gpu-json/",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "chunkofcoal.com",
+    "fecha": "2026-12-27"
+  },
+  {
+    "id": "3898662761-1798393434",
+    "titulo": "Asahi Linux Progress Linux 7.4",
+    "resumen": "Comments",
+    "url": "https://asahilinux.org/2026/12/progress-report-7-4/",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "asahilinux.org",
+    "fecha": "2026-12-27"
+  },
+  {
+    "id": "265417702-1798393434",
+    "titulo": "Ask HN: What is your favorite deep, elegant, or beautiful explanation?",
+    "resumen": "Comments",
+    "url": "https://news.ycombinator.com/item?id=51073273",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "news.ycombinator.com",
+    "fecha": "2026-12-27"
+  },
+  {
+    "id": "3390191308-1798393434",
+    "titulo": "Dav1d 1.6.0 Concorde",
+    "resumen": "Comments",
+    "url": "https://jbkempf.com/blog/2026/dav1d-1.6.0/",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "jbkempf.com",
+    "fecha": "2026-12-27"
+  },
+  {
+    "id": "7406427912-1798393434",
+    "titulo": "He was one of the World's most wanted men. So he bought a west African country",
+    "resumen": "Comments",
+    "url": "https://pulitzercenter.org/stories/he-was-one-worlds-most-wanted-men-so-he-bought-west-african-country",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "pulitzercenter.org",
+    "fecha": "2026-12-27"
+  },
+  {
+    "id": "6113441422-1798393434",
+    "titulo": "Jucheware: The Everyday Software of North Korean IT Workers [video]",
+    "resumen": "Comments",
+    "url": "https://media.ccc.de/v/40c3-3595-jucheware-inside-the-everyday-software-of-north-korean-it-workers",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "media.ccc.de",
+    "fecha": "2026-12-27"
+  },
+  {
+    "id": "8498163370-1798393434",
+    "titulo": "Meta-review identifies what works and what doesn't, to reduce crime and violence",
+    "resumen": "Comments",
+    "url": "https://bsos.umd.edu/featured-content/largest-ever-meta-review-identifies-what-works-and-what-doesnt-reduce-crime-and",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "bsos.umd.edu",
+    "fecha": "2026-12-27"
+  },
+  {
+    "id": "8328903326-1798393434",
+    "titulo": "Japan's word of the year is 'gyurareru', a term for losing your job to AI",
+    "resumen": "Comments",
+    "url": "https://www.nippon.com/en/articles/-/58275",
+    "categoria": "IA",
+    "origen": "autonomo",
+    "fuente": "nippon.com",
+    "fecha": "2026-12-27"
+  },
+  {
+    "id": "4451828595-1798393434",
+    "titulo": "Full Birch and Swinnerton-Dyer Conjecture",
+    "resumen": "Comments",
+    "url": "https://github.com/openai/math/tree/main/preprints/The-strong-Birch-and-Swinnerton-Dyer-conjecture-for-elliptic-curves-over-Q-December-25-2026",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "github.com",
+    "fecha": "2026-12-27"
+  },
+  {
+    "id": "2232244374-1798393434",
+    "titulo": "Dither is a programming language for creative coding",
+    "resumen": "Comments",
+    "url": "https://dither-lang.netlify.app/",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "dither-lang.netlify.app",
+    "fecha": "2026-12-27"
+  },
+  {
+    "id": "6013129584-1798393434",
+    "titulo": "Intel GPU D270: Software Ready for Evolving AI Models",
+    "resumen": "Comments",
+    "url": "https://www.intel.com/content/www/us/en/newsroom/news/artificial-intelligence/gpu-d270-frontier-ai-models.html",
+    "categoria": "IA",
+    "origen": "autonomo",
+    "fuente": "intel.com",
+    "fecha": "2026-12-27"
+  },
+  {
+    "id": "6403938834-1798393434",
+    "titulo": "Dedicated Cryptanalysis Safeguards for Gemini",
+    "resumen": "Comments",
+    "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "deepmind.google",
+    "fecha": "2026-12-27"
+  },
+  {
     "id": "3129901185-1798258761",
     "titulo": "Thin NbP wires outperform copper in computer chips",
     "resumen": "Comments",
@@ -437,6 +607,16 @@
     "categoria": "Programación",
     "origen": "autonomo",
     "fuente": "moonotype.jross.dev",
+    "fecha": "2026-12-26"
+  },
+  {
+    "id": "3312908140-1798393434",
+    "titulo": "Neural nets, fluids and splats on a 1988 console [video]",
+    "resumen": "Comments",
+    "url": "https://twitter.com/gandamu_ml/status/2136341459129565560",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "twitter.com",
     "fecha": "2026-12-26"
   },
   {
@@ -1030,6 +1210,16 @@
     "fecha": "2026-12-25"
   },
   {
+    "id": "6086783139-1798393434",
+    "titulo": "Verified optimization for Doppio, a Lean proof checker",
+    "resumen": "Comments",
+    "url": "https://leanprover.github.io/doppio/",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "leanprover.github.io",
+    "fecha": "2026-12-25"
+  },
+  {
     "id": "9264041848-1798087192",
     "titulo": "A sonnet for another machine",
     "resumen": "Comments",
@@ -1387,6 +1577,66 @@
     "categoria": "IA",
     "origen": "autonomo",
     "fuente": "artlab.hyundai.com",
+    "fecha": "2026-12-24"
+  },
+  {
+    "id": "9320889245-1798393434",
+    "titulo": "I spent 4 days trying to fake a human mouse",
+    "resumen": "Comments",
+    "url": "https://sylvestre.dev/blog/human-mouse-movement",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "sylvestre.dev",
+    "fecha": "2026-12-24"
+  },
+  {
+    "id": "5457629619-1798393434",
+    "titulo": "Tailremote, a WebRTC desktop streaming that fits on a floppy",
+    "resumen": "Comments",
+    "url": "https://github.com/LewisOrton/tailremote",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "github.com",
+    "fecha": "2026-12-24"
+  },
+  {
+    "id": "6133703266-1798393434",
+    "titulo": "You Can't Force People to Fix Things: An Interview with Colin Percival",
+    "resumen": "Comments",
+    "url": "https://www.saasmag.com/you-cant-force-people-to-fix-things-colin-percival-tarsnap/",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "saasmag.com",
+    "fecha": "2026-12-24"
+  },
+  {
+    "id": "6524954184-1798393434",
+    "titulo": "How Does the P-85 EPiano2 Bark?",
+    "resumen": "Comments",
+    "url": "https://www.jefftk.com/p/how-does-the-p-85-epiano2-bark",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "jefftk.com",
+    "fecha": "2026-12-24"
+  },
+  {
+    "id": "8786698916-1798393434",
+    "titulo": "Unraveling the Iridescence of Bird Feathers",
+    "resumen": "Comments",
+    "url": "https://www.fau.eu/2026/12/news/dem-schillern-der-vogelfedern-auf-der-spur/",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "fau.eu",
+    "fecha": "2026-12-24"
+  },
+  {
+    "id": "2437570724-1798393434",
+    "titulo": "A geometric investigation of lunar orientation",
+    "resumen": "Comments",
+    "url": "https://xnn.ch/research/lunar-orientation/",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "xnn.ch",
     "fecha": "2026-12-24"
   },
   {
@@ -2147,6 +2397,16 @@
     "categoria": "Programación",
     "origen": "autonomo",
     "fuente": "vincecoppola.substack.com",
+    "fecha": "2026-12-23"
+  },
+  {
+    "id": "4254200071-1798393434",
+    "titulo": "\"I Built a Camera Lens That Works Like the Human Eye\" [video]",
+    "resumen": "Comments",
+    "url": "https://www.youtube.com/watch?v=C0heNYbhG3s",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "youtube.com",
     "fecha": "2026-12-23"
   },
   {

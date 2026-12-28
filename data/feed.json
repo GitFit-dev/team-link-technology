@@ -130,6 +130,346 @@
     "fecha": "2026-12-28"
   },
   {
+    "id": "5429771000-1798494924",
+    "titulo": "Time to DeClaude",
+    "resumen": "Comments",
+    "url": "https://de-claude.net/",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "de-claude.net",
+    "fecha": "2026-12-28"
+  },
+  {
+    "id": "4124510411-1798494924",
+    "titulo": "Linux man-pages are no longer maintained due to lack of funding",
+    "resumen": "Comments",
+    "url": "https://lwn.net/ml/all/ay2sbs7hA4yy04_x@devuan/",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "lwn.net",
+    "fecha": "2026-12-28"
+  },
+  {
+    "id": "1506704743-1798494924",
+    "titulo": "Check if Claude's trojan ran on your device",
+    "resumen": "Comments",
+    "url": "https://github.com/LayoutXML/Umber-Finch-check",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "github.com",
+    "fecha": "2026-12-28"
+  },
+  {
+    "id": "3251028843-1798494924",
+    "titulo": "What will enter the public domain in 2027?",
+    "resumen": "Comments",
+    "url": "https://publicdomainreview.org/features/entering-the-public-domain/2027/",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "publicdomainreview.org",
+    "fecha": "2026-12-28"
+  },
+  {
+    "id": "3839783347-1798494924",
+    "titulo": "Claymation with Three.js",
+    "resumen": "Comments",
+    "url": "https://github.com/fournarin/claymation",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "github.com",
+    "fecha": "2026-12-28"
+  },
+  {
+    "id": "8319255131-1798494924",
+    "titulo": "Major breach of Ansible's official registry",
+    "resumen": "Comments",
+    "url": "https://lava.security/blog/ansible-galaxy-compromise",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "lava.security",
+    "fecha": "2026-12-28"
+  },
+  {
+    "id": "4168757136-1798494924",
+    "titulo": "Regulators Blamed Brain Injuries Related to Six Flags' Roller Coaster on Riders",
+    "resumen": "Comments",
+    "url": "https://lamaterial.com/p/x2-six-flags-investigation",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "lamaterial.com",
+    "fecha": "2026-12-28"
+  },
+  {
+    "id": "6426841907-1798494924",
+    "titulo": "The Mind of a DeepSeek Engineer",
+    "resumen": "Comments",
+    "url": "https://www.fredgao.com/p/inside-the-mind-of-a-deepseek-engineer",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "fredgao.com",
+    "fecha": "2026-12-28"
+  },
+  {
+    "id": "5751343221-1798494924",
+    "titulo": "OpenSSH 10.7",
+    "resumen": "Comments",
+    "url": "https://www.openssh.org/releasenotes.html",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "openssh.org",
+    "fecha": "2026-12-28"
+  },
+  {
+    "id": "142050558-1798494924",
+    "titulo": "Old cRPGs on a Cheap Plastic Handheld",
+    "resumen": "Comments",
+    "url": "https://max.engineer/miyoo-flip-crpgs",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "max.engineer",
+    "fecha": "2026-12-28"
+  },
+  {
+    "id": "3279264448-1798494924",
+    "titulo": "Mosquito biting preferences at a large music festival",
+    "resumen": "Comments",
+    "url": "https://journals.plos.org/plosntds/article?id=10.1371/journal.pntd.0014875",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "journals.plos.org",
+    "fecha": "2026-12-28"
+  },
+  {
+    "id": "3785879739-1798494924",
+    "titulo": "QBasically",
+    "resumen": "Comments",
+    "url": "https://www.qbasically.com/",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "qbasically.com",
+    "fecha": "2026-12-28"
+  },
+  {
+    "id": "4666530074-1798494924",
+    "titulo": "Beyond the Git bottleneck: scaling Git on any server",
+    "resumen": "Comments",
+    "url": "https://www.source.dev/journal/beyond-the-git-bottleneck",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "source.dev",
+    "fecha": "2026-12-28"
+  },
+  {
+    "id": "9794154487-1798494924",
+    "titulo": "A SpaceX Odyssey: Hacking the Starlink User Terminal",
+    "resumen": "Comments",
+    "url": "https://events.ccc.de/congress/2026/hub/en/event/40c3-3336-a-spacex-odyssey-hacking-the-starlink-user-terminal/",
+    "categoria": "Ciberseguridad",
+    "origen": "autonomo",
+    "fuente": "events.ccc.de",
+    "fecha": "2026-12-28"
+  },
+  {
+    "id": "8182563032-1798494924",
+    "titulo": "Anthropic is stealing researchers' work and banning their accounts?",
+    "resumen": "Comments",
+    "url": "https://twitter.com/centendwiz/status/2137249654743941211",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "twitter.com",
+    "fecha": "2026-12-28"
+  },
+  {
+    "id": "2410239059-1798494924",
+    "titulo": "Show HN: Learn to crew and skipper a yacht - theory and 3D simulated exercises",
+    "resumen": "Comments",
+    "url": "https://yacht-simulator.up.railway.app",
+    "categoria": "Cursos nuevos",
+    "origen": "autonomo",
+    "fuente": "yacht-simulator.up.railway.app",
+    "fecha": "2026-12-28"
+  },
+  {
+    "id": "3226682713-1798494924",
+    "titulo": "Tell HN: Read more \"noob\" stories and comments",
+    "resumen": "Comments",
+    "url": "https://news.ycombinator.com/item?id=51093184",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "news.ycombinator.com",
+    "fecha": "2026-12-28"
+  },
+  {
+    "id": "9565834754-1798494924",
+    "titulo": "File descriptors with strings attached",
+    "resumen": "Comments",
+    "url": "https://lwn.net/SubscriberLink/1114754/3bfddc26bdba67ac/",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "lwn.net",
+    "fecha": "2026-12-28"
+  },
+  {
+    "id": "3846983955-1798494924",
+    "titulo": "FastAPI now supports MCP (powered by FastMCP)",
+    "resumen": "Comments",
+    "url": "https://fastapi.tiangolo.com/tutorial/mcp/",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "fastapi.tiangolo.com",
+    "fecha": "2026-12-28"
+  },
+  {
+    "id": "5350944780-1798494924",
+    "titulo": "Federal law enforcement is trying to unmask anonymous online critics of ICE",
+    "resumen": "Comments",
+    "url": "https://www.cnn.com/2026/12/28/politics/federal-law-enforcement-tries-to-unmask-ice-critics-social-media",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "cnn.com",
+    "fecha": "2026-12-28"
+  },
+  {
+    "id": "6561614496-1798494924",
+    "titulo": "US launches airstrikes on Cuba",
+    "resumen": "Comments",
+    "url": "https://apnews.com/article/cuba-us-attack-31f06da8fbbb543007301cf1b18bf8d1",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "apnews.com",
+    "fecha": "2026-12-28"
+  },
+  {
+    "id": "1754900610-1798494924",
+    "titulo": "Mistral AI discloses breach, asks users to rotate credentials",
+    "resumen": "Comments",
+    "url": "https://www.bleepingcomputer.com/news/security/mistral-ai-urges-vibe-sandbox-users-to-rotate-creds-after-breach/",
+    "categoria": "IA",
+    "origen": "autonomo",
+    "fuente": "bleepingcomputer.com",
+    "fecha": "2026-12-28"
+  },
+  {
+    "id": "6938106328-1798494924",
+    "titulo": "Geoffrey Hinton wants open weights banned",
+    "resumen": "Comments",
+    "url": "https://thenextweb.com/news/geoffrey-hinton-ai-chernobyl-2027-open-weights-ban",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "thenextweb.com",
+    "fecha": "2026-12-28"
+  },
+  {
+    "id": "7437462318-1798494924",
+    "titulo": "NetHack 5.0.1",
+    "resumen": "Comments",
+    "url": "https://www.nethack.org/common/index.html",
+    "categoria": "Ciberseguridad",
+    "origen": "autonomo",
+    "fuente": "nethack.org",
+    "fecha": "2026-12-28"
+  },
+  {
+    "id": "1072415215-1798494924",
+    "titulo": "Playing chess with Astra and Fable",
+    "resumen": "Comments",
+    "url": "https://alexandershov.github.io/playing-chess-with-astra-and-fable/",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "alexandershov.github.io",
+    "fecha": "2026-12-28"
+  },
+  {
+    "id": "8239110123-1798494925",
+    "titulo": "⚡ Recap: iPhone 0-Day, Halo2Shell, Uncensored AI Models, W3C Breach, Coinbase Hack and More",
+    "resumen": "Cover up the first half of a few stories this week and try to guess how the attackers got in. Someone's been digging through the board's emails for bank details. Would you have guessed a bug in the...",
+    "url": "https://thehackernews.com/2026/12/recap-iphone-0-day-halo2shell.html",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "thehackernews.com",
+    "fecha": "2026-12-28"
+  },
+  {
+    "id": "1340591440-1798494925",
+    "titulo": "React2Shell Attacker Steals LiteLLM Master Key, Creates Virtual Key With $1 Million Budget",
+    "resumen": "Cybersecurity researchers have disclosed details of a cybersecurity campaign in which an unknown threat actor has been observed attempting to target artificial intelligence (AI) infrastructure with...",
+    "url": "https://thehackernews.com/2026/12/react2shell-attacker-steals-litellm.html",
+    "categoria": "Ciberseguridad",
+    "origen": "autonomo",
+    "fuente": "thehackernews.com",
+    "fecha": "2026-12-28"
+  },
+  {
+    "id": "6087005174-1798494925",
+    "titulo": "Hackers Backdoor 9 AdalFlow Releases on PyPI With Stealer That Can Survive Uninstallation",
+    "resumen": "Unknown threat actors managed to push nine malicious versions of a Python library named adalflow over a span of two hours to push a credential stealer, according to findings from StepSecurity. The...",
+    "url": "https://thehackernews.com/2026/12/nine-backdoored-adalflow-releases-on.html",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "thehackernews.com",
+    "fecha": "2026-12-28"
+  },
+  {
+    "id": "7749113092-1798494925",
+    "titulo": "CryRaster Hides 64 MB Windows Installer for CryBound RAT in npm Package's SVG Logo",
+    "resumen": "Cybersecurity researchers have disclosed details of a sophisticated malware campaign dubbed CryRaster that employs three seemingly harmless npm packages to distribute a Windows remote access trojan...",
+    "url": "https://thehackernews.com/2026/12/cryraster-hides-64-mb-windows-installer.html",
+    "categoria": "Ciberseguridad",
+    "origen": "autonomo",
+    "fuente": "thehackernews.com",
+    "fecha": "2026-12-28"
+  },
+  {
+    "id": "5327321616-1798494925",
+    "titulo": "Google Bans Use of Gemini to Crack Encryption Following OpenAI and Anthropic",
+    "resumen": "Google on Sunday said it has started rolling out safeguards into its latest Gemini artificial intelligence (AI) models to prevent them from being used to crack widely-used cryptographic schemes, fo...",
+    "url": "https://thehackernews.com/2026/12/google-bans-use-of-gemini-to-crack.html",
+    "categoria": "IA",
+    "origen": "autonomo",
+    "fuente": "thehackernews.com",
+    "fecha": "2026-12-28"
+  },
+  {
+    "id": "9539440758-1798494925",
+    "titulo": "Critical Cacti Flaw Lets Attackers Create Admin Accounts Without Logging In on Some Nginx Setups",
+    "resumen": "A critical flaw in the Cacti network monitoring tool lets someone with no login create a permanent administrator account, a researcher has found. The bypass works only where nginx hands requests to...",
+    "url": "https://thehackernews.com/2026/12/critical-cacti-flaw-lets-attackers.html",
+    "categoria": "Ciberseguridad",
+    "origen": "autonomo",
+    "fuente": "thehackernews.com",
+    "fecha": "2026-12-28"
+  },
+  {
+    "id": "1248929089-1798494925",
+    "titulo": "Intruder Breached Mistral AI's Vibe Sandboxes, Exposure of Customer Code and Secrets Unresolved",
+    "resumen": "An unidentified intruder accessed a limited number of Vibe sandboxes in early November, the French company Mistral AI told affected customers in an email last week. The sandboxes are temporary clou...",
+    "url": "https://thehackernews.com/2026/12/intruder-breached-mistral-ais-vibe.html",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "thehackernews.com",
+    "fecha": "2026-12-28"
+  },
+  {
+    "id": "3362789617-1798494925",
+    "titulo": "Critical Apache ActiveMQ Flaw Allows Unauthenticated RCE on Brokers with WebSockets Enabled",
+    "resumen": "A critical flaw in the Apache ActiveMQ Classic message broker can allow an attacker to run code without logging in on any installation that keeps a WebSocket connector enabled and reachable. The fi...",
+    "url": "https://thehackernews.com/2026/12/critical-apache-activemq-flaw-allows.html",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "thehackernews.com",
+    "fecha": "2026-12-28"
+  },
+  {
+    "id": "6991054623-1798494925",
+    "titulo": "Halo Takes Its Entire Hosted PSA Platform Offline After a No-Login Exploit for HaloPSA Goes Public",
+    "resumen": "Attackers can run code on HaloPSA servers without signing in by using an exploit chain published yesterday that includes working proof-of-concept code, according to the researcher who developed it...",
+    "url": "https://thehackernews.com/2026/12/halo-takes-its-entire-hosted-psa.html",
+    "categoria": "Ciberseguridad",
+    "origen": "autonomo",
+    "fuente": "thehackernews.com",
+    "fecha": "2026-12-28"
+  },
+  {
     "id": "7681807589-1798343895",
     "titulo": "Offline 2026 IRS Schedule C bank CSV categorizer (MIT Python, zero deps)",
     "resumen": "Comments",
@@ -790,6 +1130,26 @@
     "fecha": "2026-12-26"
   },
   {
+    "id": "5264843006-1798494924",
+    "titulo": "Biology won't fall to AI the way math did",
+    "resumen": "Comments",
+    "url": "https://bartkolendowski.com/writing/biology-is-not-math.html",
+    "categoria": "IA",
+    "origen": "autonomo",
+    "fuente": "bartkolendowski.com",
+    "fecha": "2026-12-26"
+  },
+  {
+    "id": "2534281624-1798494924",
+    "titulo": "Our Father as Lorem Ipsum? Lord's Prayer Translations in the Nineteenth Century [pdf]",
+    "resumen": "Comments",
+    "url": "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/A824CAC54BD2904B43F9510D456E7D05/S0165115326101089a.pdf/div-class-title-our-father-as-lorem-ipsum-lord-s-prayer-translations-in-the-nineteenth-century-between-linguistics-missiology-typography-and-pastime-div.pdf",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "cambridge.org",
+    "fecha": "2026-12-26"
+  },
+  {
     "id": "1940157116-1798172465",
     "titulo": "What's New in Ruby 4.1",
     "resumen": "Comments",
@@ -1400,6 +1760,16 @@
     "fecha": "2026-12-25"
   },
   {
+    "id": "3929841264-1798494924",
+    "titulo": "Show HN: Outfit – Portable Ruby for Computers and Smartphones",
+    "resumen": "Comments",
+    "url": "https://kerrick.blog/articles/2026/outfit-portable-ruby-for-computers-smartphones/",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "kerrick.blog",
+    "fecha": "2026-12-25"
+  },
+  {
     "id": "9264041848-1798087192",
     "titulo": "A sonnet for another machine",
     "resumen": "Comments",
@@ -1837,6 +2207,16 @@
     "categoria": "Programación",
     "origen": "autonomo",
     "fuente": "blog.spencersalazar.com",
+    "fecha": "2026-12-24"
+  },
+  {
+    "id": "7447601088-1798494924",
+    "titulo": "A new A.I. find in a 1968 photo from space: The flash of a nuclear test",
+    "resumen": "Comments",
+    "url": "https://www.nytimes.com/2026/12/24/science/a-new-ai-find-in-a-1968-photo-from-space-the-flash-of-a-nuclear-test.html",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "nytimes.com",
     "fecha": "2026-12-24"
   },
   {

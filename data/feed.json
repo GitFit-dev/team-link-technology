@@ -1,5 +1,135 @@
 [
   {
+    "id": "174111416-1798432030",
+    "titulo": "M4 Max on Linux: up to 2.8× the battery life",
+    "resumen": "Comments",
+    "url": "https://axxzywastaken.github.io/aurora-feed/",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "axxzywastaken.github.io",
+    "fecha": "2026-12-28"
+  },
+  {
+    "id": "4631716432-1798432030",
+    "titulo": "Writing Leads to Thinking (and Not the Other Way Around)",
+    "resumen": "Comments",
+    "url": "https://www.historians.org/perspectives-article/how-writing-leads-to-thinking-february-2010/",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "historians.org",
+    "fecha": "2026-12-28"
+  },
+  {
+    "id": "1350536781-1798432030",
+    "titulo": "Ansible Galaxy down over 24 hours, no ETA for recovery",
+    "resumen": "Comments",
+    "url": "https://status.ansible.community",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "status.ansible.community",
+    "fecha": "2026-12-28"
+  },
+  {
+    "id": "7886105135-1798432030",
+    "titulo": "Anthropic engineer confirms putting a trojan in Claude Desktop",
+    "resumen": "Comments",
+    "url": "https://twitter.com/addyosmani/status/2137276318526148657",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "twitter.com",
+    "fecha": "2026-12-28"
+  },
+  {
+    "id": "4707723011-1798432030",
+    "titulo": "AI in 2050: Three obsessions and a utopia",
+    "resumen": "Comments",
+    "url": "https://royalsociety.org/opinions/2026/12/ai-in-2050-three-obsessions-and-a-utopia/",
+    "categoria": "IA",
+    "origen": "autonomo",
+    "fuente": "royalsociety.org",
+    "fecha": "2026-12-28"
+  },
+  {
+    "id": "6415886911-1798432030",
+    "titulo": "Claude Desktop for Windows device checks: An analysis of Umber Finch",
+    "resumen": "Comments",
+    "url": "https://github.com/LiteLoaderCC/LiteloaderCC/blob/main/docs/device-check-umber-finch-conclusions.md",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "github.com",
+    "fecha": "2026-12-28"
+  },
+  {
+    "id": "863993859-1798432030",
+    "titulo": "My Little Software Factory",
+    "resumen": "Comments",
+    "url": "https://obryant.dev/p/little-software-factory/",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "obryant.dev",
+    "fecha": "2026-12-28"
+  },
+  {
+    "id": "9559523411-1798432030",
+    "titulo": "Running neural nets in Super Mario Bros. via arbitrary code execution",
+    "resumen": "Comments",
+    "url": "https://echo.ls/smb1-ace/",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "echo.ls",
+    "fecha": "2026-12-28"
+  },
+  {
+    "id": "8029683850-1798432030",
+    "titulo": "Show HN: Multiplayer ADE for Teams Alignment",
+    "resumen": "Comments",
+    "url": "https://chord.xerus.ai",
+    "categoria": "Tips",
+    "origen": "autonomo",
+    "fuente": "chord.xerus.ai",
+    "fecha": "2026-12-28"
+  },
+  {
+    "id": "716331865-1798432030",
+    "titulo": "Researchers use RH lean formalization to leap frog Qwens's math abilities",
+    "resumen": "Comments",
+    "url": "https://arxiv.org/abs/2612.32252",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "arxiv.org",
+    "fecha": "2026-12-28"
+  },
+  {
+    "id": "3285984056-1798432030",
+    "titulo": "Why people don't use RSS readers",
+    "resumen": "Comments",
+    "url": "https://dynomight.net/feed-readers/",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "dynomight.net",
+    "fecha": "2026-12-28"
+  },
+  {
+    "id": "905012853-1798432030",
+    "titulo": "Ask HN: Why don't tech workers have a strong union?",
+    "resumen": "Comments",
+    "url": "https://news.ycombinator.com/item?id=51081228",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "news.ycombinator.com",
+    "fecha": "2026-12-28"
+  },
+  {
+    "id": "3343874308-1798432030",
+    "titulo": "Vim Flaw Can Run Commands When Users Open a Text File Despite Strict Modeline Checks",
+    "resumen": "Opening a specially crafted text file in a vulnerable version of terminal Vim can run operating system commands with the privileges of the person who opened it, the Vim project warned yesterday. Th...",
+    "url": "https://thehackernews.com/2026/12/vim-flaw-can-run-commands-when-users.html",
+    "categoria": "IA",
+    "origen": "autonomo",
+    "fuente": "thehackernews.com",
+    "fecha": "2026-12-28"
+  },
+  {
     "id": "7681807589-1798343895",
     "titulo": "Offline 2026 IRS Schedule C bank CSV categorizer (MIT Python, zero deps)",
     "resumen": "Comments",
@@ -217,6 +347,36 @@
     "categoria": "Programación",
     "origen": "autonomo",
     "fuente": "deepmind.google",
+    "fecha": "2026-12-27"
+  },
+  {
+    "id": "5892316815-1798432030",
+    "titulo": "Optimizing DeepSeek-v4.1-Flash-1214 inference on a single GB10",
+    "resumen": "Comments",
+    "url": "https://runtimenotes.com/blog/optimizing-deepseek-v4-1-flash-1214-inference-on-a-single-gb10/",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "runtimenotes.com",
+    "fecha": "2026-12-27"
+  },
+  {
+    "id": "449572089-1798432030",
+    "titulo": "New stool test detects 90% of colorectal cancer cases",
+    "resumen": "Comments",
+    "url": "https://www.sciencedaily.com/releases/2026/12/261220230524.htm",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "sciencedaily.com",
+    "fecha": "2026-12-27"
+  },
+  {
+    "id": "6338926870-1798432030",
+    "titulo": "Multimedia patents: MPEG-1, MPEG-2 and MPEG-4 Visual",
+    "resumen": "Comments",
+    "url": "https://jbkempf.com/blog/2026/multimedia-patents-mpeg-1-2-4/",
+    "categoria": "IA",
+    "origen": "autonomo",
+    "fuente": "jbkempf.com",
     "fecha": "2026-12-27"
   },
   {
@@ -617,6 +777,16 @@
     "categoria": "Programación",
     "origen": "autonomo",
     "fuente": "twitter.com",
+    "fecha": "2026-12-26"
+  },
+  {
+    "id": "3321192241-1798432030",
+    "titulo": "Ove-the-Air Computation Uses Interference to Crunch Data",
+    "resumen": "Comments",
+    "url": "https://spectrum.ieee.org/wireless-network-over-air-computation",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "spectrum.ieee.org",
     "fecha": "2026-12-26"
   },
   {
@@ -1220,6 +1390,16 @@
     "fecha": "2026-12-25"
   },
   {
+    "id": "5164278630-1798432030",
+    "titulo": "Everything I know about arithmetic tensor geometry",
+    "resumen": "Comments",
+    "url": "http://blog.sigfpe.com/2026/12/everything-i-know-about-arithmetic.html",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "blog.sigfpe.com",
+    "fecha": "2026-12-25"
+  },
+  {
     "id": "9264041848-1798087192",
     "titulo": "A sonnet for another machine",
     "resumen": "Comments",
@@ -1637,6 +1817,26 @@
     "categoria": "Programación",
     "origen": "autonomo",
     "fuente": "xnn.ch",
+    "fecha": "2026-12-24"
+  },
+  {
+    "id": "8398981213-1798432030",
+    "titulo": "The Art and Architecture of the Temporary Barricade (2016)",
+    "resumen": "Comments",
+    "url": "https://placesjournal.org/article/architecture-of-barricades/",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "placesjournal.org",
+    "fecha": "2026-12-24"
+  },
+  {
+    "id": "8675797291-1798432030",
+    "titulo": "Frequency Modulation Synthesis",
+    "resumen": "Comments",
+    "url": "https://blog.spencersalazar.com/archive/frequency-modulation-synthesis/",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "blog.spencersalazar.com",
     "fecha": "2026-12-24"
   },
   {

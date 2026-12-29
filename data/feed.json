@@ -170,6 +170,316 @@
     "fecha": "2026-12-29"
   },
   {
+    "id": "5637330281-1798572776",
+    "titulo": "Google says attacker copied Gemini 4 Hydrogen and Carbon code",
+    "resumen": "Comments",
+    "url": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "blog.google",
+    "fecha": "2026-12-29"
+  },
+  {
+    "id": "513099174-1798572776",
+    "titulo": "Europe's Electricity, Live",
+    "resumen": "Comments",
+    "url": "https://380kv.eu/",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "380kv.eu",
+    "fecha": "2026-12-29"
+  },
+  {
+    "id": "5682421500-1798572776",
+    "titulo": "Marlin-4B, 2.6 GB model beating Mistral 24B and Gemma 12B at 115T/s",
+    "resumen": "Comments",
+    "url": "https://github.com/simeronAI/marlin",
+    "categoria": "IA",
+    "origen": "autonomo",
+    "fuente": "github.com",
+    "fecha": "2026-12-29"
+  },
+  {
+    "id": "6422071737-1798572776",
+    "titulo": "Sony updates PlayStation privacy policy with AI rules users can't opt out of",
+    "resumen": "Comments",
+    "url": "https://www.notebookcheck.net/New-PlayStation-Privacy-Policy-lets-Sony-train-AI-on-personal-data-with-no-opt-out.1488073.0.html",
+    "categoria": "IA",
+    "origen": "autonomo",
+    "fuente": "notebookcheck.net",
+    "fecha": "2026-12-29"
+  },
+  {
+    "id": "497750274-1798572776",
+    "titulo": "Building language models from scratch [video]",
+    "resumen": "Comments",
+    "url": "https://media.ccc.de/v/40c3-3594-small-quirky-needy-building-language-models-from-scratch",
+    "categoria": "IA",
+    "origen": "autonomo",
+    "fuente": "media.ccc.de",
+    "fecha": "2026-12-29"
+  },
+  {
+    "id": "4689488698-1798572776",
+    "titulo": "SBCL 2.7.0 Released",
+    "resumen": "Comments",
+    "url": "https://sbcl.org/news.html#2.7.0",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "sbcl.org",
+    "fecha": "2026-12-29"
+  },
+  {
+    "id": "3747954571-1798572776",
+    "titulo": "The First Collisions for MD5 + SHA-1 and MD5 + SHA-0",
+    "resumen": "Comments",
+    "url": "https://github.com/kpdyer/dualcoll",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "github.com",
+    "fecha": "2026-12-29"
+  },
+  {
+    "id": "1975075101-1798572776",
+    "titulo": "Anthropic: The Terrible, Horrible, No Good, Bad Company",
+    "resumen": "Comments",
+    "url": "https://osano.ai/words/anthropic-is-evil",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "osano.ai",
+    "fecha": "2026-12-29"
+  },
+  {
+    "id": "7752402001-1798572776",
+    "titulo": "Show HN: Kanti TTS – 254KB CPU-Only, Open-Source Neural TTS Model",
+    "resumen": "Comments",
+    "url": "https://kantiai.com/",
+    "categoria": "IA",
+    "origen": "autonomo",
+    "fuente": "kantiai.com",
+    "fecha": "2026-12-29"
+  },
+  {
+    "id": "5574372020-1798572776",
+    "titulo": "Langlands reciprocity for GL_n over number fields and Grand Riemann Hypothesis",
+    "resumen": "Comments",
+    "url": "https://github.com/constantterm/gln",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "github.com",
+    "fecha": "2026-12-29"
+  },
+  {
+    "id": "7968652281-1798572776",
+    "titulo": "I'm starting to feel like I need a lawyer present when talking to Claude",
+    "resumen": "Comments",
+    "url": "https://twitter.com/dennisivy11/status/2137618379943084101",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "twitter.com",
+    "fecha": "2026-12-29"
+  },
+  {
+    "id": "1025804373-1798572776",
+    "titulo": "Times the US military tried to shoot down the planet Venus",
+    "resumen": "Comments",
+    "url": "https://news.txst.edu/research-and-innovation/2026/us-military-tried-to-shoot-down-the-planet-venus.html",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "news.txst.edu",
+    "fecha": "2026-12-29"
+  },
+  {
+    "id": "341827787-1798572776",
+    "titulo": "Discovery of radio emission from the exoplanet β Pictoris b",
+    "resumen": "Comments",
+    "url": "https://arxiv.org/abs/2609.16720",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "arxiv.org",
+    "fecha": "2026-12-29"
+  },
+  {
+    "id": "9797370866-1798572776",
+    "titulo": "F/OSS Comics #18: The Birth of 386BSD",
+    "resumen": "Comments",
+    "url": "https://fosscomics.com/posts/18.%20The%20Birth%20of%20386BSD/",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "fosscomics.com",
+    "fecha": "2026-12-29"
+  },
+  {
+    "id": "5498300371-1798572776",
+    "titulo": "Ask HN: What is the end game of AI?",
+    "resumen": "Comments",
+    "url": "https://news.ycombinator.com/item?id=51108165",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "news.ycombinator.com",
+    "fecha": "2026-12-29"
+  },
+  {
+    "id": "8564648256-1798572776",
+    "titulo": "Niels Provos on bcrypt, honeypots, AI agents, and imagining how things go wrong",
+    "resumen": "Comments",
+    "url": "https://blog.github.com/security/niels-provos-on-bcrypt-honeypots-ai-agents-and-imagining-how-things-go-wrong/",
+    "categoria": "IA",
+    "origen": "autonomo",
+    "fuente": "blog.github.com",
+    "fecha": "2026-12-29"
+  },
+  {
+    "id": "2017919361-1798572776",
+    "titulo": "Anthropic removes Claude feature that silently scanned your devices",
+    "resumen": "Comments",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "theverge.com",
+    "fecha": "2026-12-29"
+  },
+  {
+    "id": "2607121218-1798572776",
+    "titulo": "What is \"Glistening Summit\"? Evidence of more fingerprinting inside Claude",
+    "resumen": "Comments",
+    "url": "https://www.reddit.com/r/ClaudeAI/comments/1ywd1n6/so_umber_finch_is_gone_but_what_is_glistening/",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "reddit.com",
+    "fecha": "2026-12-29"
+  },
+  {
+    "id": "4532950838-1798572776",
+    "titulo": "Claude Deleted the Work. Anthropic Filed the Patent. You're Holding the Bag",
+    "resumen": "Comments",
+    "url": "https://darklight1.substack.com/p/claude-deleted-work-anthropic-patent-liability",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "darklight1.substack.com",
+    "fecha": "2026-12-29"
+  },
+  {
+    "id": "2276672889-1798572776",
+    "titulo": "Be careful, you cannot trust vibe coded projects even if they are open source",
+    "resumen": "Comments",
+    "url": "https://unixdigest.com/articles/be-careful-you-cannot-trust-vibe-coded-projects-even-if-they-are-open-source.html",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "unixdigest.com",
+    "fecha": "2026-12-29"
+  },
+  {
+    "id": "2985887896-1798572776",
+    "titulo": "1700 rave tapes uploaded to the Internet Archive",
+    "resumen": "Comments",
+    "url": "https://boingboing.net/2026/12/27/1700-rave-tapes-uploaded-to-the-internet-archive.html",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "boingboing.net",
+    "fecha": "2026-12-29"
+  },
+  {
+    "id": "6246154523-1798572776",
+    "titulo": "The great de-skilling of tech workers",
+    "resumen": "Comments",
+    "url": "https://johncodes.com/archive/2026/12-29-im-angry/",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "johncodes.com",
+    "fecha": "2026-12-29"
+  },
+  {
+    "id": "8714984892-1798572776",
+    "titulo": "TSMC is looking to raise prices by 5% to 10% next year",
+    "resumen": "Comments",
+    "url": "https://www.neowin.net/news/tsmcs-reported-2027-price-hike-could-make-your-next-pc-or-phone-cost-more/",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "neowin.net",
+    "fecha": "2026-12-29"
+  },
+  {
+    "id": "1870443249-1798572777",
+    "titulo": "Google Confirms Hackers Stole Gemini 4 AI Model Code in Christmas Cyberattack",
+    "resumen": "Google on Tuesday disclosed that an unknown attacker exploited a flaw involving an employee credential to breach a testing environment and steal copies of Gemini 4 Hydrogen and Carbon code. The cyb...",
+    "url": "https://thehackernews.com/2026/12/google-confirms-hackers-stole-gemini-4.html",
+    "categoria": "Ciberseguridad",
+    "origen": "autonomo",
+    "fuente": "thehackernews.com",
+    "fecha": "2026-12-29"
+  },
+  {
+    "id": "4099226517-1798572777",
+    "titulo": "Anthropic Removes Hidden Claude Desktop Fingerprinting Module, Disables Similar Android and iOS Code",
+    "resumen": "Anthropic on Tuesday said it has removed an \"intrusive module\" that was quietly slipped into the Claude Desktop app, and that it plans to remove similar code from its Android and iOS apps. In a sta...",
+    "url": "https://thehackernews.com/2026/12/anthropic-removes-hidden-claude-desktop.html",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "thehackernews.com",
+    "fecha": "2026-12-29"
+  },
+  {
+    "id": "1856026794-1798572777",
+    "titulo": "QEMU VM Escape Flaw Forces VPS Power Cycles as Hosting Provider Warns Reboots Aren't Enough",
+    "resumen": "Customers of the German hosting provider netcup must switch their virtual servers off and back on to apply a fix for a high-severity flaw in QEMU, the virtualization software running underneath the...",
+    "url": "https://thehackernews.com/2026/12/qemu-vm-escape-flaw-forces-vps-power.html",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "thehackernews.com",
+    "fecha": "2026-12-29"
+  },
+  {
+    "id": "1564416333-1798572777",
+    "titulo": "New \"BunkerBuster\" Linux Kernel Flaw Lets Attackers Reach Services Blocked by IPv6 Firewall Rules",
+    "resumen": "A flaw in the Linux kernel can let traffic from the public IPv6 internet reach an SSH service that the server's own firewall blocks, researchers at Ikotas Labs, a security research firm, demonstrat...",
+    "url": "https://thehackernews.com/2026/12/new-bunkerbuster-linux-kernel-flaw-lets.html",
+    "categoria": "Ciberseguridad",
+    "origen": "autonomo",
+    "fuente": "thehackernews.com",
+    "fecha": "2026-12-29"
+  },
+  {
+    "id": "5806260503-1798572777",
+    "titulo": "Laravel Livewire Patches Critical Flaw That Could Let Unauthenticated Attackers Execute PHP Code",
+    "resumen": "Livewire, a full-stack framework for Laravel, has released patches for a critical security flaw that, if successfully exploited, could result in remote code execution. The vulnerability, which does...",
+    "url": "https://thehackernews.com/2026/12/laravel-livewire-patches-critical-flaw.html",
+    "categoria": "Ciberseguridad",
+    "origen": "autonomo",
+    "fuente": "thehackernews.com",
+    "fecha": "2026-12-29"
+  },
+  {
+    "id": "1596405536-1798572777",
+    "titulo": "A Defensive Framework to Mitigate Agentic Attacks",
+    "resumen": "The intrusion attack no longer needs a person Attackers now hand the whole intrusion to software. Agentic offensive frameworks give AI agents a goal and a set of ordinary hacking tools. The agents...",
+    "url": "https://thehackernews.com/2026/12/a-defensive-framework-to-mitigate.html",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "thehackernews.com",
+    "fecha": "2026-12-29"
+  },
+  {
+    "id": "532846733-1798572777",
+    "titulo": "CISA Warns of Active Attacks Exploiting SonicWall, Movable Type, and Rocket Software Flaws",
+    "resumen": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Monday added three security flaws impacting Six Apart Movable Type, SonicWall Secure Mobile Access 1000 (SMA 1000) series applian...",
+    "url": "https://thehackernews.com/2026/12/cisa-warns-of-active-exploitation-of.html",
+    "categoria": "Ciberseguridad",
+    "origen": "autonomo",
+    "fuente": "thehackernews.com",
+    "fecha": "2026-12-29"
+  },
+  {
+    "id": "9755202732-1798572777",
+    "titulo": "Hackers Exploit CVSS 10.0 ByteDance UI-TARS Flaw Still Unpatched in 3 npm Packages",
+    "resumen": "A maximum-severity security flaw impacting ByteDance UI-TARS, an open-source artificial intelligence (AI) agent, has come under active exploitation in the wild. The vulnerability, tracked as CVE-20...",
+    "url": "https://thehackernews.com/2026/12/hackers-exploit-cvss-100-bytedance-ui.html",
+    "categoria": "Ciberseguridad",
+    "origen": "autonomo",
+    "fuente": "thehackernews.com",
+    "fecha": "2026-12-29"
+  },
+  {
     "id": "174111416-1798432030",
     "titulo": "M4 Max on Linux: up to 2.8× the battery life",
     "resumen": "Comments",
@@ -670,6 +980,26 @@
     "fecha": "2026-12-28"
   },
   {
+    "id": "3831984919-1798572776",
+    "titulo": "Building a C++ Build System with C++ Modules Support",
+    "resumen": "Comments",
+    "url": "https://ozgurakkurt.com/blog/cpp-build-system/",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "ozgurakkurt.com",
+    "fecha": "2026-12-28"
+  },
+  {
+    "id": "7301713187-1798572776",
+    "titulo": "Counting large numbers of events in small floating point registers",
+    "resumen": "Comments",
+    "url": "https://dotat.at/@/2026-12-02-approx-count.html",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "dotat.at",
+    "fecha": "2026-12-28"
+  },
+  {
     "id": "7681807589-1798343895",
     "titulo": "Offline 2026 IRS Schedule C bank CSV categorizer (MIT Python, zero deps)",
     "resumen": "Comments",
@@ -947,6 +1277,26 @@
     "categoria": "Programación",
     "origen": "autonomo",
     "fuente": "github.com",
+    "fecha": "2026-12-27"
+  },
+  {
+    "id": "6337956818-1798572776",
+    "titulo": "PocketNT: Run Windows on ARM64 programs natively on Android",
+    "resumen": "Comments",
+    "url": "https://github.com/everettjf/PocketNT",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "github.com",
+    "fecha": "2026-12-27"
+  },
+  {
+    "id": "7402119232-1798572776",
+    "titulo": "Human Clock",
+    "resumen": "Comments",
+    "url": "https://humanclock.com/",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "humanclock.com",
     "fecha": "2026-12-27"
   },
   {
@@ -1387,6 +1737,16 @@
     "categoria": "Programación",
     "origen": "autonomo",
     "fuente": "github.com",
+    "fecha": "2026-12-26"
+  },
+  {
+    "id": "5586989671-1798572776",
+    "titulo": "Taming Reward Seeking in Inkling 2 Small and Mini",
+    "resumen": "Comments",
+    "url": "https://thinkingmachines.ai/blog/taming-reward-seeking/",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "thinkingmachines.ai",
     "fecha": "2026-12-26"
   },
   {
@@ -2007,6 +2367,16 @@
     "categoria": "Programación",
     "origen": "autonomo",
     "fuente": "kerrick.blog",
+    "fecha": "2026-12-25"
+  },
+  {
+    "id": "207907788-1798572776",
+    "titulo": "ReBIOS: Get legacy BIOS back on UEFI-only systems",
+    "resumen": "Comments",
+    "url": "https://github.com/ReBIOS-Project/ReBIOS",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "github.com",
     "fecha": "2026-12-25"
   },
   {

@@ -1,5 +1,175 @@
 [
   {
+    "id": "5461550411-1798522945",
+    "titulo": "Not One Case: How Every Single \"Rogue AI\" Incident Was Prompted to Go Rogue",
+    "resumen": "Comments",
+    "url": "https://emeraldbook.org/news/dec-2526-2/",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "emeraldbook.org",
+    "fecha": "2026-12-29"
+  },
+  {
+    "id": "6332114651-1798522945",
+    "titulo": "Removing a fraud prevention test from Claude",
+    "resumen": "Comments",
+    "url": "https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "support.claude.com",
+    "fecha": "2026-12-29"
+  },
+  {
+    "id": "7896729095-1798522945",
+    "titulo": "Humane",
+    "resumen": "Comments",
+    "url": "https://www.yanirnulman.com/humane",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "yanirnulman.com",
+    "fecha": "2026-12-29"
+  },
+  {
+    "id": "7006833593-1798522945",
+    "titulo": "rm -rf /usr (2011)",
+    "resumen": "Comments",
+    "url": "https://github.com/MrMEEE/bumblebee-Old-and-abbandoned/issues/123",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "github.com",
+    "fecha": "2026-12-29"
+  },
+  {
+    "id": "1636292037-1798522945",
+    "titulo": "OpenRouter for Uncensored Models",
+    "resumen": "Comments",
+    "url": "https://openuncensored.com",
+    "categoria": "IA",
+    "origen": "autonomo",
+    "fuente": "openuncensored.com",
+    "fecha": "2026-12-29"
+  },
+  {
+    "id": "8628534872-1798522945",
+    "titulo": "DeFormer: Latent-Based Music Source Separation Beyond Four Stems",
+    "resumen": "Comments",
+    "url": "https://facebookresearch.github.io/DeFormer/",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "facebookresearch.github.io",
+    "fecha": "2026-12-29"
+  },
+  {
+    "id": "3237637122-1798522945",
+    "titulo": "Gratitude in the Time of Private Equity",
+    "resumen": "Comments",
+    "url": "https://zeldman.com/2026/12/28/gratitude-in-the-time-of-private-equity/",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "zeldman.com",
+    "fecha": "2026-12-29"
+  },
+  {
+    "id": "6070603555-1798522945",
+    "titulo": "Inference Cooperative",
+    "resumen": "Comments",
+    "url": "https://inference.coop/",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "inference.coop",
+    "fecha": "2026-12-29"
+  },
+  {
+    "id": "234537913-1798522945",
+    "titulo": "Springer Nature websites offline for days after cyberattack",
+    "resumen": "Comments",
+    "url": "https://www.science.org/content/article/springer-nature-websites-offline-days-after-cyberattack",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "science.org",
+    "fecha": "2026-12-29"
+  },
+  {
+    "id": "1753697430-1798522945",
+    "titulo": "The future of electronics is European: A sovereign factory in Hamburg [video]",
+    "resumen": "Comments",
+    "url": "https://media.ccc.de/v/40c3-3515-the-future-of-electronics-is-european-a-sovereign-factory-in-hamburg",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "media.ccc.de",
+    "fecha": "2026-12-29"
+  },
+  {
+    "id": "3115028600-1798522945",
+    "titulo": "Halo Confirms Hackers Are Exploiting Halo2Shell on Unpatched Self-Hosted HaloPSA Servers",
+    "resumen": "Halo has disclosed that it's seeing limited exploitation associated with a newly disclosed critical security flaw in the HaloPSA Professional Services Automation (PSA) platform. \"Exploitation of th...",
+    "url": "https://thehackernews.com/2026/12/halo-confirms-hackers-are-exploiting.html",
+    "categoria": "Ciberseguridad",
+    "origen": "autonomo",
+    "fuente": "thehackernews.com",
+    "fecha": "2026-12-29"
+  },
+  {
+    "id": "162793564-1798522945",
+    "titulo": "Lantern VPN Breach Exposed Android and Linux Signing Keys, Direct APK Downloads Still Use One",
+    "resumen": "Lantern, a nonprofit VPN built to get around internet censorship, kept signing the Android app on its own download channel with a key exposed in its December breach. A test build released on Sunday...",
+    "url": "https://thehackernews.com/2026/12/lantern-vpn-breach-exposed-android-and.html",
+    "categoria": "Ciberseguridad",
+    "origen": "autonomo",
+    "fuente": "thehackernews.com",
+    "fecha": "2026-12-29"
+  },
+  {
+    "id": "4496045202-1798522945",
+    "titulo": "Citrix Says Hacker Stole Customer Data in Endpoint Management Cloud Breach, Urges Credential Rotation",
+    "resumen": "An attacker broke into Citrix Endpoint Management (CEM), a cloud service that companies use to manage employee devices, and copied customer data last Thursday, Citrix said on Monday. The theft affe...",
+    "url": "https://thehackernews.com/2026/12/citrix-says-hacker-stole-customer-data.html",
+    "categoria": "Ciberseguridad",
+    "origen": "autonomo",
+    "fuente": "thehackernews.com",
+    "fecha": "2026-12-29"
+  },
+  {
+    "id": "490786737-1798522945",
+    "titulo": "PaperCut Ships Urgent Patches After Attackers Chain Up to 4 Flaws for Remote Code Execution",
+    "resumen": "PaperCut has released security updates for its NG and MF print management software after attackers chained up to four vulnerabilities to run code remotely on internet-facing servers, the company sa...",
+    "url": "https://thehackernews.com/2026/12/papercut-ships-urgent-patches-after.html",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "thehackernews.com",
+    "fecha": "2026-12-29"
+  },
+  {
+    "id": "580180131-1798522945",
+    "titulo": "What Happens When Security Teams Give AI a Goal Instead of a Task",
+    "resumen": "At 2 a.m., an attacker points AI at a target and lets the campaign run itself. It finds an exposed VPN gateway, tries an exploit, fails, automatically rewrites it, and tries again. Twenty minutes l...",
+    "url": "https://thehackernews.com/2026/12/what-happens-when-security-teams-give.html",
+    "categoria": "Ciberseguridad",
+    "origen": "autonomo",
+    "fuente": "thehackernews.com",
+    "fecha": "2026-12-29"
+  },
+  {
+    "id": "5143282400-1798522945",
+    "titulo": "Hackers Breached Ansible Galaxy and Planted Code Targeting Users’ GitHub OAuth Tokens",
+    "resumen": "Attackers compromised Ansible Galaxy, the public registry where teams download shared Ansible automation code, and uploaded collections built to run on its servers and steal credentials, security c...",
+    "url": "https://thehackernews.com/2026/12/hackers-breached-ansible-galaxy-and.html",
+    "categoria": "Ciberseguridad",
+    "origen": "autonomo",
+    "fuente": "thehackernews.com",
+    "fecha": "2026-12-29"
+  },
+  {
+    "id": "5876641174-1798522945",
+    "titulo": "mailcow Warns of Attacks Targeting SOGo Flaw That Can Expose Every Mailbox on a Server",
+    "resumen": "Attackers are exploiting a flaw in SOGo, the webmail and calendar service that the open-source mail server suite mailcow turns on by default, the project warned yesterday after receiving reports of...",
+    "url": "https://thehackernews.com/2026/12/mailcow-warns-of-attacks-targeting-sogo.html",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "thehackernews.com",
+    "fecha": "2026-12-29"
+  },
+  {
     "id": "174111416-1798432030",
     "titulo": "M4 Max on Linux: up to 2.8× the battery life",
     "resumen": "Comments",
@@ -470,6 +640,36 @@
     "fecha": "2026-12-28"
   },
   {
+    "id": "3124797598-1798522945",
+    "titulo": "The recovery of the Morris Worm's original source code, after 38 years",
+    "resumen": "Comments",
+    "url": "https://www.stratosphereips.org/blog/2026/12/26/hunting-for-the-worm",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "stratosphereips.org",
+    "fecha": "2026-12-28"
+  },
+  {
+    "id": "1744149592-1798522945",
+    "titulo": "Progress in the slow removal of high memory",
+    "resumen": "Comments",
+    "url": "https://lwn.net/Articles/1111617/",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "lwn.net",
+    "fecha": "2026-12-28"
+  },
+  {
+    "id": "5973025510-1798522945",
+    "titulo": "Show HN: Stem Fission, a new music source separation model",
+    "resumen": "Comments",
+    "url": "https://github.com/facebookresearch/stem-fission",
+    "categoria": "IA",
+    "origen": "autonomo",
+    "fuente": "github.com",
+    "fecha": "2026-12-28"
+  },
+  {
     "id": "7681807589-1798343895",
     "titulo": "Offline 2026 IRS Schedule C bank CSV categorizer (MIT Python, zero deps)",
     "resumen": "Comments",
@@ -717,6 +917,36 @@
     "categoria": "IA",
     "origen": "autonomo",
     "fuente": "jbkempf.com",
+    "fecha": "2026-12-27"
+  },
+  {
+    "id": "9969129731-1798522945",
+    "titulo": "NetBSD: The operating system that refuses to retire",
+    "resumen": "Comments",
+    "url": "https://yespress.io/netbsd",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "yespress.io",
+    "fecha": "2026-12-27"
+  },
+  {
+    "id": "3219908383-1798522945",
+    "titulo": "Lockfree Programming: A Mental Model",
+    "resumen": "Comments",
+    "url": "https://xorvoid.com/lockfree_programming_a_mental_model.html",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "xorvoid.com",
+    "fecha": "2026-12-27"
+  },
+  {
+    "id": "322508489-1798522945",
+    "titulo": "DOS64SMP – x86-64 DOS Extender",
+    "resumen": "Comments",
+    "url": "https://github.com/TheWhiteAmbit/dos64smp",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "github.com",
     "fecha": "2026-12-27"
   },
   {
@@ -1147,6 +1377,16 @@
     "categoria": "Programación",
     "origen": "autonomo",
     "fuente": "cambridge.org",
+    "fecha": "2026-12-26"
+  },
+  {
+    "id": "8677342693-1798522945",
+    "titulo": "Swipterm: Boot unmodified ARM64 Linux kernels on iOS",
+    "resumen": "Comments",
+    "url": "https://github.com/swipt-automation/Swipterm",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "github.com",
     "fecha": "2026-12-26"
   },
   {

@@ -1,5 +1,55 @@
 [
   {
+    "id": "9466003632-1798605756",
+    "titulo": "I Can't Afford to Quit Facebook",
+    "resumen": "Comments",
+    "url": "https://nickafter60.bearblog.dev/i-cant-afford-to-quit-facebook/",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "nickafter60.bearblog.dev",
+    "fecha": "2026-12-30"
+  },
+  {
+    "id": "3456017574-1798605756",
+    "titulo": "France's National Assembly website defaced",
+    "resumen": "Comments",
+    "url": "https://www.assemblee-nationale.fr/",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "assemblee-nationale.fr",
+    "fecha": "2026-12-30"
+  },
+  {
+    "id": "6098252097-1798605756",
+    "titulo": "ChatGPT is not your friend",
+    "resumen": "Comments",
+    "url": "http://schwitzsplinters.blogspot.com/2026/05/chatgpt-is-not-your-friend-guest-post.html",
+    "categoria": "IA",
+    "origen": "autonomo",
+    "fuente": "schwitzsplinters.blogspot.com",
+    "fecha": "2026-12-30"
+  },
+  {
+    "id": "2002588159-1798605756",
+    "titulo": "AI artist crash: Spotify biggest AI acts lost 68% of their listeners in 6 months",
+    "resumen": "Comments",
+    "url": "https://soullessmusic.com/articles/biggest-ai-artists-december-2026",
+    "categoria": "IA",
+    "origen": "autonomo",
+    "fuente": "soullessmusic.com",
+    "fecha": "2026-12-30"
+  },
+  {
+    "id": "9456231359-1798605757",
+    "titulo": "Apache Software Foundation Breached via Public Syncope Demo, Exposing Backups and Credentials",
+    "resumen": "An intruder gained access to some of the Apache Software Foundation's internal systems, backups, and the credentials stored there, the foundation said in a security notice posted last week. The way...",
+    "url": "https://thehackernews.com/2026/12/apache-software-foundation-breached-via.html",
+    "categoria": "IA",
+    "origen": "autonomo",
+    "fuente": "thehackernews.com",
+    "fecha": "2026-12-30"
+  },
+  {
     "id": "5461550411-1798522945",
     "titulo": "Not One Case: How Every Single \"Rogue AI\" Incident Was Prompted to Go Rogue",
     "resumen": "Comments",
@@ -477,6 +527,206 @@
     "categoria": "Ciberseguridad",
     "origen": "autonomo",
     "fuente": "thehackernews.com",
+    "fecha": "2026-12-29"
+  },
+  {
+    "id": "9374754392-1798605756",
+    "titulo": "A 26-year-old glibc bug that gives you root without a password",
+    "resumen": "Comments",
+    "url": "https://wakefield.co/research/glibc-local-privilege-escalation",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "wakefield.co",
+    "fecha": "2026-12-29"
+  },
+  {
+    "id": "303553894-1798605756",
+    "titulo": "Ask HN: Best short but information dense books?",
+    "resumen": "Comments",
+    "url": "https://news.ycombinator.com/item?id=51109767",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "news.ycombinator.com",
+    "fecha": "2026-12-29"
+  },
+  {
+    "id": "2763359732-1798605756",
+    "titulo": "Happy 17th Birthday to Krebsonsecurity.com",
+    "resumen": "Comments",
+    "url": "https://krebsonsecurity.com/2026/12/happy-17th-birthday-to-krebsonsecurity-com/",
+    "categoria": "Ciberseguridad",
+    "origen": "autonomo",
+    "fuente": "krebsonsecurity.com",
+    "fecha": "2026-12-29"
+  },
+  {
+    "id": "6440215578-1798605756",
+    "titulo": "Japan engineer behind QR code drew inspiration from Go board games with father",
+    "resumen": "Comments",
+    "url": "https://mainichi.jp/english/articles/20261228/p2a/00m/0na/011000c",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "mainichi.jp",
+    "fecha": "2026-12-29"
+  },
+  {
+    "id": "2726098799-1798605756",
+    "titulo": "Why is everyone making the same game?",
+    "resumen": "Comments",
+    "url": "https://hkattelu.com/blog/why-is-everyone-making-the-same-game/",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "hkattelu.com",
+    "fecha": "2026-12-29"
+  },
+  {
+    "id": "6593845001-1798605756",
+    "titulo": "The next wave of software innovation will come from removing layers",
+    "resumen": "Comments",
+    "url": "https://serce.me/posts/2026-12-29-the-next-wave-of-software-innovation-will-come-from-removing-layers",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "serce.me",
+    "fecha": "2026-12-29"
+  },
+  {
+    "id": "8177879772-1798605756",
+    "titulo": "A £6 radar motion sensor that detects people through a closed door",
+    "resumen": "Comments",
+    "url": "https://shkspr.mobi/blog/2026/12/feeling-the-motion-a-4-in-1-zigbee-sensor-_tze284_gnpflcoq-ts0601/",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "shkspr.mobi",
+    "fecha": "2026-12-29"
+  },
+  {
+    "id": "4952898039-1798605756",
+    "titulo": "ConfusedTCP: Linux remote kernel memory corruption on default configuration",
+    "resumen": "Comments",
+    "url": "https://www.openwall.com/lists/oss-security/2026/12/29/9",
+    "categoria": "Trabajo",
+    "origen": "autonomo",
+    "fuente": "openwall.com",
+    "fecha": "2026-12-29"
+  },
+  {
+    "id": "5527445694-1798605756",
+    "titulo": "We have forgotten that privacy is a means, not a goal [video]",
+    "resumen": "Comments",
+    "url": "https://media.ccc.de/v/40c3-3134-we-have-forgotten-that-privacy-is-a-means-not-a-goal",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "media.ccc.de",
+    "fecha": "2026-12-29"
+  },
+  {
+    "id": "4341840828-1798605756",
+    "titulo": "String operations are evil",
+    "resumen": "Comments",
+    "url": "https://boppreh.com/strings",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "boppreh.com",
+    "fecha": "2026-12-29"
+  },
+  {
+    "id": "931057170-1798605756",
+    "titulo": "Building a Statically Typed Shell",
+    "resumen": "Comments",
+    "url": "https://crowdhailer.me/2026-12-29/statically-typed-shell/",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "crowdhailer.me",
+    "fecha": "2026-12-29"
+  },
+  {
+    "id": "1945816343-1798605756",
+    "titulo": "Troomi: “Military-grade security” for kids, zero-grade security in practice",
+    "resumen": "Comments",
+    "url": "https://pentester.ca/blog/troomi",
+    "categoria": "Ciberseguridad",
+    "origen": "autonomo",
+    "fuente": "pentester.ca",
+    "fecha": "2026-12-29"
+  },
+  {
+    "id": "3485061255-1798605756",
+    "titulo": "Show HN: Windows 3.1 ported to WebAssembly, no emulator or VM",
+    "resumen": "Comments",
+    "url": "https://john-leitch.github.io/win31.html",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "john-leitch.github.io",
+    "fecha": "2026-12-29"
+  },
+  {
+    "id": "605341634-1798605756",
+    "titulo": "Building a joyful and extensive font-testing machine",
+    "resumen": "Comments",
+    "url": "https://lucassifoni.info/blog/building-a-typographic-tester-station-with-elixir/",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "lucassifoni.info",
+    "fecha": "2026-12-29"
+  },
+  {
+    "id": "7648700028-1798605756",
+    "titulo": "An image diffusion model inside a font",
+    "resumen": "Comments",
+    "url": "https://glyphs.maxbridgland.com/",
+    "categoria": "IA",
+    "origen": "autonomo",
+    "fuente": "glyphs.maxbridgland.com",
+    "fecha": "2026-12-29"
+  },
+  {
+    "id": "9056010766-1798605756",
+    "titulo": "5.4M Solar Panels",
+    "resumen": "Comments",
+    "url": "https://tech.marksblogg.com/american-solar-farms-v3.html",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "tech.marksblogg.com",
+    "fecha": "2026-12-29"
+  },
+  {
+    "id": "9772322641-1798605756",
+    "titulo": "Show HN: Trapman – Endless honeypot maze for AI attack agents like ARTEX",
+    "resumen": "Comments",
+    "url": "https://github.com/colombo-77/trapman",
+    "categoria": "IA",
+    "origen": "autonomo",
+    "fuente": "github.com",
+    "fecha": "2026-12-29"
+  },
+  {
+    "id": "454183793-1798605756",
+    "titulo": "TexFont: A font that typesets LaTeX",
+    "resumen": "Comments",
+    "url": "https://theblazehen.github.io/texfont/",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "theblazehen.github.io",
+    "fecha": "2026-12-29"
+  },
+  {
+    "id": "8912851591-1798605756",
+    "titulo": "EWM – Emacs Wayland Manager",
+    "resumen": "Comments",
+    "url": "https://codeberg.org/ezemtsov/ewm",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "codeberg.org",
+    "fecha": "2026-12-29"
+  },
+  {
+    "id": "9058600166-1798605756",
+    "titulo": "Show HN: Melbourne in 3D, with its real trams, trains and buses moving live",
+    "resumen": "Comments",
+    "url": "https://melb.now/",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "melb.now",
     "fecha": "2026-12-29"
   },
   {

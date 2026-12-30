@@ -50,6 +50,296 @@
     "fecha": "2026-12-30"
   },
   {
+    "id": "1753748396-1798672752",
+    "titulo": "NIST – Cryptographic Algorithm Transitions",
+    "resumen": "Comments",
+    "url": "https://csrc.nist.gov/projects/crypto-transitions",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "csrc.nist.gov",
+    "fecha": "2026-12-30"
+  },
+  {
+    "id": "8130069287-1798672752",
+    "titulo": "Ladybird is now available for Windows",
+    "resumen": "Comments",
+    "url": "https://ladybird.org/posts/windows-alpha/",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "ladybird.org",
+    "fecha": "2026-12-30"
+  },
+  {
+    "id": "9739829958-1798672752",
+    "titulo": "Cryptography's Main-Character-Syndrome Problem",
+    "resumen": "Comments",
+    "url": "https://www.metzdowd.com/pipermail/cryptography/2026-December/039869.html",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "metzdowd.com",
+    "fecha": "2026-12-30"
+  },
+  {
+    "id": "2085988074-1798672752",
+    "titulo": "How LLMs work, an intuitive and visual guide",
+    "resumen": "Comments",
+    "url": "https://www.jonathanlhuang.com/llms/",
+    "categoria": "IA",
+    "origen": "autonomo",
+    "fuente": "jonathanlhuang.com",
+    "fecha": "2026-12-30"
+  },
+  {
+    "id": "1978466309-1798672752",
+    "titulo": "BBB(3, 3) > 10 ↑↑↑ 3",
+    "resumen": "Comments",
+    "url": "https://nickdrozd.github.io/2026/12/08/beeping-busy-beaver-record.html",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "nickdrozd.github.io",
+    "fecha": "2026-12-30"
+  },
+  {
+    "id": "7894019317-1798672752",
+    "titulo": "RSS is the best social media network/platform/protocol, here's why",
+    "resumen": "Comments",
+    "url": "https://chrs.wales/posts/rss-is-the-best-social-media-networkplatformprotocol,-heres-why.html",
+    "categoria": "IA",
+    "origen": "autonomo",
+    "fuente": "chrs.wales",
+    "fecha": "2026-12-30"
+  },
+  {
+    "id": "9725168985-1798672752",
+    "titulo": "Down the USB-C rabbit hole",
+    "resumen": "Comments",
+    "url": "https://chuck.is/usb-c/",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "chuck.is",
+    "fecha": "2026-12-30"
+  },
+  {
+    "id": "2602459955-1798672752",
+    "titulo": "How to Install Anubis on SteamOS",
+    "resumen": "Comments",
+    "url": "https://xeiaso.net/blog/2026/anubis-steam-deck/",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "xeiaso.net",
+    "fecha": "2026-12-30"
+  },
+  {
+    "id": "5967994626-1798672752",
+    "titulo": "Shrooms.md – recreational drugs for your agent",
+    "resumen": "Comments",
+    "url": "https://github.com/xraymemory/shrooms.md",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "github.com",
+    "fecha": "2026-12-30"
+  },
+  {
+    "id": "2888228929-1798672752",
+    "titulo": "USG Follow-Up Joint Statement on Post Quantum Cryptography",
+    "resumen": "Comments",
+    "url": "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4687735/usg-follow-up-joint-statement-on-post-quantum-cryptography/",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "nsa.gov",
+    "fecha": "2026-12-30"
+  },
+  {
+    "id": "4065223422-1798672752",
+    "titulo": "Terminal Graphics Kit",
+    "resumen": "Comments",
+    "url": "https://www.tgk.dev/",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "tgk.dev",
+    "fecha": "2026-12-30"
+  },
+  {
+    "id": "7870910979-1798672752",
+    "titulo": "Running Windows NT on a PlayStation 2",
+    "resumen": "Comments",
+    "url": "https://rgsilva.com/blog/ps2-nt/",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "rgsilva.com",
+    "fecha": "2026-12-30"
+  },
+  {
+    "id": "5337882464-1798672752",
+    "titulo": "SlopBench: Model judges prefer revised essays 69-100%, human raters only 8%",
+    "resumen": "Comments",
+    "url": "https://arxiv.org/abs/2612.40127",
+    "categoria": "IA",
+    "origen": "autonomo",
+    "fuente": "arxiv.org",
+    "fecha": "2026-12-30"
+  },
+  {
+    "id": "8977736287-1798672752",
+    "titulo": "Two disjoint Riemann Hypothesis proofs in constantterm/gln, no Challenge.lean",
+    "resumen": "Comments",
+    "url": "https://massr.net/maths/two-synthetic-rh/",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "massr.net",
+    "fecha": "2026-12-30"
+  },
+  {
+    "id": "2091285557-1798672752",
+    "titulo": "My Dinner with Rasputin (1924)",
+    "resumen": "Comments",
+    "url": "https://longreads.com/2016/05/03/my-dinner-with-rasputin-2/",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "longreads.com",
+    "fecha": "2026-12-30"
+  },
+  {
+    "id": "9456284694-1798672752",
+    "titulo": "Past Imperfect: The art of telling the full story",
+    "resumen": "Comments",
+    "url": "https://yalereview.org/article/yiyun-li-past-imperfect",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "yalereview.org",
+    "fecha": "2026-12-30"
+  },
+  {
+    "id": "4475279604-1798672752",
+    "titulo": "A list of websites that are closed for the holidays",
+    "resumen": "Comments",
+    "url": "https://www.adriankrebs.ch/blog/holiday-shutdowns/",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "adriankrebs.ch",
+    "fecha": "2026-12-30"
+  },
+  {
+    "id": "6768998880-1798672752",
+    "titulo": "Debunking the cats vs. snakes response time myth",
+    "resumen": "Comments",
+    "url": "https://reptilis.net/2026/12/29/debunking-the-cats-vs-snakes-response-time-myth/",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "reptilis.net",
+    "fecha": "2026-12-30"
+  },
+  {
+    "id": "1160234283-1798672752",
+    "titulo": "Show HN: Strict – Peer-to-peer Mac screen sharing powered by Tailscale",
+    "resumen": "Comments",
+    "url": "https://strict.ai/blog/peer-to-peer-mac-screen-sharing",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "strict.ai",
+    "fecha": "2026-12-30"
+  },
+  {
+    "id": "9552017620-1798672752",
+    "titulo": "Surging electricity investment is transforming life in the global south",
+    "resumen": "Comments",
+    "url": "https://economist.com/business/2026/12/29/surging-electricity-investment-is-transforming-life-in-the-global-south",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "economist.com",
+    "fecha": "2026-12-30"
+  },
+  {
+    "id": "655683947-1798672752",
+    "titulo": "Fingerprinting the Terminally Online: Lies, Damned Lies, and Term=Xterm-256color [video]",
+    "resumen": "Comments",
+    "url": "https://media.ccc.de/v/40c3-3767-fingerprinting-the-terminally-online-lies-damned-lies-and-term-xterm-256color",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "media.ccc.de",
+    "fecha": "2026-12-30"
+  },
+  {
+    "id": "5885249196-1798672752",
+    "titulo": "Withings' reverses banning GrapheneOS after pressure",
+    "resumen": "Comments",
+    "url": "https://support.withings.com/hc/en-us/community/posts/54581480694033",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "support.withings.com",
+    "fecha": "2026-12-30"
+  },
+  {
+    "id": "8557296170-1798672752",
+    "titulo": "'I'd like to speak to a human.' In California, that will soon be a right",
+    "resumen": "Comments",
+    "url": "https://www.washingtonpost.com/nation/2026/12/30/california-is-giving-customers-right-speak-human/",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "washingtonpost.com",
+    "fecha": "2026-12-30"
+  },
+  {
+    "id": "8018330570-1798672752",
+    "titulo": "Ask HN: Which Linux distros are your favs?",
+    "resumen": "Comments",
+    "url": "https://news.ycombinator.com/item?id=51122670",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "news.ycombinator.com",
+    "fecha": "2026-12-30"
+  },
+  {
+    "id": "7101208066-1798672753",
+    "titulo": "Hacker Exploits Critical Citrix NetScaler Flaw to Obtain 94 Unauthorized Sessions in 8 Seconds",
+    "resumen": "A mass exploitation campaign has targeted thousands of Citrix NetScaler endpoints using a now-patched authentication bypass vulnerability, according to new findings from SOCRadar. The activity, whi...",
+    "url": "https://thehackernews.com/2026/12/hacker-exploits-critical-citrix.html",
+    "categoria": "Ciberseguridad",
+    "origen": "autonomo",
+    "fuente": "thehackernews.com",
+    "fecha": "2026-12-30"
+  },
+  {
+    "id": "1128679424-1798672753",
+    "titulo": "Ubiquiti Patches Critical Authentication Bypass Flaw in UniFi Routers, Gateways, and Firewalls",
+    "resumen": "UniFi has released security updates to address 10 security flaws in UniFi OS, including critical bugs that could be exploited to expose sensitive information and bypass authentication. The list of...",
+    "url": "https://thehackernews.com/2026/12/ubiquiti-patches-critical.html",
+    "categoria": "Ciberseguridad",
+    "origen": "autonomo",
+    "fuente": "thehackernews.com",
+    "fecha": "2026-12-30"
+  },
+  {
+    "id": "6094524414-1798672753",
+    "titulo": "New macOS RPG Stealer Poses as Chrome Update to Steal Passwords and Hijack Browser Sessions",
+    "resumen": "Cybersecurity researchers have disclosed a new macOS information stealer named RPG Stealer that masquerades as a Google Chrome updater and can harvest a wide range of data from compromised Macs. Ac...",
+    "url": "https://thehackernews.com/2026/12/new-macos-rpg-stealer-poses-as-chrome.html",
+    "categoria": "Ciberseguridad",
+    "origen": "autonomo",
+    "fuente": "thehackernews.com",
+    "fecha": "2026-12-30"
+  },
+  {
+    "id": "7795770068-1798672753",
+    "titulo": "Thousands of iPhones Infected With Malware That Reads C2 Addresses Hidden in Brand Logos",
+    "resumen": "An active campaign has been observed using stolen images of well-known logos to conceal the command-and-control (C2) servers of a data stealer that has infected thousands of iPhones across more tha...",
+    "url": "https://thehackernews.com/2026/12/thousands-of-iphones-infected-with.html",
+    "categoria": "Ciberseguridad",
+    "origen": "autonomo",
+    "fuente": "thehackernews.com",
+    "fecha": "2026-12-30"
+  },
+  {
+    "id": "3482011302-1798672753",
+    "titulo": "CISA Flags 4 Actively Exploited Flaws in GLPI, CAREL and Nu.Validator Behind W3C Breach",
+    "resumen": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Tuesday placed four vulnerabilities affecting Teclib GLPI, pluginsGLPI, CAREL boss supervisors, and Nu.Validator to its Known Exp...",
+    "url": "https://thehackernews.com/2026/12/cisa-flags-4-actively-exploited-flaws.html",
+    "categoria": "Ciberseguridad",
+    "origen": "autonomo",
+    "fuente": "thehackernews.com",
+    "fecha": "2026-12-30"
+  },
+  {
     "id": "5461550411-1798522945",
     "titulo": "Not One Case: How Every Single \"Rogue AI\" Incident Was Prompted to Go Rogue",
     "resumen": "Comments",
@@ -730,6 +1020,26 @@
     "fecha": "2026-12-29"
   },
   {
+    "id": "6614139941-1798672752",
+    "titulo": "Why Copenhagen is the coolest place to knit",
+    "resumen": "Comments",
+    "url": "https://www.ft.com/content/6ebd4c64-5dfc-4386-baca-1c495d3d1027",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "ft.com",
+    "fecha": "2026-12-29"
+  },
+  {
+    "id": "9905112854-1798672752",
+    "titulo": "Why you can't have more than 2,322,868 similarly‐named files in a Windows dir",
+    "resumen": "Comments",
+    "url": "https://dreamstation.systems/personal/win83names.html",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "dreamstation.systems",
+    "fecha": "2026-12-29"
+  },
+  {
     "id": "174111416-1798432030",
     "titulo": "M4 Max on Linux: up to 2.8× the battery life",
     "resumen": "Comments",
@@ -1250,6 +1560,26 @@
     "fecha": "2026-12-28"
   },
   {
+    "id": "4582713700-1798672752",
+    "titulo": "We liberated WiFi-based distance measurement on the ESP32-C3 [video]",
+    "resumen": "Comments",
+    "url": "https://media.ccc.de/v/40c3-2680-how-we-liberated-wifi-based-distance-measurement-on-proprietary-hardware-esp32-c3",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "media.ccc.de",
+    "fecha": "2026-12-28"
+  },
+  {
+    "id": "1928197947-1798672752",
+    "titulo": "Ask HN: Is requiring Full Disk Access for a coding test normal now?",
+    "resumen": "Comments",
+    "url": "https://news.ycombinator.com/item?id=51090202",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "news.ycombinator.com",
+    "fecha": "2026-12-28"
+  },
+  {
     "id": "7681807589-1798343895",
     "titulo": "Offline 2026 IRS Schedule C bank CSV categorizer (MIT Python, zero deps)",
     "resumen": "Comments",
@@ -1547,6 +1877,26 @@
     "categoria": "Programación",
     "origen": "autonomo",
     "fuente": "humanclock.com",
+    "fecha": "2026-12-27"
+  },
+  {
+    "id": "4314207862-1798672752",
+    "titulo": "ARMing Java: digging into an obscure hardware JVM",
+    "resumen": "Comments",
+    "url": "https://fractalfir.github.io/generated_html/jazelle.html",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "fractalfir.github.io",
+    "fecha": "2026-12-27"
+  },
+  {
+    "id": "2794870882-1798672752",
+    "titulo": "A rare portrait of the newsroom on the night the Titanic sank",
+    "resumen": "Comments",
+    "url": "https://www.nytimes.com/interactive/2026/12/09/world/titanic-sinking-news-coverage-1912.html",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "nytimes.com",
     "fecha": "2026-12-27"
   },
   {

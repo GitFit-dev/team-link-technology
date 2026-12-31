@@ -1,5 +1,55 @@
 [
   {
+    "id": "361314094-1798692487",
+    "titulo": "Computer, Please",
+    "resumen": "Comments",
+    "url": "https://computerplease.dev/",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "computerplease.dev",
+    "fecha": "2026-12-31"
+  },
+  {
+    "id": "9284527094-1798692487",
+    "titulo": "Anthropic replaced the spyware Umber Finch with another: Glistening Summit",
+    "resumen": "Comments",
+    "url": "https://www.reddit.com/r/Anthropic/comments/1yxbzbi/they_just_replaced_the_spyware_with_another/",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "reddit.com",
+    "fecha": "2026-12-31"
+  },
+  {
+    "id": "3518740259-1798692488",
+    "titulo": "NSA, CISA Urge Immediate Action on 3 Cryptographic Systems After AI Discoveries",
+    "resumen": "The U.S. National Institute of Standards and Technology has deprecated P-256 and Ed25519, two widely used signature and key-exchange algorithms, and will disallow their use for new digital signatur...",
+    "url": "https://thehackernews.com/2026/12/nsa-cisa-urge-immediate-action-on-3.html",
+    "categoria": "IA",
+    "origen": "autonomo",
+    "fuente": "thehackernews.com",
+    "fecha": "2026-12-31"
+  },
+  {
+    "id": "4765307034-1798692488",
+    "titulo": "Zoho Confirms Hackers Stole Customer Data After Compromising Two Employee Accounts",
+    "resumen": "Attackers took over the work accounts of two Zoho employees through social engineering and used one of the accounts to \"copy information from the system where we keep our customer records,\" the bus...",
+    "url": "https://thehackernews.com/2026/12/zoho-confirms-hackers-stole-customer.html",
+    "categoria": "Ciberseguridad",
+    "origen": "autonomo",
+    "fuente": "thehackernews.com",
+    "fecha": "2026-12-31"
+  },
+  {
+    "id": "45432690-1798692488",
+    "titulo": "AI-Assisted Hackers Abused HaloPSA Ticket API Weeks Before Halo2Shell Disclosure",
+    "resumen": "An artificial intelligence (AI)-assisted operation has abused the anonymous ticket-creation functionality on HaloPSA 24 days before details of Halo2Shell became public. The activity involved Numa,...",
+    "url": "https://thehackernews.com/2026/12/ai-assisted-hackers-abused-halopsa.html",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "thehackernews.com",
+    "fecha": "2026-12-31"
+  },
+  {
     "id": "9466003632-1798605756",
     "titulo": "I Can't Afford to Quit Facebook",
     "resumen": "Comments",
@@ -337,6 +387,76 @@
     "categoria": "Ciberseguridad",
     "origen": "autonomo",
     "fuente": "thehackernews.com",
+    "fecha": "2026-12-30"
+  },
+  {
+    "id": "3481413534-1798692487",
+    "titulo": "Vegetables are now half as nutritious than 60 years ago",
+    "resumen": "Comments",
+    "url": "https://www.independent.co.uk/news/uk/home-news/vegetables-nutrition-carrots-soil-quality-decline-b3110058.html",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "independent.co.uk",
+    "fecha": "2026-12-30"
+  },
+  {
+    "id": "2860999644-1798692487",
+    "titulo": "Why I love Julia",
+    "resumen": "Comments",
+    "url": "https://blog.ofdisorder.de/blogs/006.html",
+    "categoria": "IA",
+    "origen": "autonomo",
+    "fuente": "blog.ofdisorder.de",
+    "fecha": "2026-12-30"
+  },
+  {
+    "id": "7966737111-1798692487",
+    "titulo": "Card skimmer hiding inside an icon as an invisible 1px image",
+    "resumen": "Comments",
+    "url": "https://twitter.com/Scott_Helme/status/2138230239595503641",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "twitter.com",
+    "fecha": "2026-12-30"
+  },
+  {
+    "id": "3157163361-1798692487",
+    "titulo": "Oooops they did it again [video]",
+    "resumen": "Comments",
+    "url": "https://streaming.media.ccc.de/40c3/relive/d9a83535-ae20-5d7c-bef6-634fcabc78d6",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "streaming.media.ccc.de",
+    "fecha": "2026-12-30"
+  },
+  {
+    "id": "6537364217-1798692487",
+    "titulo": "Who gets the moon's radio spectrum?",
+    "resumen": "Comments",
+    "url": "https://spectrum.ieee.org/moon-radio-spectrum",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "spectrum.ieee.org",
+    "fecha": "2026-12-30"
+  },
+  {
+    "id": "2948942347-1798692487",
+    "titulo": "IBM ends U.S. visa sponsorship for most positions in its consulting division",
+    "resumen": "Comments",
+    "url": "https://www.lawcommentary.com/articles/ibm-visa-green-card-sponsorship-december-31-deadline",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "lawcommentary.com",
+    "fecha": "2026-12-30"
+  },
+  {
+    "id": "9528848988-1798692487",
+    "titulo": "SpaceX used Anthropic AI to train Grok",
+    "resumen": "Comments",
+    "url": "https://www.nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html",
+    "categoria": "IA",
+    "origen": "autonomo",
+    "fuente": "nytimes.com",
     "fecha": "2026-12-30"
   },
   {
@@ -1040,6 +1160,36 @@
     "fecha": "2026-12-29"
   },
   {
+    "id": "1536198659-1798692487",
+    "titulo": "A lightweight and fast UDP to TCP obfuscator in Rust",
+    "resumen": "Comments",
+    "url": "https://github.com/dndx/phantun",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "github.com",
+    "fecha": "2026-12-29"
+  },
+  {
+    "id": "6278078656-1798692487",
+    "titulo": "Omnifixo: A Different Design Approach to \"Helping Hands\" for Soldering",
+    "resumen": "Comments",
+    "url": "https://www.core77.com/posts/146083/Omnifixo-A-Different-Design-Approach-to-Helping-Hands-for-Soldering",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "core77.com",
+    "fecha": "2026-12-29"
+  },
+  {
+    "id": "7683361608-1798692487",
+    "titulo": "Marjorie Rice’s Secret Pentagons (2017)",
+    "resumen": "Comments",
+    "url": "https://www.quantamagazine.org/marjorie-rices-secret-pentagons-20170711/",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "quantamagazine.org",
+    "fecha": "2026-12-29"
+  },
+  {
     "id": "174111416-1798432030",
     "titulo": "M4 Max on Linux: up to 2.8× the battery life",
     "resumen": "Comments",
@@ -1577,6 +1727,26 @@
     "categoria": "Programación",
     "origen": "autonomo",
     "fuente": "news.ycombinator.com",
+    "fecha": "2026-12-28"
+  },
+  {
+    "id": "6714013941-1798692487",
+    "titulo": "What's Under VLC's Santa Hat?",
+    "resumen": "Comments",
+    "url": "https://priyavr.at/blog/vlc-santa-hat/",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "priyavr.at",
+    "fecha": "2026-12-28"
+  },
+  {
+    "id": "7814760539-1798692487",
+    "titulo": "The stubborn genius of Theodore Major",
+    "resumen": "Comments",
+    "url": "https://www.theguardian.com/artanddesign/2026/dec/27/theodore-major-revival-wigan-forgotten-english-master",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "theguardian.com",
     "fecha": "2026-12-28"
   },
   {

@@ -50,6 +50,266 @@
     "fecha": "2026-12-31"
   },
   {
+    "id": "3801179403-1798745189",
+    "titulo": "Every new Democrat in the House has campaign money from people at Anthropic",
+    "resumen": "Comments",
+    "url": "https://github.com/kevinnbass/anthropic-political-money-and-network/tree/main/figures/every_new_house_democrat_and_anthropic",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "github.com",
+    "fecha": "2026-12-31"
+  },
+  {
+    "id": "6056598008-1798745189",
+    "titulo": "Claude Sift Beacon Evidence",
+    "resumen": "Comments",
+    "url": "https://github.com/DavidBellamy/claude-sift-beacon-evidence",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "github.com",
+    "fecha": "2026-12-31"
+  },
+  {
+    "id": "9768417367-1798745189",
+    "titulo": "ChatGPT Desktop uploads local code with training and analytics off",
+    "resumen": "Comments",
+    "url": "https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "mooth.ai",
+    "fecha": "2026-12-31"
+  },
+  {
+    "id": "8248271080-1798745189",
+    "titulo": "Most frontier labs are tracking you, and you cannot stop them",
+    "resumen": "Comments",
+    "url": "https://awfulaitools.com/blog",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "awfulaitools.com",
+    "fecha": "2026-12-31"
+  },
+  {
+    "id": "7823337370-1798745189",
+    "titulo": "Nimony 6.0.0 – The final evolution of Nim",
+    "resumen": "Comments",
+    "url": "https://nimony.org/version_6_0_0.html",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "nimony.org",
+    "fecha": "2026-12-31"
+  },
+  {
+    "id": "3290683515-1798745189",
+    "titulo": "Niri 26.12 Released",
+    "resumen": "Comments",
+    "url": "https://lwn.net/Articles/1117144/",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "lwn.net",
+    "fecha": "2026-12-31"
+  },
+  {
+    "id": "3348287003-1798745189",
+    "titulo": "\"Good Enough\" Local Inference on Mac",
+    "resumen": "Comments",
+    "url": "https://wwws.nightwatchcybersecurity.com/2026/12/31/good-enough-local-inference-on-mac/",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "wwws.nightwatchcybersecurity.com",
+    "fecha": "2026-12-31"
+  },
+  {
+    "id": "5257783383-1798745189",
+    "titulo": "Performance Prompts",
+    "resumen": "Comments",
+    "url": "https://www.brendangregg.com/blog//2026-12-29/performance-prompts.html",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "brendangregg.com",
+    "fecha": "2026-12-31"
+  },
+  {
+    "id": "8349520613-1798745189",
+    "titulo": "Tell HN: Happy New Year",
+    "resumen": "Comments",
+    "url": "https://news.ycombinator.com/item?id=51130763",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "news.ycombinator.com",
+    "fecha": "2026-12-31"
+  },
+  {
+    "id": "274232803-1798745189",
+    "titulo": "US enacts first law banning prediction market contracts tied to war, terrorism",
+    "resumen": "Comments",
+    "url": "https://finance.yahoo.com/markets/article/us-enacts-first-law-regulating-prediction-market-bets-banning-contracts-tied-to-war-terrorism-203922227.html",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "finance.yahoo.com",
+    "fecha": "2026-12-31"
+  },
+  {
+    "id": "707223187-1798745189",
+    "titulo": "Claude sent plaintext chat titles to third-party tracker via cloaked subdomain",
+    "resumen": "Comments",
+    "url": "https://www.tomshardware.com/tech-industry/cyber-security/claude-desktop-sent-plaintext-chat-titles-to-third-party-tracker-sift-through-a-cloaked-subdomain-telemetry-included-hardware-details-timestamps-and-chat-urls-with-zero-exemptions-for-enterprise-customers",
+    "categoria": "IA",
+    "origen": "autonomo",
+    "fuente": "tomshardware.com",
+    "fecha": "2026-12-31"
+  },
+  {
+    "id": "2652151698-1798745189",
+    "titulo": "Chromium, The open-source web browser Google Chrome is built from, is in F-Droid",
+    "resumen": "Comments",
+    "url": "https://f-droid.org/packages/org.chromium.chrome.fdroid/",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "f-droid.org",
+    "fecha": "2026-12-31"
+  },
+  {
+    "id": "4492615940-1798745189",
+    "titulo": "9,502 programming languages in one self-reproducing loop",
+    "resumen": "Comments",
+    "url": "https://ghuntley.com/quine/",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "ghuntley.com",
+    "fecha": "2026-12-31"
+  },
+  {
+    "id": "1676710376-1798745189",
+    "titulo": "Packages.ubuntu.com certificate expired on 12/30/2026",
+    "resumen": "Comments",
+    "url": "https://packages.ubuntu.com/",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "packages.ubuntu.com",
+    "fecha": "2026-12-31"
+  },
+  {
+    "id": "9377442252-1798745189",
+    "titulo": "Maybe We're All a Bit Liable?",
+    "resumen": "Comments",
+    "url": "https://leejo.github.io/2026/12/31/liability/",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "leejo.github.io",
+    "fecha": "2026-12-31"
+  },
+  {
+    "id": "9541134735-1798745189",
+    "titulo": "Goodbye EC-256",
+    "resumen": "Comments",
+    "url": "https://www.feistyduck.com/newsletter/issue_144_goodbye_ec-256",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "feistyduck.com",
+    "fecha": "2026-12-31"
+  },
+  {
+    "id": "370572823-1798745189",
+    "titulo": "Show HN: Picgrep – ripgrep for images: cat{2} on sofa -dog, OCR, CLIP",
+    "resumen": "Comments",
+    "url": "https://github.com/sunmodza/picgrep",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "github.com",
+    "fecha": "2026-12-31"
+  },
+  {
+    "id": "5479279149-1798745189",
+    "titulo": "ARTEX attacks and how to stop them",
+    "resumen": "Comments",
+    "url": "https://stopartex.com/ttps",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "stopartex.com",
+    "fecha": "2026-12-31"
+  },
+  {
+    "id": "2578319827-1798745189",
+    "titulo": "Unrequested \"safety\" changes by Claude",
+    "resumen": "Comments",
+    "url": "https://claude-safety-audit.hambonethewise.workers.dev",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "claude-safety-audit.hambonethewise.workers.dev",
+    "fecha": "2026-12-31"
+  },
+  {
+    "id": "1538214362-1798745189",
+    "titulo": "Home Assistant, beyond the light switch",
+    "resumen": "Comments",
+    "url": "https://dr-knz.net/ha/",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "dr-knz.net",
+    "fecha": "2026-12-31"
+  },
+  {
+    "id": "8278525501-1798745189",
+    "titulo": "OpenAI Lost More Money in 3 Months Than Anthropic Has in Its History",
+    "resumen": "Comments",
+    "url": "https://247wallst.com/investing/2026/12/30/openai-lost-more-money-in-3-months-than-anthropic-has-in-its-entire-history-and-it-still-wants-to-go-public/",
+    "categoria": "IA",
+    "origen": "autonomo",
+    "fuente": "247wallst.com",
+    "fecha": "2026-12-31"
+  },
+  {
+    "id": "2671193215-1798745190",
+    "titulo": "ZeroTier Discloses Breach Linked to Suspected Zero-Day, Urges Users to Recreate Networks",
+    "resumen": "ZeroTier has disclosed details of a breach that involved unauthorized access to its systems by leveraging a suspected zero-day vulnerability in its Legacy Central platform. According to the virtual...",
+    "url": "https://thehackernews.com/2026/12/zerotier-discloses-breach-linked-to.html",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "thehackernews.com",
+    "fecha": "2026-12-31"
+  },
+  {
+    "id": "3416279427-1798745190",
+    "titulo": "GitHub Rushes to Fix Flaw That Could Compromise CI/CD Workflows, Temporarily Disrupting Actions",
+    "resumen": "GitHub on Wednesday disclosed that it took immediate action to address a potential security issue that could have allowed a threat actor to compromise some Actions workflows. \"Last night we became...",
+    "url": "https://thehackernews.com/2026/12/github-rushes-to-fix-flaw-that-could.html",
+    "categoria": "Ciberseguridad",
+    "origen": "autonomo",
+    "fuente": "thehackernews.com",
+    "fecha": "2026-12-31"
+  },
+  {
+    "id": "8227291237-1798745190",
+    "titulo": "Anthropic Also Faced Cyberattack Similar to One That Led to Google’s Gemini 4 Code Theft",
+    "resumen": "Artificial intelligence (AI) company Anthropic was unsuccessfully targeted by a cyber attack similar to a recent incident disclosed by Google this week. The AI behemoth detected and successfully bl...",
+    "url": "https://thehackernews.com/2026/12/anthropic-also-faced-cyberattack.html",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "thehackernews.com",
+    "fecha": "2026-12-31"
+  },
+  {
+    "id": "5737109197-1798745190",
+    "titulo": "CISA Flags 8 Actively Exploited Flaws in Trellix HX, VMware vCenter, and PaperCut",
+    "resumen": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Wednesday added eight security flaws impacting Trellix HX Console, Broadcom VMware vCenter, and PaperCut NG and MF to its Known E...",
+    "url": "https://thehackernews.com/2026/12/cisa-flags-8-actively-exploited-flaws.html",
+    "categoria": "Ciberseguridad",
+    "origen": "autonomo",
+    "fuente": "thehackernews.com",
+    "fecha": "2026-12-31"
+  },
+  {
+    "id": "1351496884-1798745190",
+    "titulo": "Google Rolls Out Post-Quantum TLS Protection for Supported Android 12 and Newer Devices",
+    "resumen": "Google has announced that it's upgrading Android's network stack to be quantum-resistant to combat the threat posed by the advent of a future quantum computer. To that end, the tech giant said it's...",
+    "url": "https://thehackernews.com/2026/12/google-rolls-out-post-quantum-tls.html",
+    "categoria": "Ciberseguridad",
+    "origen": "autonomo",
+    "fuente": "thehackernews.com",
+    "fecha": "2026-12-31"
+  },
+  {
     "id": "9466003632-1798605756",
     "titulo": "I Can't Afford to Quit Facebook",
     "resumen": "Comments",
@@ -457,6 +717,26 @@
     "categoria": "IA",
     "origen": "autonomo",
     "fuente": "nytimes.com",
+    "fecha": "2026-12-30"
+  },
+  {
+    "id": "1804513300-1798745189",
+    "titulo": "Show HN: Raxis – I rebuilt PyTorch's core to understand how it works",
+    "resumen": "Comments",
+    "url": "https://github.com/pgmesa/raxis",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "github.com",
+    "fecha": "2026-12-30"
+  },
+  {
+    "id": "3824965740-1798745189",
+    "titulo": "JD.com to train 100k engineers to run robots remotely",
+    "resumen": "Comments",
+    "url": "https://heavytechasia.com/jd-com-to-train-100-000-engineers-to-run-robots-remotely/",
+    "categoria": "Trabajo",
+    "origen": "autonomo",
+    "fuente": "heavytechasia.com",
     "fecha": "2026-12-30"
   },
   {
@@ -1190,6 +1470,46 @@
     "fecha": "2026-12-29"
   },
   {
+    "id": "4186943961-1798745189",
+    "titulo": "Researcher Used an iPhone Camera and AI to Reconstruct Sound from a Vinyl Record",
+    "resumen": "Comments",
+    "url": "https://petapixel.com/2026/12/28/researcher-used-an-iphone-camera-and-ai-to-reconstruct-sound-from-a-vinyl-record/",
+    "categoria": "IA",
+    "origen": "autonomo",
+    "fuente": "petapixel.com",
+    "fecha": "2026-12-29"
+  },
+  {
+    "id": "1633301610-1798745189",
+    "titulo": "Foldnano: Extensible open web platform for DNA nanostructure design",
+    "resumen": "Comments",
+    "url": "https://www.biorxiv.org/content/10.64898/2026.12.18.775071v2",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "biorxiv.org",
+    "fecha": "2026-12-29"
+  },
+  {
+    "id": "1869020839-1798745189",
+    "titulo": "Nice Plaintext Formats",
+    "resumen": "Comments",
+    "url": "https://aartaka.me/plaintext-formats.html",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "aartaka.me",
+    "fecha": "2026-12-29"
+  },
+  {
+    "id": "7565518668-1798745189",
+    "titulo": "Show HN: A word folding puzzle featuring a daily fox cartoon",
+    "resumen": "Comments",
+    "url": "https://foxmot.com/",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "foxmot.com",
+    "fecha": "2026-12-29"
+  },
+  {
     "id": "174111416-1798432030",
     "titulo": "M4 Max on Linux: up to 2.8× the battery life",
     "resumen": "Comments",
@@ -1747,6 +2067,16 @@
     "categoria": "Programación",
     "origen": "autonomo",
     "fuente": "theguardian.com",
+    "fecha": "2026-12-28"
+  },
+  {
+    "id": "4116664960-1798745189",
+    "titulo": "End-to-End Encryption Is Not the End of the Story: Signal, WhatsApp [video]",
+    "resumen": "Comments",
+    "url": "https://media.ccc.de/v/40c3-2718-end-to-end-encryption-is-not-the-end-of-the-story-security-and-privacy-issues-in-signal-whatsapp-co",
+    "categoria": "Ciberseguridad",
+    "origen": "autonomo",
+    "fuente": "media.ccc.de",
     "fecha": "2026-12-28"
   },
   {

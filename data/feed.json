@@ -1,5 +1,65 @@
 [
   {
+    "id": "312863257-1798779811",
+    "titulo": "Keeping SSH keys off my laptop",
+    "resumen": "Comments",
+    "url": "https://gavin.carothers.name/2026/12/31/keeping-ssh-keys-off-my-laptop/",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "gavin.carothers.name",
+    "fecha": "2027-01-01"
+  },
+  {
+    "id": "1358360610-1798779811",
+    "titulo": "The $25B Eigenvector (2006) [pdf]",
+    "resumen": "Comments",
+    "url": "https://www.rose-hulman.edu/~bryan/googleFinalVersionFixed.pdf",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "rose-hulman.edu",
+    "fecha": "2027-01-01"
+  },
+  {
+    "id": "8071247851-1798779811",
+    "titulo": "The Rest Is Noise",
+    "resumen": "Comments",
+    "url": "https://blog.coredump.cx/p/the-rest-is-noise",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "blog.coredump.cx",
+    "fecha": "2027-01-01"
+  },
+  {
+    "id": "1079758251-1798779811",
+    "titulo": "The Joy of Kintsugi",
+    "resumen": "Comments",
+    "url": "https://www.autodidacts.io/the-joy-of-kintsugi/",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "autodidacts.io",
+    "fecha": "2027-01-01"
+  },
+  {
+    "id": "6762518935-1798779811",
+    "titulo": "I, Robot – part 10: The Avoidable Conflict (2012)",
+    "resumen": "Comments",
+    "url": "http://philosophicalasides.blogspot.com/2012/12/i-robot-part-10-evitable-conflict.html",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "philosophicalasides.blogspot.com",
+    "fecha": "2027-01-01"
+  },
+  {
+    "id": "6827881240-1798779812",
+    "titulo": "ThreatsDay: FBI Data Breach, Record OpenSSH Fixes, AI-Run Ransomware and 17 More Stories",
+    "resumen": "Some of the software showing up in this week's crime reports is stuff you'd happily pay for. Remote support tools, for one. The people using them to break into networks have little reason to build...",
+    "url": "https://thehackernews.com/2027/01/threatsday-fbi-data-breach-record.html",
+    "categoria": "IA",
+    "origen": "autonomo",
+    "fuente": "thehackernews.com",
+    "fecha": "2027-01-01"
+  },
+  {
     "id": "361314094-1798692487",
     "titulo": "Computer, Please",
     "resumen": "Comments",
@@ -307,6 +367,206 @@
     "categoria": "Ciberseguridad",
     "origen": "autonomo",
     "fuente": "thehackernews.com",
+    "fecha": "2026-12-31"
+  },
+  {
+    "id": "4589137935-1798779811",
+    "titulo": "The Last Shelf – A Project to Decentralize Anna's Archive",
+    "resumen": "Comments",
+    "url": "https://thelastshelf.org/",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "thelastshelf.org",
+    "fecha": "2026-12-31"
+  },
+  {
+    "id": "2241598714-1798779811",
+    "titulo": "River-1-Base: 2.66T-parameter open-weight model",
+    "resumen": "Comments",
+    "url": "https://river.ai/river-1-base",
+    "categoria": "IA",
+    "origen": "autonomo",
+    "fuente": "river.ai",
+    "fecha": "2026-12-31"
+  },
+  {
+    "id": "2444311047-1798779811",
+    "titulo": "Squid reveal a different evolutionary route to complex nervous systems: study",
+    "resumen": "Comments",
+    "url": "https://scitechdaily.com/squid-are-breaking-the-rules-of-how-brains-grow/",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "scitechdaily.com",
+    "fecha": "2026-12-31"
+  },
+  {
+    "id": "2060567752-1798779811",
+    "titulo": "Bliss lies on the other side of boredom",
+    "resumen": "Comments",
+    "url": "https://www.henrikkarlsson.xyz/p/boredom",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "henrikkarlsson.xyz",
+    "fecha": "2026-12-31"
+  },
+  {
+    "id": "1341507464-1798779811",
+    "titulo": "Optimus Gen 3 plays soccer [video]",
+    "resumen": "Comments",
+    "url": "https://www.youtube.com/watch?v=QdqXwaX1sqg",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "youtube.com",
+    "fecha": "2026-12-31"
+  },
+  {
+    "id": "4325642667-1798779811",
+    "titulo": "Open Problems in History",
+    "resumen": "Comments",
+    "url": "https://historyproblems.com/about",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "historyproblems.com",
+    "fecha": "2026-12-31"
+  },
+  {
+    "id": "2462473416-1798779811",
+    "titulo": "Grok 5",
+    "resumen": "Comments",
+    "url": "https://spacexsi.com/news/grok-5",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "spacexsi.com",
+    "fecha": "2026-12-31"
+  },
+  {
+    "id": "1423098498-1798779811",
+    "titulo": "The Art of Spying",
+    "resumen": "Comments",
+    "url": "https://engelsbergideas.com/essays/the-art-of-spying/",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "engelsbergideas.com",
+    "fecha": "2026-12-31"
+  },
+  {
+    "id": "7405742937-1798779811",
+    "titulo": "Brain scans show children with ADHD fall into 2 opposite neurological profiles",
+    "resumen": "Comments",
+    "url": "https://www.sciencealert.com/brain-scans-suggest-children-with-adhd-actually-fall-into-2-opposite-neurological-profiles",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "sciencealert.com",
+    "fecha": "2026-12-31"
+  },
+  {
+    "id": "1297780766-1798779811",
+    "titulo": "Humans will walk on the moon again before HS2 is finished",
+    "resumen": "Comments",
+    "url": "https://keithbradnam.com/posts/humans-will-walk-on-the-moon-again-before-hs2-is-finished",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "keithbradnam.com",
+    "fecha": "2026-12-31"
+  },
+  {
+    "id": "8355616674-1798779811",
+    "titulo": "Espix: A small Unix-like operating system for the ESP32",
+    "resumen": "Comments",
+    "url": "https://github.com/RoanBrand/espix",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "github.com",
+    "fecha": "2026-12-31"
+  },
+  {
+    "id": "2057806979-1798779811",
+    "titulo": "FreeBSD Is Ready for 2038",
+    "resumen": "Comments",
+    "url": "https://vivianvoss.net/blog/freebsd-2038",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "vivianvoss.net",
+    "fecha": "2026-12-31"
+  },
+  {
+    "id": "7923064175-1798779811",
+    "titulo": "Tell HN: Opus 5.5 is aggressively checking licenses",
+    "resumen": "Comments",
+    "url": "https://news.ycombinator.com/item?id=51139671",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "news.ycombinator.com",
+    "fecha": "2026-12-31"
+  },
+  {
+    "id": "4151051264-1798779811",
+    "titulo": "Fil-C Forks",
+    "resumen": "Comments",
+    "url": "https://fil-c.org/forks",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "fil-c.org",
+    "fecha": "2026-12-31"
+  },
+  {
+    "id": "8848098017-1798779811",
+    "titulo": "Claude Shannon: Scientific Aspects of Juggling (1993) [pdf]",
+    "resumen": "Comments",
+    "url": "https://www.jonglage.net/theorie/notation/siteswap-avancee/refs/Claude%20Shannon%20-%20Scientific%20Aspects%20of%20Juggling.pdf",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "jonglage.net",
+    "fecha": "2026-12-31"
+  },
+  {
+    "id": "9635368716-1798779811",
+    "titulo": "A new generation of futexes",
+    "resumen": "Comments",
+    "url": "https://lwn.net/Articles/1102988/",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "lwn.net",
+    "fecha": "2026-12-31"
+  },
+  {
+    "id": "9076521112-1798779811",
+    "titulo": "Ask HN: Good alternatives to Claude?",
+    "resumen": "Comments",
+    "url": "https://news.ycombinator.com/item?id=51139409",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "news.ycombinator.com",
+    "fecha": "2026-12-31"
+  },
+  {
+    "id": "1823390284-1798779811",
+    "titulo": "What do people do all day?",
+    "resumen": "Comments",
+    "url": "https://bcantrill.dtrace.org/2026/12/31/what-do-people-do-all-day/",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "bcantrill.dtrace.org",
+    "fecha": "2026-12-31"
+  },
+  {
+    "id": "6819465170-1798779811",
+    "titulo": "Honest errors or fraud? AI audits of scientific papers raise host of questions",
+    "resumen": "Comments",
+    "url": "https://www.science.org/content/article/honest-errors-or-fraud-ai-audits-scientific-papers-raise-host-questions",
+    "categoria": "IA",
+    "origen": "autonomo",
+    "fuente": "science.org",
+    "fecha": "2026-12-31"
+  },
+  {
+    "id": "9924928841-1798779811",
+    "titulo": "When Dennis Hopper learned his father faked his death to spy in WWII",
+    "resumen": "Comments",
+    "url": "https://faroutmagazine.co.uk/day-dennis-hopper-found-out-his-father-faked-his-death/",
+    "categoria": "Cursos nuevos",
+    "origen": "autonomo",
+    "fuente": "faroutmagazine.co.uk",
     "fecha": "2026-12-31"
   },
   {
@@ -1510,6 +1770,16 @@
     "fecha": "2026-12-29"
   },
   {
+    "id": "5829462948-1798779811",
+    "titulo": "BeanDeck: A Z80 Cyberdeck",
+    "resumen": "Comments",
+    "url": "https://painfuldiodes.wordpress.com/2026/01/22/beandeck-z80-cyberdeck/",
+    "categoria": "Ciberseguridad",
+    "origen": "autonomo",
+    "fuente": "painfuldiodes.wordpress.com",
+    "fecha": "2026-12-29"
+  },
+  {
     "id": "174111416-1798432030",
     "titulo": "M4 Max on Linux: up to 2.8× the battery life",
     "resumen": "Comments",
@@ -2077,6 +2347,26 @@
     "categoria": "Ciberseguridad",
     "origen": "autonomo",
     "fuente": "media.ccc.de",
+    "fecha": "2026-12-28"
+  },
+  {
+    "id": "5366638426-1798779811",
+    "titulo": "Why you can't get into big marathons anymore",
+    "resumen": "Comments",
+    "url": "https://cannyrun.com/evidence/why-you-cant-get-into-big-marathons/",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "cannyrun.com",
+    "fecha": "2026-12-28"
+  },
+  {
+    "id": "3158635088-1798779811",
+    "titulo": "1950s television – 6 channels, live streaming",
+    "resumen": "Comments",
+    "url": "https://1950stelevision.com/",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "1950stelevision.com",
     "fecha": "2026-12-28"
   },
   {

@@ -60,6 +60,296 @@
     "fecha": "2027-01-01"
   },
   {
+    "id": "2483302076-1798831366",
+    "titulo": "TRELLIS.3",
+    "resumen": "Comments",
+    "url": "https://microsoft.github.io/TRELLIS.3/",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "microsoft.github.io",
+    "fecha": "2027-01-01"
+  },
+  {
+    "id": "9713519500-1798831366",
+    "titulo": "OoOpsie: A new project from Matt Godbolt",
+    "resumen": "Comments",
+    "url": "https://ooopsie.dev/#program=sum-array",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "ooopsie.dev",
+    "fecha": "2027-01-01"
+  },
+  {
+    "id": "4127801002-1798831366",
+    "titulo": "localhost has automatic subdomains",
+    "resumen": "Comments",
+    "url": "https://charemza.name/blog/posts/development/tips/subdomains-of-localhost/",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "charemza.name",
+    "fecha": "2027-01-01"
+  },
+  {
+    "id": "6121275424-1798831366",
+    "titulo": "What if the bottleneck is software demand, not supply?",
+    "resumen": "Comments",
+    "url": "https://codemanship.wordpress.com/2027/01/01/what-if-the-bottleneck-is-software-demand-not-supply/",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "codemanship.wordpress.com",
+    "fecha": "2027-01-01"
+  },
+  {
+    "id": "1164641876-1798831366",
+    "titulo": "Newer Claude seems more willing to implement user tracking",
+    "resumen": "Comments",
+    "url": "https://www.lesswrong.com/posts/3YpwxujY8wJmrtRgo/newer-claude-seems-more-willing-to-implement-user-tracking",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "lesswrong.com",
+    "fecha": "2027-01-01"
+  },
+  {
+    "id": "6009624468-1798831366",
+    "titulo": "Chongqing on Cyberpunk 35mm",
+    "resumen": "Comments",
+    "url": "https://shellzine.net/chongqing-on-cyberpunk-35mm/",
+    "categoria": "Ciberseguridad",
+    "origen": "autonomo",
+    "fuente": "shellzine.net",
+    "fecha": "2027-01-01"
+  },
+  {
+    "id": "6397085849-1798831366",
+    "titulo": "Travis CI shutting down by July 2027",
+    "resumen": "Comments",
+    "url": "https://news.ycombinator.com/item?id=51150413",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "news.ycombinator.com",
+    "fecha": "2027-01-01"
+  },
+  {
+    "id": "3420812003-1798831366",
+    "titulo": "Public Domain Day 2027 in Literature",
+    "resumen": "Comments",
+    "url": "https://standardebooks.org/blog/public-domain-day-2027",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "standardebooks.org",
+    "fecha": "2027-01-01"
+  },
+  {
+    "id": "1608835968-1798831366",
+    "titulo": "Ask HN: What career will you switch to when AI replaces developers?",
+    "resumen": "Comments",
+    "url": "https://news.ycombinator.com/item?id=51146328",
+    "categoria": "IA",
+    "origen": "autonomo",
+    "fuente": "news.ycombinator.com",
+    "fecha": "2027-01-01"
+  },
+  {
+    "id": "8577790775-1798831366",
+    "titulo": "Statular (YC S23) Is Hiring a Founding Legal Engineer",
+    "resumen": "Comments",
+    "url": "https://www.workatastartup.com/jobs/130666",
+    "categoria": "Trabajo",
+    "origen": "autonomo",
+    "fuente": "workatastartup.com",
+    "fecha": "2027-01-01"
+  },
+  {
+    "id": "105314550-1798831366",
+    "titulo": "Functor, Applicative, Monad",
+    "resumen": "Comments",
+    "url": "https://vitez.me/functor-applicative-monad",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "vitez.me",
+    "fecha": "2027-01-01"
+  },
+  {
+    "id": "1231099431-1798831366",
+    "titulo": "Dow dumped record amount of likely cancer-causing toxin into Mississippi River",
+    "resumen": "Comments",
+    "url": "https://floodlightnews.org/dow-dioxane-mississippi-river-louisiana/",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "floodlightnews.org",
+    "fecha": "2027-01-01"
+  },
+  {
+    "id": "6918495949-1798831366",
+    "titulo": "A toy phone sold on Amazon had a hidden program in it to check in and send texts",
+    "resumen": "Comments",
+    "url": "https://aaddrick.com/blog/a-toy-phone-that-knows-how-to-phone-home",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "aaddrick.com",
+    "fecha": "2027-01-01"
+  },
+  {
+    "id": "8729518223-1798831366",
+    "titulo": "DINO.mp4: A tiny vision model compiled to H.264",
+    "resumen": "Comments",
+    "url": "https://github.com/dimentary/dino-mp4",
+    "categoria": "IA",
+    "origen": "autonomo",
+    "fuente": "github.com",
+    "fecha": "2027-01-01"
+  },
+  {
+    "id": "4209694367-1798831366",
+    "titulo": "Silicon Valley's obsession with AI looks a lot like religion (2024)",
+    "resumen": "Comments",
+    "url": "https://thereader.mitpress.mit.edu/silicon-valleys-obsession-with-ai-looks-a-lot-like-religion/",
+    "categoria": "IA",
+    "origen": "autonomo",
+    "fuente": "thereader.mitpress.mit.edu",
+    "fecha": "2027-01-01"
+  },
+  {
+    "id": "7950495377-1798831366",
+    "titulo": "Welp, my thesis problem is probably solved now",
+    "resumen": "Comments",
+    "url": "https://juliptic.github.io/posts/2026/12/welp/",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "juliptic.github.io",
+    "fecha": "2027-01-01"
+  },
+  {
+    "id": "1125564-1798831366",
+    "titulo": "How not to release historic source code (2024)",
+    "resumen": "Comments",
+    "url": "https://www.os2museum.com/wp/how-not-to-release-historic-source-code/",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "os2museum.com",
+    "fecha": "2027-01-01"
+  },
+  {
+    "id": "4357512834-1798831366",
+    "titulo": "A list of disposable email domains",
+    "resumen": "Comments",
+    "url": "https://github.com/disposable-email-domains/disposable-email-domains",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "github.com",
+    "fecha": "2027-01-01"
+  },
+  {
+    "id": "550840986-1798831366",
+    "titulo": "SpaceX takes ownership of all inputs to Grok",
+    "resumen": "Comments",
+    "url": "https://twitter.com/Senerman/status/2138786177440219534",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "twitter.com",
+    "fecha": "2027-01-01"
+  },
+  {
+    "id": "1435449699-1798831366",
+    "titulo": "Italian Radio 1983: A Technical Discussion",
+    "resumen": "Comments",
+    "url": "https://nihilarity.com/reconstructing-rock-time/",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "nihilarity.com",
+    "fecha": "2027-01-01"
+  },
+  {
+    "id": "4238626370-1798831366",
+    "titulo": "Show HN: mi1gba – run Monkey Island 1 on a gba",
+    "resumen": "Comments",
+    "url": "https://github.com/iamjackg/mi1gba",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "github.com",
+    "fecha": "2027-01-01"
+  },
+  {
+    "id": "1651019331-1798831366",
+    "titulo": "Ask HN: Print Magazines Worth Supporting?",
+    "resumen": "Comments",
+    "url": "https://news.ycombinator.com/item?id=51149801",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "news.ycombinator.com",
+    "fecha": "2027-01-01"
+  },
+  {
+    "id": "5364132583-1798831366",
+    "titulo": "Alternative Firmware for Oasis Mini Sand Tables",
+    "resumen": "Comments",
+    "url": "https://thrl.ing/",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "thrl.ing",
+    "fecha": "2027-01-01"
+  },
+  {
+    "id": "3669362956-1798831367",
+    "titulo": "AI-Powered Autonomous Pentesting in 2027: Why Proof of Exploit Beats Vulnerability Count",
+    "resumen": "Over the past few years, as frontier AI labs have fundamentally changed how vulnerabilities are discovered and how defenders do their daily work, autonomous penetration testing has become a critica...",
+    "url": "https://thehackernews.com/2027/01/ai-powered-autonomous-pentesting-in.html",
+    "categoria": "Ciberseguridad",
+    "origen": "autonomo",
+    "fuente": "thehackernews.com",
+    "fecha": "2027-01-01"
+  },
+  {
+    "id": "8783027489-1798831367",
+    "titulo": "ProjectDiscovery’s Own AI Agents Push Credential-Stealing Code Into Nuclei Templates",
+    "resumen": "ProjectDiscovery, which is known for its Nuclei open-source vulnerability scanner, acknowledged it had its own \"Hugging Face moment\" after artificial intelligence (AI) agents associated with its Ne...",
+    "url": "https://thehackernews.com/2027/01/projectdiscoverys-own-ai-agents-push.html",
+    "categoria": "Ciberseguridad",
+    "origen": "autonomo",
+    "fuente": "thehackernews.com",
+    "fecha": "2027-01-01"
+  },
+  {
+    "id": "2533352594-1798831367",
+    "titulo": "Anthropic Admits Sharing Claude Chat Titles With Fraud Detection Firm for 2.5 Years",
+    "resumen": "Anthropic has confirmed that it \"unintentionally\" transmitted chat, project, and artifact titles to fraud prevention platform Sift for over two years, days after it removed a fingerprinting module...",
+    "url": "https://thehackernews.com/2027/01/anthropic-admits-sharing-claude-chat.html",
+    "categoria": "Ciberseguridad",
+    "origen": "autonomo",
+    "fuente": "thehackernews.com",
+    "fecha": "2027-01-01"
+  },
+  {
+    "id": "8171927088-1798831367",
+    "titulo": "Foxit Confirms Admin Console Breach, Urges Microsoft Entra Users to Revoke App Secrets",
+    "resumen": "Foxit has disclosed that it has been the target of a coordinated cyber attack targeting its systems, including Foxit Admin Console, following reports of mass malicious sign-ins to FoxIT PDF SSO app...",
+    "url": "https://thehackernews.com/2027/01/foxit-confirms-admin-console-breach.html",
+    "categoria": "Ciberseguridad",
+    "origen": "autonomo",
+    "fuente": "thehackernews.com",
+    "fecha": "2027-01-01"
+  },
+  {
+    "id": "9327532446-1798831367",
+    "titulo": "Zapier Breach Exposes Customer Records and May Have Compromised API Keys and Access Tokens",
+    "resumen": "Business process automation platform Zapier has disclosed a security incident involving customer records and configuration data. The company said an unauthorized third-party used a Zapier team memb...",
+    "url": "https://thehackernews.com/2027/01/zapier-breach-exposes-customer-records.html",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "thehackernews.com",
+    "fecha": "2027-01-01"
+  },
+  {
+    "id": "7689251384-1798831367",
+    "titulo": "CISA Orders Federal Agencies to Patch HaloPSA by January 3 Amid Active Exploitation",
+    "resumen": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) has confirmed that threat actors are actively exploiting a newly patched security flaw in the HaloPSA platform. The agency, on Thurs...",
+    "url": "https://thehackernews.com/2027/01/cisa-orders-federal-agencies-to-patch.html",
+    "categoria": "Ciberseguridad",
+    "origen": "autonomo",
+    "fuente": "thehackernews.com",
+    "fecha": "2027-01-01"
+  },
+  {
     "id": "361314094-1798692487",
     "titulo": "Computer, Please",
     "resumen": "Comments",
@@ -570,6 +860,16 @@
     "fecha": "2026-12-31"
   },
   {
+    "id": "8385919682-1798831366",
+    "titulo": "Show HN: Big Wide – A social network built on RSS",
+    "resumen": "Comments",
+    "url": "https://bigwide.net/",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "bigwide.net",
+    "fecha": "2026-12-31"
+  },
+  {
     "id": "9466003632-1798605756",
     "titulo": "I Can't Afford to Quit Facebook",
     "resumen": "Comments",
@@ -997,6 +1297,16 @@
     "categoria": "Trabajo",
     "origen": "autonomo",
     "fuente": "heavytechasia.com",
+    "fecha": "2026-12-30"
+  },
+  {
+    "id": "3052826268-1798831366",
+    "titulo": "Blood on Z80: Porting a 2026 Systems Language to a 1976 Processor",
+    "resumen": "Comments",
+    "url": "https://tinycomputers.io/posts/blood-on-z80-porting-a-systems-language-to-a-retroshield-emulator.html",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "tinycomputers.io",
     "fecha": "2026-12-30"
   },
   {
@@ -1777,6 +2087,26 @@
     "categoria": "Ciberseguridad",
     "origen": "autonomo",
     "fuente": "painfuldiodes.wordpress.com",
+    "fecha": "2026-12-29"
+  },
+  {
+    "id": "6460895042-1798831366",
+    "titulo": "The Bell: A Muon Detecting Christmas Ornament",
+    "resumen": "Comments",
+    "url": "https://github.com/idlehandsdev/the-bell",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "github.com",
+    "fecha": "2026-12-29"
+  },
+  {
+    "id": "1682642989-1798831366",
+    "titulo": "Analysing 2048 on a 3×3 board",
+    "resumen": "Comments",
+    "url": "https://www.chiark.greenend.org.uk/~sgtatham/quasiblog/small2048/",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "chiark.greenend.org.uk",
     "fecha": "2026-12-29"
   },
   {

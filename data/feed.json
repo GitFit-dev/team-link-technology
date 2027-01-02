@@ -1,5 +1,55 @@
 [
   {
+    "id": "3604046282-1798864664",
+    "titulo": "Stewart Brand has died",
+    "resumen": "Comments",
+    "url": "https://www.nytimes.com/2027/01/01/us/stewart-brand-dead.html",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "nytimes.com",
+    "fecha": "2027-01-02"
+  },
+  {
+    "id": "8229179021-1798864664",
+    "titulo": "2026 in LLMs: The year of tools in a loop",
+    "resumen": "Comments",
+    "url": "https://simonwillison.net/2027/Jan/1/2026-in-llms/",
+    "categoria": "IA",
+    "origen": "autonomo",
+    "fuente": "simonwillison.net",
+    "fecha": "2027-01-02"
+  },
+  {
+    "id": "5266603135-1798864664",
+    "titulo": "174 new Polymarket accounts bet 18.6x normal before the Iran strike",
+    "resumen": "Comments",
+    "url": "https://www.petervijeh.com/projects/iran-strike",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "petervijeh.com",
+    "fecha": "2027-01-02"
+  },
+  {
+    "id": "275118142-1798864664",
+    "titulo": "OpenAudible has been discontinued",
+    "resumen": "Comments",
+    "url": "https://openaudible.org/",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "openaudible.org",
+    "fecha": "2027-01-02"
+  },
+  {
+    "id": "9925018798-1798864665",
+    "titulo": "New d0wnp0ur Exploit Kit Targets iOS 27 Users Through Hacked Websites Without User Interaction",
+    "resumen": "The first known exploit chain targeting iOS 27 has emerged and threat actors are actively using it to infect targets via Apple's Safari web browser, according to new findings from iVerify and Repor...",
+    "url": "https://thehackernews.com/2027/01/new-d0wnp0ur-exploit-kit-targets-ios-27.html",
+    "categoria": "Ciberseguridad",
+    "origen": "autonomo",
+    "fuente": "thehackernews.com",
+    "fecha": "2027-01-02"
+  },
+  {
     "id": "312863257-1798779811",
     "titulo": "Keeping SSH keys off my laptop",
     "resumen": "Comments",
@@ -347,6 +397,126 @@
     "categoria": "Ciberseguridad",
     "origen": "autonomo",
     "fuente": "thehackernews.com",
+    "fecha": "2027-01-01"
+  },
+  {
+    "id": "9953802278-1798864664",
+    "titulo": "Ask HN: What tools are you using to avoid AI lock in?",
+    "resumen": "Comments",
+    "url": "https://news.ycombinator.com/item?id=51147014",
+    "categoria": "IA",
+    "origen": "autonomo",
+    "fuente": "news.ycombinator.com",
+    "fecha": "2027-01-01"
+  },
+  {
+    "id": "9262915082-1798864664",
+    "titulo": "Show HN: OoOpsie – Out-of-order pipeline simulator and interactive explorer",
+    "resumen": "Comments",
+    "url": "https://ooopsie.dev/",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "ooopsie.dev",
+    "fecha": "2027-01-01"
+  },
+  {
+    "id": "7527295431-1798864664",
+    "titulo": "The 1931 Joy of Cooking’s ePub is ready for your phone or e-reader",
+    "resumen": "Comments",
+    "url": "https://blog.archive.org/2027/01/01/the-1931-joy-of-cookings-epub-is-ready-for-your-phone-or-e-reader/",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "blog.archive.org",
+    "fecha": "2027-01-01"
+  },
+  {
+    "id": "2750739903-1798864664",
+    "titulo": "Detecting speech without AI in just 18 KiB of C",
+    "resumen": "Comments",
+    "url": "https://arxiv.org/abs/2612.49265",
+    "categoria": "IA",
+    "origen": "autonomo",
+    "fuente": "arxiv.org",
+    "fecha": "2027-01-01"
+  },
+  {
+    "id": "8046788280-1798864664",
+    "titulo": "Is there anything left in the dream of cold fusion?",
+    "resumen": "Comments",
+    "url": "https://www.quantamagazine.org/is-there-anything-left-in-the-dream-of-cold-fusion-20261102/",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "quantamagazine.org",
+    "fecha": "2027-01-01"
+  },
+  {
+    "id": "5485773280-1798864664",
+    "titulo": "Ask HN: What hidden gems did you ship in 2026?",
+    "resumen": "Comments",
+    "url": "https://news.ycombinator.com/item?id=51144935",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "news.ycombinator.com",
+    "fecha": "2027-01-01"
+  },
+  {
+    "id": "6196226972-1798864664",
+    "titulo": "The frustrations of Show HN in the AI age",
+    "resumen": "Comments",
+    "url": "https://timjansen.id/p/feed/post/21",
+    "categoria": "IA",
+    "origen": "autonomo",
+    "fuente": "timjansen.id",
+    "fecha": "2027-01-01"
+  },
+  {
+    "id": "3410294254-1798864664",
+    "titulo": "Helios (YC F26) Is Hiring a Founding Engineer in Boston",
+    "resumen": "Comments",
+    "url": "https://www.heliosinc.ai/engineer",
+    "categoria": "Trabajo",
+    "origen": "autonomo",
+    "fuente": "heliosinc.ai",
+    "fecha": "2027-01-01"
+  },
+  {
+    "id": "5950294435-1798864664",
+    "titulo": "Weirdstuff Warehouse Reopens",
+    "resumen": "Comments",
+    "url": "https://weirdstuff.com/",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "weirdstuff.com",
+    "fecha": "2027-01-01"
+  },
+  {
+    "id": "7148416673-1798864664",
+    "titulo": "The Kernel is Optional: Running wi-fi drivers in userspace [video]",
+    "resumen": "Comments",
+    "url": "https://media.ccc.de/v/40c3-2663-the-kernel-is-optional-running-wi-fi-drivers-in-userspace",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "media.ccc.de",
+    "fecha": "2027-01-01"
+  },
+  {
+    "id": "4212778704-1798864664",
+    "titulo": "6K Monitors",
+    "resumen": "Comments",
+    "url": "https://etbe.coker.com.au/2027/01/01/6k-monitors/",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "etbe.coker.com.au",
+    "fecha": "2027-01-01"
+  },
+  {
+    "id": "3595271498-1798864664",
+    "titulo": "Outperforming Rust's HashMap with 300 Lines of C",
+    "resumen": "Comments",
+    "url": "https://fredric-cover.me/outperforming-rusts-hashmap-with-300-lines-of-c/",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "fredric-cover.me",
     "fecha": "2027-01-01"
   },
   {
@@ -867,6 +1037,36 @@
     "categoria": "Programación",
     "origen": "autonomo",
     "fuente": "bigwide.net",
+    "fecha": "2026-12-31"
+  },
+  {
+    "id": "8076746342-1798864664",
+    "titulo": "Turn your Mermaid architecture into claymotion",
+    "resumen": "Comments",
+    "url": "https://suvirbhargav.github.io/claymaid/",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "suvirbhargav.github.io",
+    "fecha": "2026-12-31"
+  },
+  {
+    "id": "5126566817-1798864664",
+    "titulo": "The largest ever scorpion may be a crustacean",
+    "resumen": "Comments",
+    "url": "https://www.sci.news/paleontology/praearcturus-gigas-crustacean-15299.html",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "sci.news",
+    "fecha": "2026-12-31"
+  },
+  {
+    "id": "1803475002-1798864664",
+    "titulo": "The Nth Country Experiment",
+    "resumen": "Comments",
+    "url": "https://en.wikipedia.org/wiki/Nth_Country_Experiment",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "en.wikipedia.org",
     "fecha": "2026-12-31"
   },
   {
@@ -2697,6 +2897,16 @@
     "categoria": "Programación",
     "origen": "autonomo",
     "fuente": "1950stelevision.com",
+    "fecha": "2026-12-28"
+  },
+  {
+    "id": "6357188369-1798864664",
+    "titulo": "Vim flaw allows Linux, macOS command execution when opening files",
+    "resumen": "Comments",
+    "url": "https://github.com/vim/vim/security/advisories/GHSA-f7c2-f595-5frh",
+    "categoria": "Programación",
+    "origen": "autonomo",
+    "fuente": "github.com",
     "fecha": "2026-12-28"
   },
   {
